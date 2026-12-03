@@ -1,0 +1,334 @@
+{
+  "folder": {
+    "name": "GATE MN",
+    "driveFolderId": "1ja-pSJSGbGqkkdtuBWB8BVu4rV4RCiSw",
+    "subfolders": {
+      "MN PYQs": "1BpiOSckJYLpXoYq0mneQQzwGIdE5Fj6e",
+      "MN AnswerKey": "1UuRlst9XbDR5Ir325oq-AulyzG_ABChF"
+    }
+  },
+  "syllabus": {
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/MN_GATE2027_Syllabus.pdf",
+    "name": "MN_GATE2027_Syllabus.pdf",
+    "bytes": 139759,
+    "sha256": "c695de450be8837f296d3842f68ebbe9812f7d45e5a73bb56ae329aa6e49c82a"
+  },
+  "reference": {
+    "url": "https://cdn4.digialm.com//OnlineAssessment/index.html?585@@M507"
+  },
+  "retrievedOn": "2026-12-03",
+  "files": [
+    {
+      "kind": "paper",
+      "year": 2007,
+      "name": "MN2007.pdf",
+      "driveFileId": "1QXTn2Na3LuFl9bZojTE1UE6TZBqcD9q9",
+      "bytes": 2847923,
+      "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f"
+    },
+    {
+      "kind": "paper",
+      "year": 2008,
+      "name": "MN2008.pdf",
+      "driveFileId": "1fEKXL64hWyyfK11UoDrEJXdK76oylu5R",
+      "bytes": 2679051,
+      "sha256": "a6b9fd2628b4f8bb6152bb60d55e42eec4fa114db3cfff2aee4e5b8e12b1f7f7"
+    },
+    {
+      "kind": "paper",
+      "year": 2009,
+      "name": "MN2009.pdf",
+      "driveFileId": "1IX8VqpH1J5GcPiqxJfKe5YbiyLxt14nb",
+      "bytes": 2012535,
+      "sha256": "8f8b19dc75d9847af2424f63ce1b2aaedf59195bc5c78638fec3d6946665d860"
+    },
+    {
+      "kind": "paper",
+      "year": 2010,
+      "name": "MN2010.pdf",
+      "driveFileId": "1qUAer-pMXxhoW1NlrzUSyqdKR_MMoJhz",
+      "bytes": 164683,
+      "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1"
+    },
+    {
+      "kind": "paper",
+      "year": 2011,
+      "name": "MN2011.pdf",
+      "driveFileId": "1U6lZVHq8Yy0F8avHkVS2RhMTCmhJq2Vm",
+      "bytes": 322920,
+      "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9"
+    },
+    {
+      "kind": "paper",
+      "year": 2012,
+      "name": "MN2012.pdf",
+      "driveFileId": "1_m2MHg8bQ7eOi3BLOySgvkzsTyPtYhuu",
+      "bytes": 183060,
+      "sha256": "29b1195cfb1056f6267bd7007a56828ec9e132dd1fa2cde123a5f5dd4d87cc1c"
+    },
+    {
+      "kind": "paper",
+      "year": 2013,
+      "name": "MN2013.pdf",
+      "driveFileId": "1WXuoSku-Z3GBhcUScAhsQHT-eXxBbYFe",
+      "bytes": 723587,
+      "sha256": "67cb781a96549818d1b9c5f3f07e198e2facb8403351866844b0af4fe5462a21"
+    },
+    {
+      "kind": "paper",
+      "year": 2014,
+      "name": "MN2014.pdf",
+      "driveFileId": "1XeBK_1G6E41OTRNnfP1UsBvUE89QZa4m",
+      "bytes": 1042396,
+      "sha256": "29aa1f339f5c93b4b5e7ff04568012c29332ef4d93836bf9a337403150567783"
+    },
+    {
+      "kind": "paper",
+      "year": 2015,
+      "name": "MN2015.pdf",
+      "driveFileId": "1s8KMPxE9OuaxP76e6JTF3OQkiNT3j0vd",
+      "bytes": 2114312,
+      "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9"
+    },
+    {
+      "kind": "paper",
+      "year": 2016,
+      "name": "MN2016.pdf",
+      "driveFileId": "1kVMLc7rTguQleoNp4eE9d9Q75qGCLa-u",
+      "bytes": 479710,
+      "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92"
+    },
+    {
+      "kind": "paper",
+      "year": 2017,
+      "name": "MN2017.pdf",
+      "driveFileId": "1BRucBr9S9qmYOLyG8TplD9KVeABQyHbC",
+      "bytes": 3837260,
+      "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0"
+    },
+    {
+      "kind": "paper",
+      "year": 2018,
+      "name": "MN2018.pdf",
+      "driveFileId": "1HYZZA8IWo3ZBW2f3bpsBRgQFC2GUNujx",
+      "bytes": 351538,
+      "sha256": "c8b262c5e55194013305f8a78cfe09d1c018be2e902bda554319d9cc2ecdbefa"
+    },
+    {
+      "kind": "paper",
+      "year": 2019,
+      "name": "MN2019.pdf",
+      "driveFileId": "1crXr5eIs7-rszJpVgo2D2bjnDgV1WkdC",
+      "bytes": 2427530,
+      "sha256": "cc3e925c8a090353fb231ef22aa30cb936588fc4f4dcef7f98f9ff55d0c31155"
+    },
+    {
+      "kind": "paper",
+      "year": 2020,
+      "name": "MN2020.pdf",
+      "driveFileId": "1i6YTlq8xiCPSRlV4W7WXOrp_sHFs8FSK",
+      "bytes": 1853008,
+      "sha256": "0e1d41641180f9986da2882b16affa959e9824aa7d1b9d5878bd0a6faef7ca3f"
+    },
+    {
+      "kind": "paper",
+      "year": 2021,
+      "name": "MN2021.pdf",
+      "driveFileId": "1wOi_joObqkdeXZ_d4m6F_4IHIgcOngvx",
+      "bytes": 6500775,
+      "sha256": "81832b0434347fd99aed02e2d92f7287032b5641fb3f66a711ccc68cb6ee8ede"
+    },
+    {
+      "kind": "paper",
+      "year": 2022,
+      "name": "MN2022.pdf",
+      "driveFileId": "1-yq8_PGBFwRnxrhvdFMR5yh5RbkkCwFt",
+      "bytes": 697715,
+      "sha256": "6172fff29dfb06ab3a6b359b18cfc333f050c2231ec161594439f8072681994f"
+    },
+    {
+      "kind": "paper",
+      "year": 2023,
+      "name": "MN2023.pdf",
+      "driveFileId": "1NwcNn-2PzuaMgREk0miJduJiyluClmJc",
+      "bytes": 610928,
+      "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36"
+    },
+    {
+      "kind": "paper",
+      "year": 2024,
+      "name": "MN2024.pdf",
+      "driveFileId": "1YqxY4f0uYTv2Zw24HFvHrxu2UaMMJwPN",
+      "bytes": 1005940,
+      "sha256": "bcf9a7a6a68aa46c728342c7058b132a082a35b8ee9915a16d3714e723a183cf"
+    },
+    {
+      "kind": "paper",
+      "year": 2025,
+      "name": "MN2025.pdf",
+      "driveFileId": "1cbcnuEwQJRGebavX5N-DSy3qeqKOhBaJ",
+      "bytes": 838768,
+      "sha256": "52e5c711e53be16c9c3e866c02d39f817a33ddd9f3989d701dd09f466bc0da38"
+    },
+    {
+      "kind": "paper",
+      "year": 2026,
+      "name": "MN2026.pdf",
+      "driveFileId": "1Y_G7DBernmr_U2zx4YsSqjyv0Qjxmhqx",
+      "bytes": 2504097,
+      "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e"
+    },
+    {
+      "kind": "key",
+      "year": 2007,
+      "name": "MN2007ANSKEY.pdf",
+      "driveFileId": "1z4cxJW0uBKLqApOOSqFWzJGGpJqpC8-C",
+      "bytes": 179494,
+      "sha256": "d37e3fcdc881261def2a32b11c04a8eca193645246c5c861f1cf358d42b992f4"
+    },
+    {
+      "kind": "key",
+      "year": 2008,
+      "name": "MN2008ANSKEY.pdf",
+      "driveFileId": "1AK6Lr-gJ-485X2ypZW5IyGwGZw5vGpfN",
+      "bytes": 176065,
+      "sha256": "f175561afb5e77f42be794cb2e7b9a047889ba49bd825b9a8c49fc194970746a"
+    },
+    {
+      "kind": "key",
+      "year": 2009,
+      "name": "MN2009ANSKEY.pdf",
+      "driveFileId": "1GzodGjV71M3QqlK2S5GY8sKHrdAy_JCm",
+      "bytes": 131166,
+      "sha256": "edd994c5e1647274c7ccc87320358149454fcbfc1fe4630224b193b33b8264cd"
+    },
+    {
+      "kind": "key",
+      "year": 2010,
+      "name": "MN2010ANSKEY.pdf",
+      "driveFileId": "1U0RLcWcSWysZ8-PetL37oCl5mRJgjnf6",
+      "bytes": 135779,
+      "sha256": "0c9ff1e2ad27bc6e8c11009e0936c2b905358cf08de66772fde2974253ba6876"
+    },
+    {
+      "kind": "key",
+      "year": 2011,
+      "name": "MN2011ANSKEY.pdf",
+      "driveFileId": "1q26vOzxf59HsbvnP3Nbhn2P_3vwLCQZ3",
+      "bytes": 2917,
+      "sha256": "240efe9c60e38bebc3c29c0572aac9ffbb233a8a8195e3b7246c0415382d66f6"
+    },
+    {
+      "kind": "key",
+      "year": 2012,
+      "name": "MN2012ANSKEY.pdf",
+      "driveFileId": "1WsqODq0EPi1v7iU64dKqestZuhwKF21L",
+      "bytes": 49944,
+      "sha256": "3d7289a66e7d64155918f62bff1264a47f9fbe5ccde4ca021bf828604704a3f5"
+    },
+    {
+      "kind": "key",
+      "year": 2013,
+      "name": "MN2013ANSKEY.pdf",
+      "driveFileId": "1Envyp2LWeY8RvxZjslSWv-13jvG1164S",
+      "bytes": 6864,
+      "sha256": "1d238ba271cc8f7459baa9f8d777bd1e2552e150bdf107b26a31eda95bb9e1bd"
+    },
+    {
+      "kind": "key",
+      "year": 2014,
+      "name": "MN2014ANSKEY.pdf",
+      "driveFileId": "19tojqOuBHPCpitXvqxnfsgCp1o_jUeRh",
+      "bytes": 70655,
+      "sha256": "2b98052c632d383de9cc0dfd8cb6264ae7d719c36715dfa00b56129ea2c0dd5e"
+    },
+    {
+      "kind": "key",
+      "year": 2016,
+      "name": "MN2016ANSKEY.pdf",
+      "driveFileId": "1kYtbIldhQ73QygfzglFNXXVdb7RTIp3s",
+      "bytes": 51319,
+      "sha256": "9bc1d4d89c242f9c333aaf8a838e32da945734342a4dc9e84ec639d49b479153"
+    },
+    {
+      "kind": "key",
+      "year": 2017,
+      "name": "MN2017ANSKEY.pdf",
+      "driveFileId": "1FW0luBo_XQPjyDCAqR4JLjvnxUCMIILF",
+      "bytes": 50448,
+      "sha256": "0064a4a15d79bd88a962ca7e6a20e61be92035ee56172532710fd4d556811393"
+    },
+    {
+      "kind": "key",
+      "year": 2018,
+      "name": "MN2018ANSKEY.pdf",
+      "driveFileId": "1eUQKmm-maXp_GAGhytkemG647d7q6IMe",
+      "bytes": 56284,
+      "sha256": "6898e52f8c6f233c0fa97f9eb5ce5eb568b5e25000242ea65c239848cb8e362f"
+    },
+    {
+      "kind": "key",
+      "year": 2019,
+      "name": "MN2019ANSKEY.pdf",
+      "driveFileId": "1UvUzQ2CbZACaCCzNKtO_VpkEWISdVA0D",
+      "bytes": 214067,
+      "sha256": "1d29f69b4603366c580186c1fb74a66eaad9f8fd5cc12e2fedbf06af64e8a95f"
+    },
+    {
+      "kind": "key",
+      "year": 2020,
+      "name": "MN2020ANSKEY.pdf",
+      "driveFileId": "1H6IjWA1giYQPUZnLIJpNPeHooO7XVIDl",
+      "bytes": 133051,
+      "sha256": "c3bf6e01d198938033108a5ff198bf0c93d0d9f28e67d17d16db30f656d0b262"
+    },
+    {
+      "kind": "key",
+      "year": 2021,
+      "name": "MN2021ANSKEY.pdf",
+      "driveFileId": "1pqfQvOi2lTQpiK_zlZJePOD-86XB4Ann",
+      "bytes": 577503,
+      "sha256": "4283724a1427626922b13bc906522d071e492f1efed381d4e63ccc8b363d56f3"
+    },
+    {
+      "kind": "key",
+      "year": 2022,
+      "name": "MN2022ANSKEY.pdf",
+      "driveFileId": "1axDWYxZ8UTx1II02oueiBtQLk9GMXhfi",
+      "bytes": 428919,
+      "sha256": "83bcd58e31d2e4977dd07ce8d05c86ac416f018cdbc5535c2f5c9cafff117551"
+    },
+    {
+      "kind": "key",
+      "year": 2023,
+      "name": "MN2023ANSKEY.pdf",
+      "driveFileId": "1-TaRqnbNNAuW5tg8jgCem0zmT9r3S4lk",
+      "bytes": 100566,
+      "sha256": "2f0cbde2c13eb3e2f5b32e226ec07c5c2bd56d32e875209e33addf167c44d7a1"
+    },
+    {
+      "kind": "key",
+      "year": 2024,
+      "name": "MN2024ANSKEY.pdf",
+      "driveFileId": "105nifPp5j7aFIuRlSaBDz6mTVECfOF42",
+      "bytes": 311558,
+      "sha256": "e1c5d9a03238a1b4aac16e16dc4702ec521f51e81089c4be5f3f13c9a71e251b"
+    },
+    {
+      "kind": "key",
+      "year": 2025,
+      "name": "MN2025ANSKEY.pdf",
+      "driveFileId": "1Yo235Sf1ARGBRVQuWRCWecyDLmdjq8hx",
+      "bytes": 209075,
+      "sha256": "b54b33f5162e979795c2d7109634bb1a68f280c1af2fe93c43b4afb45e54f1ba"
+    },
+    {
+      "kind": "key",
+      "year": 2026,
+      "name": "MN2026ANSKEY.pdf",
+      "driveFileId": "1Mftv-Sq-goSPJKhgLBpnU_SSSjzz0NtG",
+      "bytes": 521224,
+      "sha256": "c268d586a2b98c2475b4326f308a9ee094b4c26e6455fbedde7a9a6345d7c393"
+    }
+  ]
+}

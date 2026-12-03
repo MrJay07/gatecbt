@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* The CBT screens use the reference's Arial-based look; other pages share it for consistency. */
+body {
+  background: #ffffff;
+  color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+}

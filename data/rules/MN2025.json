@@ -1,0 +1,79 @@
+{
+  "id": "MN2025",
+  "year": 2025,
+  "label": "GATE 2025 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2025.pdf",
+  "durationMinutes": {
+    "value": null,
+    "source": null
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2025.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        1,
+        10
+      ],
+      "count": 10
+    },
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        11,
+        65
+      ],
+      "count": 55
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": null,
+      "source": null
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": null,
+      "source": null
+    },
+    "noNegative": {
+      "questions": [],
+      "source": null
+    }
+  },
+  "linked": {
+    "groups": [],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": null,
+    "source": null
+  },
+  "commonData": {
+    "groups": []
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [
+    "The supplied paper PDF has no instructions page; duration and marking rules are not stated in it. Pending official brochure (decision D1)."
+  ],
+  "status": "unstated"
+}

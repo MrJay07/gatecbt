@@ -1,0 +1,128 @@
+{
+  "id": "MN2008",
+  "year": 2008,
+  "label": "GATE 2008 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2008.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2008.pdf",
+      "quote": "Duration : Three Hours",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 85,
+    "marks": 150,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2008.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        85
+      ],
+      "count": 85
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "0.25",
+        "2": "0.5"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2008.pdf",
+        "quote": "NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76, Q.78, Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative marking for Q.77, Q.79, Q.81, Q.83 and Q.85.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": null,
+      "source": null
+    },
+    "noNegative": {
+      "questions": [
+        "MN2008-MN-Q77",
+        "MN2008-MN-Q79",
+        "MN2008-MN-Q81",
+        "MN2008-MN-Q83",
+        "MN2008-MN-Q85"
+      ],
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2008.pdf",
+        "quote": "NEGATIVE MARKING: For Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. For Q.21 to Q.75, 0.5 mark will be deducted for each wrong answer. For the pairs of questions with linked answers, there will be negative marks only for wrong answer to the first question, i.e. for Q.76, Q.78, Q.80, Q.82 and Q.84, 0.5 mark will be deducted for each wrong answer. There is no negative marking for Q.77, Q.79, Q.81, Q.83 and Q.85.",
+        "status": "agent-extracted"
+      }
+    }
+  },
+  "linked": {
+    "groups": [
+      [
+        "MN2008-MN-Q76",
+        "MN2008-MN-Q77"
+      ],
+      [
+        "MN2008-MN-Q78",
+        "MN2008-MN-Q79"
+      ],
+      [
+        "MN2008-MN-Q80",
+        "MN2008-MN-Q81"
+      ],
+      [
+        "MN2008-MN-Q82",
+        "MN2008-MN-Q83"
+      ],
+      [
+        "MN2008-MN-Q84",
+        "MN2008-MN-Q85"
+      ]
+    ],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": true,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2008.pdf",
+      "quote": "Questions 71 through 73 is one set of common data questions, questions 74 and 75 is another pair of common data questions. The question pairs (76, 77), (78, 79), (80, 81), (82, 83) and (84, 85) are questions with linked answers. The answer to the second question of the above pairs will depend on the answer to the first question of the pair. If the first question in the linked pair is wrongly answered or is un-attempted, then the answer to the second question in the pair will not be evaluated.",
+      "status": "agent-extracted"
+    }
+  },
+  "commonData": {
+    "groups": [
+      [
+        "MN2008-MN-Q71",
+        "MN2008-MN-Q72",
+        "MN2008-MN-Q73"
+      ],
+      [
+        "MN2008-MN-Q74",
+        "MN2008-MN-Q75"
+      ]
+    ]
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [],
+  "status": "paper-stated"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "MN2007",
+  "year": 2007,
+  "label": "GATE 2007 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2007.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2007.pdf",
+      "quote": "Duration : Three Hours",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 85,
+    "marks": 150,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2007.pdf",
+      "quote": "This question paper contains 85 objective type questions.",
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        85
+      ],
+      "count": 85
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "0.25",
+        "2": "0.5"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2007.pdf",
+        "quote": "Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5 mark will be deducted for each wrong answer. However, there is no negative marking in Q.77, Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question will be taken as an incorrect response. Unattempted questions will not carry any marks.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": null,
+      "source": null
+    },
+    "noNegative": {
+      "questions": [
+        "MN2007-MN-Q77",
+        "MN2007-MN-Q79",
+        "MN2007-MN-Q81",
+        "MN2007-MN-Q83",
+        "MN2007-MN-Q85"
+      ],
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2007.pdf",
+        "quote": "Wrong answers will carry NEGATIVE marks. In Q.1 to Q.20, 0.25 mark will be deducted for each wrong answer. In Q.21 to Q.76, Q.78, Q.80, Q.82 and in Q.84, 0.5 mark will be deducted for each wrong answer. However, there is no negative marking in Q.77, Q.79, Q.81, Q.83 and in Q.85. More than one answer bubbled against a question will be taken as an incorrect response. Unattempted questions will not carry any marks.",
+        "status": "agent-extracted"
+      }
+    }
+  },
+  "linked": {
+    "groups": [
+      [
+        "MN2007-MN-Q76",
+        "MN2007-MN-Q77"
+      ],
+      [
+        "MN2007-MN-Q78",
+        "MN2007-MN-Q79"
+      ],
+      [
+        "MN2007-MN-Q80",
+        "MN2007-MN-Q81"
+      ],
+      [
+        "MN2007-MN-Q82",
+        "MN2007-MN-Q83"
+      ],
+      [
+        "MN2007-MN-Q84",
+        "MN2007-MN-Q85"
+      ]
+    ],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": null,
+    "source": null
+  },
+  "commonData": {
+    "groups": [
+      [
+        "MN2007-MN-Q71",
+        "MN2007-MN-Q72",
+        "MN2007-MN-Q73"
+      ],
+      [
+        "MN2007-MN-Q74",
+        "MN2007-MN-Q75"
+      ]
+    ]
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [
+    "2007 does not state that the second linked question depends on the first; that dependency is NOT applied."
+  ],
+  "status": "paper-stated"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "MN2012",
+  "year": 2012,
+  "label": "GATE 2012 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2012.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2012.pdf",
+      "quote": "Duration: Three Hours; 4. The examination will automatically stop at the end of 3 hours.",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2012.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        55
+      ],
+      "count": 55
+    },
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        56,
+        65
+      ],
+      "count": 10
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2012.pdf",
+        "quote": "8. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks. There is no negative marking for questions of numerical answer type, i.e., for Q.26 – Q.30. For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, ⅔ mark will be deducted for each wrong answer. However, in the case of the linked answer question pair, there will be negative marks only for wrong answer to the first question and no negative marks for wrong answer to the second question.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": "0",
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2012.pdf",
+        "quote": "8. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks. There is no negative marking for questions of numerical answer type, i.e., for Q.26 – Q.30. For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, ⅔ mark will be deducted for each wrong answer. However, in the case of the linked answer question pair, there will be negative marks only for wrong answer to the first question and no negative marks for wrong answer to the second question.",
+        "status": "agent-extracted"
+      }
+    },
+    "noNegative": {
+      "questions": [
+        "MN2012-MN-Q53",
+        "MN2012-MN-Q55"
+      ],
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2012.pdf",
+        "quote": "8. Unattempted questions will result in zero mark and wrong answers will result in NEGATIVE marks. There is no negative marking for questions of numerical answer type, i.e., for Q.26 – Q.30. For all 1 mark questions, ⅓ mark will be deducted for each wrong answer. For all 2 marks questions, ⅔ mark will be deducted for each wrong answer. However, in the case of the linked answer question pair, there will be negative marks only for wrong answer to the first question and no negative marks for wrong answer to the second question.",
+        "status": "agent-extracted"
+      }
+    }
+  },
+  "linked": {
+    "groups": [
+      [
+        "MN2012-MN-Q52",
+        "MN2012-MN-Q53"
+      ],
+      [
+        "MN2012-MN-Q54",
+        "MN2012-MN-Q55"
+      ]
+    ],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": true,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2012.pdf",
+      "quote": "6. ... The 2 marks questions include two pairs of common data questions and two pairs of linked answer questions. The answer to the second question of the linked answer questions depends on the answer to the first question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then the answer to the second question in the pair will not be evaluated.",
+      "status": "agent-extracted"
+    }
+  },
+  "commonData": {
+    "groups": [
+      [
+        "MN2012-MN-Q48",
+        "MN2012-MN-Q49"
+      ],
+      [
+        "MN2012-MN-Q50",
+        "MN2012-MN-Q51"
+      ]
+    ]
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [
+    "Instructions call Q26–Q30 numerical answer type, but this PDF prints four options for each; flagged for review."
+  ],
+  "status": "paper-stated"
+}

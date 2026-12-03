@@ -1,0 +1,121 @@
+{
+  "id": "MN2011",
+  "year": 2011,
+  "label": "GATE 2011 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2011.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2011.pdf",
+      "quote": "Duration: Three Hours",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2011.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        55
+      ],
+      "count": 55
+    },
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        56,
+        65
+      ],
+      "count": 10
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2011.pdf",
+        "quote": "7. Unattempted questions will result in zero mark. Wrong answers will result in NEGATIVE marks. For Q.1 – Q.25 and Q.56 – Q.60, ⅓ mark will be deducted for each wrong answer. For Q.26 – Q.51 and Q.61 – Q.65, ⅔ mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53), and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, ⅔ mark will be deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": null,
+      "source": null
+    },
+    "noNegative": {
+      "questions": [
+        "MN2011-MN-Q53",
+        "MN2011-MN-Q55"
+      ],
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2011.pdf",
+        "quote": "7. Unattempted questions will result in zero mark. Wrong answers will result in NEGATIVE marks. For Q.1 – Q.25 and Q.56 – Q.60, ⅓ mark will be deducted for each wrong answer. For Q.26 – Q.51 and Q.61 – Q.65, ⅔ mark will be deducted for each wrong answer. The question pairs (Q.52, Q.53), and (Q.54, Q.55) are questions with linked answers. There will be negative marks only for wrong answer to the first question of the linked answer question pair, i.e. for Q.52 and Q.54, ⅔ mark will be deducted for each wrong answer. There is no negative marking for Q.53 and Q.55.",
+        "status": "agent-extracted"
+      }
+    }
+  },
+  "linked": {
+    "groups": [
+      [
+        "MN2011-MN-Q52",
+        "MN2011-MN-Q53"
+      ],
+      [
+        "MN2011-MN-Q54",
+        "MN2011-MN-Q55"
+      ]
+    ],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": true,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2011.pdf",
+      "quote": "5. Questions Q.48 – Q.51 (2 pairs) are common data questions and question pairs (Q.52, Q.53) and (Q.54, Q.55) are linked answer questions. The answer to the second question of the linked answer questions depends on the answer to the first question of the pair. If the first question in the linked pair is wrongly answered or is unattempted, then the answer to the second question in the pair will not be evaluated.",
+      "status": "agent-extracted"
+    }
+  },
+  "commonData": {
+    "groups": [
+      [
+        "MN2011-MN-Q48",
+        "MN2011-MN-Q49"
+      ],
+      [
+        "MN2011-MN-Q50",
+        "MN2011-MN-Q51"
+      ]
+    ]
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [],
+  "status": "paper-stated"
+}

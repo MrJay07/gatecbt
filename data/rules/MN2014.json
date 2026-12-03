@@ -1,0 +1,95 @@
+{
+  "id": "MN2014",
+  "year": 2014,
+  "label": "GATE 2014 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2014.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2014.pdf",
+      "quote": "Duration: 180 minutes; General 1. Total duration of the GATE examination is 180 minutes.",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2014.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        1,
+        10
+      ],
+      "count": 10
+    },
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        55
+      ],
+      "count": 55
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2014.pdf",
+        "quote": "11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question. 12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": "0",
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2014.pdf",
+        "quote": "11. All questions that are not attempted will result in zero marks. However, wrong answers for multiple choice type questions (MCQ) will result in NEGATIVE marks. For all MCQ questions a wrong answer will result in deduction of⅓ marks for a 1-mark question and ⅔ marks for a 2-mark question. 12. There is NO NEGATIVE MARKING for questions of NUMERICAL ANSWER TYPE.",
+        "status": "agent-extracted"
+      }
+    },
+    "noNegative": {
+      "questions": [],
+      "source": null
+    }
+  },
+  "linked": {
+    "groups": [],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": null,
+    "source": null
+  },
+  "commonData": {
+    "groups": []
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [],
+  "status": "paper-stated"
+}

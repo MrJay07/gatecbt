@@ -1,0 +1,116 @@
+{
+  "id": "MN2009",
+  "year": 2009,
+  "label": "GATE 2009 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2009.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2009.pdf",
+      "quote": "Duration : Three Hours",
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 60,
+    "marks": 100,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2009.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        60
+      ],
+      "count": 60
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2009.pdf",
+        "quote": "Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, ⅓ mark will be deducted for each wrong answer. For Q. 21 to Q. 56, ⅔ mark will be deducted for each wrong answer. The question pairs (Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, ⅔ mark will be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": null,
+      "source": null
+    },
+    "noNegative": {
+      "questions": [
+        "MN2009-MN-Q58",
+        "MN2009-MN-Q60"
+      ],
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2009.pdf",
+        "quote": "Wrong answers will carry NEGATIVE marks. For Q.1 to Q.20, ⅓ mark will be deducted for each wrong answer. For Q. 21 to Q. 56, ⅔ mark will be deducted for each wrong answer. The question pairs (Q.57, Q.58), and (Q.59, Q.60) are questions with linked answers. There will be negative marks only for wrong answer to the first question of the linked answer question pair i.e. for Q.57 and Q.59, ⅔ mark will be deducted for each wrong answer. There is no negative marking for Q.58 and Q.60.",
+        "status": "agent-extracted"
+      }
+    }
+  },
+  "linked": {
+    "groups": [
+      [
+        "MN2009-MN-Q57",
+        "MN2009-MN-Q58"
+      ],
+      [
+        "MN2009-MN-Q59",
+        "MN2009-MN-Q60"
+      ]
+    ],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": true,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2009.pdf",
+      "quote": "Questions 51 through 56 (3 pairs) are common data questions and question pairs (57, 58) and (59, 60) are linked answer questions. The answer to the second question of the above 2 pairs depends on the answer to the first question of the pair. If the first question in the linked pair is wrongly answered or is un-attempted, then the answer to the second question in the pair will not be evaluated.",
+      "status": "agent-extracted"
+    }
+  },
+  "commonData": {
+    "groups": [
+      [
+        "MN2009-MN-Q51",
+        "MN2009-MN-Q52"
+      ],
+      [
+        "MN2009-MN-Q53",
+        "MN2009-MN-Q54"
+      ],
+      [
+        "MN2009-MN-Q55",
+        "MN2009-MN-Q56"
+      ]
+    ]
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [],
+  "status": "paper-stated"
+}

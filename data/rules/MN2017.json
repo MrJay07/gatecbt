@@ -1,0 +1,97 @@
+{
+  "id": "MN2017",
+  "year": 2017,
+  "label": "GATE 2017 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2017.pdf",
+  "durationMinutes": {
+    "value": 180,
+    "source": {
+      "kind": "paper",
+      "ref": "sources/pdf/papers/MN2017.pdf",
+      "quote": null,
+      "status": "agent-extracted"
+    }
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "derived",
+      "ref": "sources/pdf/papers/MN2017.pdf",
+      "quote": "Counted from the question headings in the paper",
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        55
+      ],
+      "count": 55
+    },
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        56,
+        65
+      ],
+      "count": 10
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "0.33",
+        "2": "0.66"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2017.pdf",
+        "quote": "Per-question header only, e.g. \"Correct : 1  Wrong : -0.33\" (1-mark MCQ), \"Correct : 2  Wrong : -0.66\" (2-mark MCQ), \"Correct : 1  Wrong : 0\" / \"Correct : 2  Wrong : 0\" (NAT). No general rule text.",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": "0",
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2017.pdf",
+        "quote": "Per-question header only, e.g. \"Correct : 1  Wrong : -0.33\" (1-mark MCQ), \"Correct : 2  Wrong : -0.66\" (2-mark MCQ), \"Correct : 1  Wrong : 0\" / \"Correct : 2  Wrong : 0\" (NAT). No general rule text.",
+        "status": "agent-extracted"
+      }
+    },
+    "noNegative": {
+      "questions": [],
+      "source": null
+    }
+  },
+  "linked": {
+    "groups": [],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": null,
+    "source": null
+  },
+  "commonData": {
+    "groups": []
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [
+    "2017 states penalties only per question as decimals (-0.33 / -0.66); stored exactly as printed."
+  ],
+  "status": "partial"
+}

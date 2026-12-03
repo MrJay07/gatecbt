@@ -1,0 +1,90 @@
+{
+  "id": "MN2021",
+  "year": 2021,
+  "label": "GATE 2021 Mining Engineering (MN)",
+  "sourcePaper": "sources/pdf/papers/MN2021.pdf",
+  "durationMinutes": {
+    "value": null,
+    "source": null
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": {
+      "kind": "derived",
+      "ref": "sources/pdf/papers/MN2021.pdf",
+      "quote": "Counted from the question headings in the paper",
+      "status": "agent-extracted"
+    }
+  },
+  "sections": [
+    {
+      "code": "GA",
+      "name": "General Aptitude",
+      "paperQnos": [
+        1,
+        10
+      ],
+      "count": 10
+    },
+    {
+      "code": "MN",
+      "name": "Mining Engineering",
+      "paperQnos": [
+        1,
+        55
+      ],
+      "count": 55
+    }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2021.pdf",
+        "quote": "(for each wrong answer: – 1/3)  [1-mark MCQ headings, p1 & p8]; (for each wrong answer: – 2/3)  [2-mark MCQ headings, p5 & p15]",
+        "status": "agent-extracted"
+      }
+    },
+    "MSQ": {
+      "negative": null,
+      "partialCredit": null,
+      "source": null
+    },
+    "NAT": {
+      "negative": "0",
+      "source": {
+        "kind": "paper",
+        "ref": "sources/pdf/papers/MN2021.pdf",
+        "quote": "Numerical Answer Type (NAT), carry ONE mark each (no negative marks).  [p14]; Numerical Answer Type (NAT), carry TWO mark each (no negative marks)  [p23]",
+        "status": "agent-extracted"
+      }
+    },
+    "noNegative": {
+      "questions": [],
+      "source": null
+    }
+  },
+  "linked": {
+    "groups": [],
+    "secondNotEvaluatedIfFirstWrongOrUnattempted": null,
+    "source": null
+  },
+  "commonData": {
+    "groups": []
+  },
+  "markedAnsweredEvaluated": {
+    "value": null,
+    "source": null
+  },
+  "submitLockedUntilEnd": {
+    "value": null,
+    "source": null
+  },
+  "notes": [],
+  "status": "partial"
+}

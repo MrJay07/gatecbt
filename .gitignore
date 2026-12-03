@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+coverage/
+playwright-report/
+test-results/
+.env*
+!.env.example
+sources/pdf/
+pipeline/.cache/
+__pycache__/
+*.tsbuildinfo
+.vercel
+next-env.d.ts
+*.pem
+npm-debug.log*
+.DS_Store

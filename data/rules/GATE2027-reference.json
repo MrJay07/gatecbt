@@ -1,0 +1,50 @@
+{
+  "id": "GATE2027-reference",
+  "year": 2027,
+  "label": "GATE 2027 pattern (official MN mock test)",
+  "sourcePaper": "https://cdn4.digialm.com//OnlineAssessment/index.html?585@@M507",
+  "durationMinutes": {
+    "value": 180,
+    "source": { "kind": "reference-mock", "ref": "General Instructions, item 1", "quote": "The duration of the examination is 180 minutes.", "status": "human-verified" }
+  },
+  "totals": {
+    "questions": 65,
+    "marks": 100,
+    "source": { "kind": "reference-mock", "ref": "Paper-specific instructions", "quote": "This question paper has 65 questions for a total of 100 marks. It consists of 2 sections: General Aptitude (GA) for 15 marks and the subject-specific section for 85 marks. Both the sections are compulsory.", "status": "human-verified" }
+  },
+  "sections": [
+    { "code": "GA", "name": "General Aptitude", "paperQnos": [1, 10], "count": 10, "pattern": { "1": 5, "2": 5 } },
+    { "code": "MN", "name": "Mining Engineering", "paperQnos": [11, 65], "count": 55, "pattern": { "1": 25, "2": 30 } }
+  ],
+  "marking": {
+    "MCQ": {
+      "negative": { "1": "1/3", "2": "2/3" },
+      "source": { "kind": "reference-mock", "ref": "General Instructions, item 19a", "quote": "Wrong answers for MCQs will result in NEGATIVE marks: ⅓ negative mark for a 1-mark question; and ⅔ negative mark for a 2-mark question.", "status": "human-verified" }
+    },
+    "MSQ": {
+      "negative": "0",
+      "partialCredit": null,
+      "source": { "kind": "reference-mock", "ref": "General Instructions, item 20a", "quote": "MSQ has one or more correct options. There is no negative marking for MSQs.", "status": "human-verified" }
+    },
+    "NAT": {
+      "negative": "0",
+      "source": { "kind": "reference-mock", "ref": "Question header shown for NAT questions", "quote": "Marks for correct answer: 2 | Negative Marks: 0", "status": "human-verified" }
+    },
+    "noNegative": { "questions": [], "source": null }
+  },
+  "linked": { "groups": [], "secondNotEvaluatedIfFirstWrongOrUnattempted": null, "source": null },
+  "commonData": { "groups": [] },
+  "markedAnsweredEvaluated": {
+    "value": true,
+    "source": { "kind": "reference-mock", "ref": "General Instructions, item 4 (palette legend)", "quote": "You have answered the question and marked it for review. This will also be evaluated.", "status": "human-verified" }
+  },
+  "submitLockedUntilEnd": {
+    "value": true,
+    "source": { "kind": "reference-mock", "ref": "Observed: #finalSubmit disabled, minSubmitTime = 10800 s", "quote": "Submit' button will be enabled after 176:15  (MM:SS)", "status": "human-verified" }
+  },
+  "notes": [
+    "MSQ partial credit is not mentioned in the reference instructions; scoring gives full marks only for the exact set of correct options and 0 otherwise. Marked unverified until the brochure check (D1) confirms it.",
+    "Within each section the 1-mark questions come first: 'The 1-mark questions are followed by the 2-mark questions in each section.'"
+  ],
+  "status": "reference"
+}

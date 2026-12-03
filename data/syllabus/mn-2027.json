@@ -1,0 +1,72 @@
+{
+  "id": "MN-2027",
+  "title": "GATE 2027 Mining Engineering (MN) syllabus",
+  "source": {
+    "url": "https://gate2027.iitm.ac.in/static/doc/GATE2027_Syllabus/MN_GATE2027_Syllabus.pdf",
+    "file": "sources/pdf/MN_GATE2027_Syllabus.pdf",
+    "sha256": "see sources/manifest.json",
+    "note": "Section and area names are copied verbatim from the PDF. Topic strings are the PDF's own semicolon-separated items."
+  },
+  "sections": [
+    {
+      "id": "1",
+      "name": "Engineering Mathematics",
+      "areas": [
+        { "id": "1.1", "name": "Linear Algebra", "topics": ["Matrices and Determinants", "Inverse and Rank of matrix", "Systems of linear equations", "Eigen values and Eigen vectors"] },
+        { "id": "1.2", "name": "Calculus", "topics": ["Limit, continuity and differentiability", "Partial Derivatives", "Mean value theorems", "Indeterminate forms and L' Hospital's rule", "Maxima and minima", "Taylor's theorem", "Sequences and series", "Fourier series"] },
+        { "id": "1.3", "name": "Vector Calculus", "topics": ["Gradient", "Divergence and Curl", "Line", "surface and volume integrals", "Stokes, Gauss and Green's theorems"] },
+        { "id": "1.4", "name": "Differential Equations", "topics": ["Linear and non-linear first order ODEs", "Higher order linear ODEs with constant coefficients", "Cauchy's and Euler's equations"] },
+        { "id": "1.5", "name": "Probability and Statistics", "topics": ["Probability: Joint, Conditional, Bayes' Theory", "Descriptive Statistics", "Sampling theory and hypothesis testing", "Binomial, Poisson, exponential and normal distributions", "Pearson Correlation and linear regression"] },
+        { "id": "1.6", "name": "Numerical Methods", "topics": ["Solutions of linear algebraic equations", "Interpolation", "Integration of trapezoidal and Simpson's rule", "Single and multi-step methods for differential equations"] }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Mining Geology, Mine Development and Surveying",
+      "areas": [
+        { "id": "2.1", "name": "Mining Geology", "topics": ["Minerals, Rocks and their Origin, Classification, Ore Genesis", "Structural Geology"] },
+        { "id": "2.2", "name": "Mine Development", "topics": ["Methods of access to deposits", "Underground drivages", "Drilling methods and machines", "Explosives and initiation system, blasting tools, blast design practices", "ground vibration"] },
+        { "id": "2.3", "name": "Mine Surveying", "topics": ["Levels and levelling, tacheometry, triangulation", "Errors and adjustments", "Correlation", "Underground surveying", "Curves and contouring", "Photogrammetry", "Theodolite, EDM, Total Station, GPS, Remote sensing and Astronomical survey"] }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Geomechanics and Ground Control",
+      "areas": [
+        { "id": "3.1", "name": "Engineering Mechanics", "topics": ["Equivalent force systems", "Equations of equilibrium", "Two dimensional frames and trusses", "Friction forces", "Particle kinematics and dynamics", "Beam analysis"] },
+        { "id": "3.2", "name": "Geomechanics", "topics": ["Geo-technical properties of rocks", "Rock mass classification", "Instrumentations and in-situ stress measurement techniques", "Theories of rock failure", "Stress distribution around mine openings", "Subsidence", "Slope and Dump stability"] },
+        { "id": "3.3", "name": "Ground Control", "topics": ["Design of pillars and supporting systems", "Mine filling", "Strata Control"] }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Mining Methods and Machinery",
+      "areas": [
+        { "id": "4.1", "name": "Mining Methods", "topics": ["Surface mining: layout and haul road development, loading, transportation and mechanization, continuous mining systems", "highwall mining", "Underground coal mining: bord and pillar systems, longwall mining, thick seam mining methods", "Underground metal mining: open, supported and caving stoping methods, stope mechanization, ore handling systems"] },
+        { "id": "4.2", "name": "Mining Machinery", "topics": ["Generation and transmission of mechanical, hydraulic and pneumatic power", "Materials handling: wire ropes, haulages, conveyors, face and development machineries, hoisting systems, pumps", "comminution methods and machinery, Rock-tool interaction and mechanical cutting"] }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Surface Environment, Mine Ventilation and Underground Hazards",
+      "areas": [
+        { "id": "5.1", "name": "Surface Environment", "topics": ["Air, water and soil pollution: Standards of quality, causes and dispersion of contamination and control", "Noise pollution and control", "Land reclamation", "EIA"] },
+        { "id": "5.2", "name": "Mine Ventilation", "topics": ["Underground atmosphere", "Heat load sources and thermal environment, air cooling", "Mechanics of airflow, distribution, natural and mechanical ventilation", "Mine fans and usage", "Auxiliary ventilation", "Ventilation survey and planning", "Ventilation networks"] },
+        { "id": "5.3", "name": "Underground Hazards", "topics": ["Mine Gases, Methane drainage", "Underground hazards from fires, explosions, dust and inundation", "Rescue apparatus and practices", "Safety management plan", "Safety data analytics", "Mine illumination", "Mine legislation", "Occupational health and safety"] }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Mineral Economics, Mine Planning, Systems Engineering",
+      "areas": [
+        { "id": "6.1", "name": "Mineral Economics", "topics": ["Mineral resource classification", "Discounted cash flow analysis", "Mine valuation", "Mineral taxation"] },
+        { "id": "6.2", "name": "Mine Planning", "topics": ["Sampling methods, practices and interpretation", "Reserve estimation techniques: Basics of geostatistics and quality control", "Optimization of facility location", "Mine planning and its components, Determination of mine size and mine life", "Ultimate pit design", "Grade-tonnage relationship, ore dilution, recovery and cut-off grade", "Equipment Selection"] },
+        { "id": "6.3", "name": "Systems Engineering", "topics": ["Concepts of reliability", "Reliability of simple systems", "Maintainability and availability", "Linear programming, transportation and assignment problems", "Network analysis", "Inventory models", "Queuing theory"] }
+      ]
+    }
+  ],
+  "extraBuckets": [
+    { "id": "GA", "name": "General Aptitude", "note": "Not part of the supplied MN syllabus PDF. GA questions carry this single tag unless a GA syllabus is supplied; the survey's sub-labels (Verbal/Quantitative/Analytical/Spatial) are kept as unverified hints." },
+    { "id": "OUT", "name": "Not in 2027 syllabus", "note": "Older questions whose topic does not appear in the 2027 syllabus." }
+  ]
+}
