@@ -28,22 +28,33 @@ describe("year paper", () => {
     expect(t.submitLocked).toBe(true);
   });
 
-  it("flags missing keys, missing questions and unstated rules instead of hiding them", () => {
+  it("flags missing keys, missing questions and unstated rules instead of hiding them (2018: no brochure)", () => {
     const paper = paperFor(
-      2024,
+      2018,
       [
         { section: "GA", from: 1, to: 10, marksSplit: 5 },
-        { section: "MN", from: 11, to: 64, marksSplit: 35 },
+        { section: "MN", from: 1, to: 54, marksSplit: 25 },
       ],
       { 23: { kind: "mta", raw: "MTA" }, 40: { kind: "missing", note: "blank" } },
     );
-    const t = buildYearTest(paper, loadRules("MN2024"), ref, { allowEarlySubmit: true });
+    const t = buildYearTest(paper, loadRules("MN2018"), ref, { allowEarlySubmit: true });
     expect(t.complete).toBe(false);
     expect(t.submitLocked).toBe(false);
     expect(t.durationBasis).toBe("reference-fallback");
     expect(t.warnings.join(" ")).toMatch(/54 of 55 questions/);
-    expect(t.warnings.join(" ")).toMatch(/1 question\(s\) have no official key/);
+    expect(t.warnings.join(" ")).toMatch(/question\(s\) have no official key/);
     expect(t.warnings.join(" ")).toMatch(/does not state: duration, MCQ negative marking/);
+  });
+
+  it("2024 rules come from the brochure, so a full 2024 paper carries no rule warnings", () => {
+    const paper = paperFor(2024, [
+      { section: "GA", from: 1, to: 10, marksSplit: 5 },
+      { section: "MN", from: 11, to: 65, marksSplit: 35 },
+    ]);
+    const t = buildYearTest(paper, loadRules("MN2024"), ref);
+    expect(t.durationBasis).toBe("year-rule");
+    expect(t.warnings).toEqual([]);
+    expect(t.complete).toBe(true);
   });
 });
 

@@ -23,6 +23,22 @@ describe("committed data files", () => {
     expect(totals(2026)).toMatchObject({ questions: 65, marks: 100 });
   });
 
+  it("2026 paper: 65 questions in paper order, every snapshot on disk, keys as published (MTA Q44, OR-key Q50, MSQ Q29)", () => {
+    const paper = data.papers["2026"] as { questions: { id: string; paperQno: number; type: string; key: { kind: string }; snapshot: { src: string; masked?: unknown[] }[] }[] };
+    expect(paper.questions).toHaveLength(65);
+    expect(paper.questions.map((q) => q.paperQno)).toEqual(Array.from({ length: 65 }, (_, i) => i + 1));
+    for (const q of paper.questions) {
+      expect(q.snapshot.length).toBeGreaterThan(0);
+      for (const s of q.snapshot) expect(data.imageExists!(s.src)).toBe(true);
+      expect(q.snapshot[0].masked?.length).toBe(1); // only the paper's own "Q.n" label is masked
+    }
+    const byId = new Map(paper.questions.map((q) => [q.id, q]));
+    expect(byId.get("MN2026-MN-Q44")!.key).toEqual({ kind: "mta", raw: "MTA*" });
+    expect(byId.get("MN2026-MN-Q50")!.key).toEqual({ kind: "range", alternatives: [{ lo: 3.1, hi: 3.4 }, { lo: 12.6, hi: 12.64 }] });
+    expect(byId.get("MN2026-MN-Q29")!.key).toEqual({ kind: "options", values: ["A", "C"] });
+    expect(byId.get("MN2026-MN-Q29")!.type).toBe("MSQ");
+  });
+
   it("2026 worked solutions: one per question, each checked against the official key", () => {
     const y = report.years.find((r) => r.year === 2026)!;
     expect(y.solutions).toBe(65);

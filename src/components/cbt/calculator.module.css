@@ -1,0 +1,162 @@
+/* Values from the reference calculator stylesheet (calc.css / calclayout.css), recorded 2026-12-03. */
+.window {
+  position: fixed;
+  z-index: 90;
+  width: 506px;
+  max-width: calc(100vw - 8px);
+  background: #dadada;
+  border: 1px solid #aaa;
+  border-bottom: 7px solid #999;
+  border-radius: 5px;
+  box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.1) inset, 0 4px 18px rgba(0, 0, 0, 0.25);
+  font-family: Arial, Helvetica, sans-serif;
+  user-select: none;
+}
+.titleBar {
+  background: #4286f3;
+  color: #fff;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: move;
+  font-size: 12px;
+  border-radius: 4px 4px 0 0;
+  touch-action: none;
+}
+.titleBtns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.helpBtn {
+  background: #fff;
+  color: #000;
+  border: 1px solid #c9c9c9;
+  border-radius: 3px;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  width: 54px;
+  height: 22px;
+  cursor: pointer;
+}
+.iconBtn {
+  background: none;
+  border: 0;
+  color: #fff;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  width: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+.pad {
+  padding: 10px 11px 12px;
+}
+.display {
+  display: block;
+  width: 100%;
+  height: 30px;
+  background: #fff;
+  border-color: #aaa;
+  border-style: solid;
+  border-width: 1px 1px 3px;
+  border-radius: 3px;
+  text-align: right;
+  padding-right: 5px;
+  font-size: 14px;
+  margin-bottom: 7px;
+  outline: none;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(11, 39px);
+  grid-template-rows: 25px repeat(5, 25px);
+  column-gap: 5px;
+  row-gap: 5px;
+  margin-top: 6px;
+}
+.key {
+  background: #f1f1f1;
+  border-color: #aaa;
+  border-style: solid;
+  border-width: 1px 1px 3px;
+  border-radius: 4px;
+  color: #444;
+  font: bold 10px Arial, Helvetica, sans-serif;
+  padding: 1px 2px;
+  cursor: pointer;
+  line-height: 1;
+}
+.key sup,
+.key sub {
+  font-size: 0.75em;
+}
+.key:hover {
+  background: #eaeaea;
+}
+.key:active {
+  border-bottom-width: 1px;
+  transform: translateY(2px);
+}
+.key:focus-visible {
+  outline: 2px solid #005a9e;
+  outline-offset: 1px;
+}
+.red {
+  background: #e74c3c;
+  border-color: #c0392b;
+  color: #fff;
+}
+.red:hover {
+  background: #d84536;
+}
+.green {
+  background: #2ecc71;
+  border-color: #27ae60;
+  color: #fff;
+  font-size: 20px;
+}
+.green:hover {
+  background: #29b866;
+}
+.angle {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 9px;
+  padding-left: 4px;
+}
+.angle input {
+  margin: 0 2px 0 0;
+  vertical-align: middle;
+}
+.memory {
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 12px;
+  height: 12px;
+  color: #333;
+  margin: -3px 0 0 2px;
+  pointer-events: none;
+}
+.help {
+  height: 263px;
+  overflow: auto;
+  padding: 10px 14px;
+  background: #fff;
+  font-size: 12px;
+  line-height: 1.45;
+  user-select: text;
+}
+.help h3 {
+  text-align: center;
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+.help ul {
+  margin: 0 0 8px 18px;
+  padding: 0;
+  list-style: disc;
+}
+.help p {
+  margin: 0 0 6px;
+}

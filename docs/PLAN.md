@@ -6,8 +6,11 @@ Status: **approved 2026-12-03**, with recommended decisions D1–D4. **Phase 1 c
 | Phase | State | Notes |
 |---|---|---|
 | P1 Foundation | ✅ done | Schemas, 20 year rule sets + 2027 reference (with source quotes), scoring, NAT handling, timer, attempt state machine, test builder, calculator engine, validator. 157 unit tests; typecheck, lint and build pass. |
+| P2 Exam UI | ✅ done | Login, instructions (two pages; paper-specific page generated from the rule set), exam screen, palette and legend, section tabs with summaries, NAT keypad, calculator, Question Paper and Instructions pop-ups, summary → confirm → completed, basic result. Autosave on every action, resume after refresh with an absolute deadline, Back-button and reload guard. GATE 2026 imported: 65 exact snapshots and key read by position and cross-checked. Clicked through end to end in the browser. |
 | P5 Solutions | 🟡 running | 2026: 65/65 written (63 agree with the key, 1 MTA explained, 1 key accepting two readings). Q36–65 were written after the key had been seen, so they are flagged `keySeenBeforeSolving`. |
-| D1 brochures | 🟡 running | Official GATE brochures 2015–2026 being located; nothing applied until you approve the sources. |
+| D1 brochures | ✅ applied 2026-12-04 (your approval) | 2015–2017 and 2019–2026 are now `brochure-confirmed`: 180 min, ⅓/⅔ for MCQ, 0 for NAT and MSQ, no MSQ partial credit. Each rule cites the brochure URL, archive copy, page and verbatim quote; `pipeline/apply_brochure_rules.py` reproduces it. **2017:** the brochure's ⅓/⅔ replace the printed −0.33/−0.66, which are kept in a note. **2018:** brochure lost, so it stays on the labelled 2027-reference fallback. Not stated in any brochure, so still the reference fallback for every year: whether answered-and-marked questions are evaluated, and the submit lock. |
+
+**Bank size:** 2026 snapshots take 6.0 MB as lossless WebP. Twenty years would be roughly 100–120 MB in git. That is acceptable for GitHub and Vercel, but Phase 3 will confirm the total before committing all years.
 
 **Navigation behaviours still to confirm on the reference (Phase 2).** They are configurable in `NavConfig` and currently set to the defaults below:
 1. Does Clear Response remove the saved answer immediately? (default: yes)
@@ -347,7 +350,7 @@ P1–P4 make a working, honest app. P5 and P5b are the long tail: 1,335 question
 - **D4. Source PDFs.** Recommended: keep them out of git, and fetch them by Drive ID with checksums. Note that if the repository is public, the manifest exposes your Drive folder's file IDs.
 
 ## 12. Known blockers and unverified items (at plan time)
-- **Rules:** unstated rules for 2015–2016 and 2018–2026 (D1). 2007 does not say how linked answers are scored.
+- **Rules:** ~~unstated rules for 2015–2016 and 2018–2026~~ resolved from the official brochures (D1), **except 2018**, whose brochure is lost. 2007 does not say how linked answers are scored.
 - **Keys:**
   - **No 2015 key file:** answers come from the marks inside the 2015 paper PDF.
   - 11 blank key cells and 2 key/option mismatches (2007–2010).

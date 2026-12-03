@@ -77,6 +77,10 @@ export const RuleSet = z.object({
   markedAnsweredEvaluated: z.object({ value: z.boolean().nullable(), source: RuleSource.nullable() }),
   submitLockedUntilEnd: z.object({ value: z.boolean().nullable(), source: RuleSource.nullable() }),
   notes: z.array(z.string()),
+  /** Official documents cited by this rule set (e.g. the year's GATE information brochure). */
+  references: z
+    .array(z.object({ title: z.string(), url: z.string(), archivedUrl: z.string().nullable(), accessed: z.string() }))
+    .optional(),
 });
 export type RuleSet = z.infer<typeof RuleSet>;
 
@@ -90,6 +94,8 @@ export const Img = z.object({
   sha256: z.string().regex(/^[0-9a-f]{64}$/),
   width: z.number().int().positive().optional(),
   height: z.number().int().positive().optional(),
+  /** Areas painted white in the snapshot (only the paper's own "Q.n" label), recorded for transparency. */
+  masked: z.array(z.object({ bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]), reason: z.string() })).optional(),
 });
 export type Img = z.infer<typeof Img>;
 

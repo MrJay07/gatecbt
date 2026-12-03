@@ -1,0 +1,4110 @@
+{
+ "year": 2026,
+ "code": "MN",
+ "ruleSetId": "MN2026",
+ "questions": [
+  {
+   "id": "MN2026-GA-Q1",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 1,
+     "bbox": [
+      73.5,
+      137.8,
+      521.4,
+      451.03
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 871,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        149.41,
+        95.33,
+        162.69
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Suresh said, “I did it yesterday.”"
+  },
+  {
+   "id": "MN2026-GA-Q2",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 2,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      593.02
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1393,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "To continue the sequence of tiles shown, the"
+  },
+  {
+   "id": "MN2026-GA-Q3",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 3,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      656.86
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1570,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Consider an art gallery whose walkways are shown"
+  },
+  {
+   "id": "MN2026-GA-Q4",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 4,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      379.49
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 800,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The 2nd of June is a Thursday in"
+  },
+  {
+   "id": "MN2026-GA-Q5",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 5,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      528.55
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1214,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A coin with heads facing up is shown"
+  },
+  {
+   "id": "MN2026-GA-Q6",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 6,
+     "bbox": [
+      73.5,
+      114.9,
+      521.4,
+      698.14
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1621,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        126.49,
+        95.3,
+        139.77
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Exacerbate : Mitigate :: ___________"
+  },
+  {
+   "id": "MN2026-GA-Q7",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 7,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      650.26
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1552,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A paper shown in Panel I is folded"
+  },
+  {
+   "id": "MN2026-GA-Q8",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 8,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      744.22
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1813,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a population, patients who have high cholesterol"
+  },
+  {
+   "id": "MN2026-GA-Q9",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 9,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      468.91
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1048,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        95.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Four people P, Q, R, and S, of"
+  },
+  {
+   "id": "MN2026-GA-Q10",
+   "year": 2026,
+   "section": "GA",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-GA-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 10,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      676.78
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1625,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Circles C1, C2, and C3, with centers O1,"
+  },
+  {
+   "id": "MN2026-MN-Q11",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 11,
+     "bbox": [
+      73.5,
+      114.9,
+      521.4,
+      756.12
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1782,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        126.49,
+        101.3,
+        139.77
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If I is an identity matrix, the polynomial"
+  },
+  {
+   "id": "MN2026-MN-Q12",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 12,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      742.78
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1809,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Let î and ĵ are the unit vectors"
+  },
+  {
+   "id": "MN2026-MN-Q13",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 13,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      746.88
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1820,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Differential Equations",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which one of the following is a non-linear,"
+  },
+  {
+   "id": "MN2026-MN-Q14",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 14,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      710.38
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1719,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mining Geology",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "As per the Mohs scale of hardness, the"
+  },
+  {
+   "id": "MN2026-MN-Q15",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 15,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      751.56
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1833,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the distribution with its corresponding probability density/mass"
+  },
+  {
+   "id": "MN2026-MN-Q16",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 16,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      762.48
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1863,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "As per the UNFC mineral resources classification system,"
+  },
+  {
+   "id": "MN2026-MN-Q17",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 17,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      762.48
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1863,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The best combination of explosive and initiation system"
+  },
+  {
+   "id": "MN2026-MN-Q18",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 18,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      770.64
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1886,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The firing sequence in a drivage is shown."
+  },
+  {
+   "id": "MN2026-MN-Q19",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 19,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      740.26
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1802,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mining Geology",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The igneous intrusion along the bedding plane of"
+  },
+  {
+   "id": "MN2026-MN-Q20",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 20,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      762.48
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1863,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In remote sensing, the order of the wavelength"
+  },
+  {
+   "id": "MN2026-MN-Q21",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 21,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      744.34
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1813,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A simply supported beam is shown. The location"
+  },
+  {
+   "id": "MN2026-MN-Q22",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 22,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      737.98
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1795,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a Slake Durability Index (SDI) test, a"
+  },
+  {
+   "id": "MN2026-MN-Q23",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 23,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      745.54
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1816,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Results from the permeability test of rock samples,"
+  },
+  {
+   "id": "MN2026-MN-Q24",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 24,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      725.74
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1761,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The ideal load – deformation characteristic curve of a"
+  },
+  {
+   "id": "MN2026-MN-Q25",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 25,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      737.98
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1795,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 20 m thick orebody is dipping at"
+  },
+  {
+   "id": "MN2026-MN-Q26",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 26,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      748.68
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1825,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A gradually expanding duct fitted to the outlet"
+  },
+  {
+   "id": "MN2026-MN-Q27",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 27,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      762.48
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1863,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The cobweb-like appearance in the radiograph of the"
+  },
+  {
+   "id": "MN2026-MN-Q28",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 28,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      750.0
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1829,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In firedamp explosion, the methane concentration in the"
+  },
+  {
+   "id": "MN2026-MN-Q29",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "MSQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 29,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      748.68
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1825,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "options",
+    "values": [
+     "A",
+     "C"
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which of the following statements about Fourier series"
+  },
+  {
+   "id": "MN2026-MN-Q30",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      150.45
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 163,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 153.0,
+      "hi": 156.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A circular curve having radius of curvature 1000"
+  },
+  {
+   "id": "MN2026-MN-Q31",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      157.9,
+      521.4,
+      391.32
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 649,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        169.57,
+        101.33,
+        182.85
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 3.0,
+      "hi": 3.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The expected time (P days) and standard deviation"
+  },
+  {
+   "id": "MN2026-MN-Q32",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      424.3,
+      521.4,
+      484.58
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 169,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        435.9,
+        101.33,
+        449.18
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 525.0,
+      "hi": 525.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The shaft of a motor rotating at 50"
+  },
+  {
+   "id": "MN2026-MN-Q33",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      517.8,
+      521.4,
+      605.69
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 245,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        529.38,
+        101.33,
+        542.66
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 6.4,
+      "hi": 6.8
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an underground mine, an airflow of 30"
+  },
+  {
+   "id": "MN2026-MN-Q34",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      638.9,
+      521.4,
+      751.68
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 314,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        650.49,
+        101.33,
+        663.77
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 334.0,
+      "hi": 337.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an underground mine atmosphere, the alcohol of"
+  },
+  {
+   "id": "MN2026-MN-Q35",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 31,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      350.33
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 719,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 132.0,
+      "hi": 133.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A belt is wrapped around a pulley as"
+  },
+  {
+   "id": "MN2026-MN-Q36",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 32,
+     "bbox": [
+      73.5,
+      114.9,
+      521.4,
+      676.18
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1560,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        126.49,
+        101.33,
+        139.77
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of the determinant of the Hessian"
+  },
+  {
+   "id": "MN2026-MN-Q37",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 33,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      762.84
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1864,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Numerical Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Given the data in the following Table, Newton’s"
+  },
+  {
+   "id": "MN2026-MN-Q38",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 34,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      631.06
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1498,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 1,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given x = [1, 2, 1]ᵀ, b = [−16, −3, 7]ᵀ,"
+  },
+  {
+   "id": "MN2026-MN-Q39",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 35,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      756.24
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1846,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.3,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mining Geology",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the type of rock with its metamorphic"
+  },
+  {
+   "id": "MN2026-MN-Q40",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 36,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      749.52
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1827,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an underground coal mine, the air quantities"
+  },
+  {
+   "id": "MN2026-MN-Q41",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 37,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      708.94
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1715,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the shaft sinking method with its applicability."
+  },
+  {
+   "id": "MN2026-MN-Q42",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 38,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      771.12
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1887,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A shovel needs to be selected from four"
+  },
+  {
+   "id": "MN2026-MN-Q43",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 39,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      770.64
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1886,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The in-situ stresses are determined by Flat-jack method"
+  },
+  {
+   "id": "MN2026-MN-Q44",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 40,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      732.34
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1780,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "mta",
+    "raw": "MTA*"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure",
+    "official-key-mta"
+   ],
+   "stemStart": "The observations from a correlation survey are shown."
+  },
+  {
+   "id": "MN2026-MN-Q45",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 41,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      152.36
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 169,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 197.0,
+      "hi": 200.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A closed-circuit self-contained breathing apparatus (SCBA) contains 2"
+  },
+  {
+   "id": "MN2026-MN-Q46",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 41,
+     "bbox": [
+      73.5,
+      159.7,
+      521.4,
+      439.32
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 778,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        171.37,
+        101.33,
+        184.65
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 62.0,
+      "hi": 64.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The borehole data for resource estimation for an"
+  },
+  {
+   "id": "MN2026-MN-Q47",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 41,
+     "bbox": [
+      73.5,
+      446.4,
+      521.4,
+      671.5
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 626,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        457.98,
+        101.33,
+        471.26
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 130.0,
+      "hi": 130.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A mine workshop needs to assign 4 jobs"
+  },
+  {
+   "id": "MN2026-MN-Q48",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 42,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      212.9
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 337,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.45,
+      "hi": 0.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Using linear regression (least squares), the best-fit line"
+  },
+  {
+   "id": "MN2026-MN-Q49",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 42,
+     "bbox": [
+      73.5,
+      226.6,
+      521.4,
+      298.92
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 202,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        238.24,
+        101.33,
+        251.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 7.0,
+      "hi": 7.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A plug dam is to be constructed in"
+  },
+  {
+   "id": "MN2026-MN-Q50",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 42,
+     "bbox": [
+      73.5,
+      332.1,
+      521.4,
+      457.46
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 349,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        343.72,
+        101.33,
+        357.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 3.1,
+      "hi": 3.4
+     },
+     {
+      "lo": 12.6,
+      "hi": 12.64
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A shovel costing (P) ₹ 20 crores has a"
+  },
+  {
+   "id": "MN2026-MN-Q51",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 42,
+     "bbox": [
+      73.5,
+      464.9,
+      521.4,
+      756.0
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 809,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        476.46,
+        101.33,
+        489.74
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 2.4,
+      "hi": 2.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "An economic block model along with extraction sequence"
+  },
+  {
+   "id": "MN2026-MN-Q52",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 43,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      195.45
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 288,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 145.0,
+      "hi": 145.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A main mechanical ventilator installed for an underground"
+  },
+  {
+   "id": "MN2026-MN-Q53",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 43,
+     "bbox": [
+      73.5,
+      228.7,
+      521.4,
+      318.36
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 250,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        240.4,
+        101.3,
+        253.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 8.0,
+      "hi": 10.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Dust particles from a blasting operation rise up"
+  },
+  {
+   "id": "MN2026-MN-Q54",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 43,
+     "bbox": [
+      73.5,
+      351.6,
+      521.4,
+      442.94
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 255,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        363.28,
+        101.33,
+        376.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 96.0,
+      "hi": 96.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a biochemical oxygen demand (BOD) test, 15"
+  },
+  {
+   "id": "MN2026-MN-Q55",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 43,
+     "bbox": [
+      73.5,
+      476.0,
+      521.4,
+      575.9
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 278,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        487.62,
+        101.33,
+        500.9
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 3640.0,
+      "hi": 3660.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A rake of wagons, with inter-wagon gap of"
+  },
+  {
+   "id": "MN2026-MN-Q56",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 56,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 43,
+     "bbox": [
+      73.5,
+      609.1,
+      521.4,
+      745.9
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 381,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        620.73,
+        101.33,
+        634.01
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 26.0,
+      "hi": 29.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A turbine pump is designed to generate water"
+  },
+  {
+   "id": "MN2026-MN-Q57",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 57,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 44,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      319.92
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 634,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 938.0,
+      "hi": 942.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The information for a dragline operation is given:"
+  },
+  {
+   "id": "MN2026-MN-Q58",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 58,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 44,
+     "bbox": [
+      73.5,
+      378.9,
+      521.4,
+      765.84
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1076,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        390.52,
+        101.33,
+        403.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 7.5,
+      "hi": 8.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In a bench blasting, as shown, 49 kg"
+  },
+  {
+   "id": "MN2026-MN-Q59",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 59,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 45,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      410.88
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 887,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 15.4,
+      "hi": 15.7
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A regular shaped cut and fill stope is"
+  },
+  {
+   "id": "MN2026-MN-Q60",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 60,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 45,
+     "bbox": [
+      73.5,
+      417.9,
+      521.4,
+      509.06
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 255,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        429.54,
+        101.33,
+        442.82
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.7,
+      "hi": 0.8
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A coal seam of 2.4 m thickness is"
+  },
+  {
+   "id": "MN2026-MN-Q61",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 61,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 45,
+     "bbox": [
+      73.5,
+      516.5,
+      521.4,
+      708.58
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 535,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        528.18,
+        101.33,
+        541.46
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 696.0,
+      "hi": 697.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A bord and pillar panel has 24 developed"
+  },
+  {
+   "id": "MN2026-MN-Q62",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 62,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 46,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      306.29
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 596,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        103.69,
+        101.33,
+        116.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 82.0,
+      "hi": 87.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Following observations were taken using a Tacheometer with"
+  },
+  {
+   "id": "MN2026-MN-Q63",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 63,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 46,
+     "bbox": [
+      73.5,
+      364.9,
+      521.4,
+      752.76
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 1078,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        376.48,
+        101.33,
+        389.76
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.0,
+      "hi": 4.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A truss PQR carries vertical load of 10"
+  },
+  {
+   "id": "MN2026-MN-Q64",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 64,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 47,
+     "bbox": [
+      73.5,
+      92.0,
+      521.4,
+      320.64
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 636,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        129.37,
+        101.33,
+        142.65
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 170.0,
+      "hi": 170.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Two blocks P and Q weighing 100 kN"
+  },
+  {
+   "id": "MN2026-MN-Q65",
+   "year": 2026,
+   "section": "MN",
+   "paperQno": 65,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2026/MN2026-MN-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2026.pdf",
+     "page": 47,
+     "bbox": [
+      73.5,
+      354.1,
+      521.4,
+      632.14
+     ],
+     "dpi": 200,
+     "sha256": "7eddb390dd527c85657736244b84b04e304bab5d29a199196ec823cd9f74fd1e",
+     "width": 1245,
+     "height": 773,
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        365.8,
+        101.33,
+        379.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.2,
+      "hi": 0.25
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2026ANSKEY.pdf",
+    "page": 2,
+    "method": "text-layer",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In a uniaxial compressive strength test, a 120"
+  }
+ ]
+}

@@ -4,14 +4,16 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run validate && next build",
+    "build": "npm run validate && npm run bank && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
     "validate": "tsx scripts/validate.ts",
-    "check": "npm run typecheck && npm run lint && npm test && npm run validate"
+    "check": "npm run typecheck && npm run lint && npm test && npm run validate",
+    "bank": "tsx scripts/build-bank.ts",
+    "predev": "npm run bank"
   },
   "dependencies": {
     "next": "16.5.0",

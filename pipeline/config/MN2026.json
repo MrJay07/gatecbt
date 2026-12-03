@@ -1,0 +1,15 @@
+{
+  "year": 2026,
+  "layout": "digital-table",
+  "paperPdf": "sources/pdf/papers/MN2026.pdf",
+  "keyPdf": "sources/pdf/keys/MN2026ANSKEY.pdf",
+  "dpi": 200,
+  "numColMin": 100,
+  "numColMax": 120,
+  "numColDefault": 107,
+  "rightDefault": 523,
+  "leftDefault": 72,
+  "contentTop": 91,
+  "footerTop": 790,
+  "padBottom": 6
+}

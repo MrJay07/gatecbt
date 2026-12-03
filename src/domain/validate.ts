@@ -53,6 +53,9 @@ export function validateAll(d: DataSet): ValidationReport {
     if (rs.marking.MCQ.negative && !rs.marking.MCQ.source) err(`rules/${id}`, "MCQ penalty has no source");
     if (rs.durationMinutes.value && !rs.durationMinutes.source) err(`rules/${id}`, "duration has no source");
     if (rs.status === "unstated" || rs.status === "partial") inc(`rules/${id}`, `rules ${rs.status} in the source paper; fallback to the 2027 reference is labelled in the app`);
+    if (rs.status === "brochure-confirmed" && !rs.references?.length) err(`rules/${id}`, "brochure-confirmed rules must cite the brochure in references");
+    for (const src of [rs.durationMinutes.source, rs.marking.MCQ.source, rs.marking.NAT.source, rs.marking.MSQ.source])
+      if (src?.kind === "brochure" && !src.quote) err(`rules/${id}`, "a brochure-sourced rule has no verbatim quote");
   }
 
   const years: ValidationReport["years"] = [];
@@ -111,7 +114,8 @@ export function validateAll(d: DataSet): ValidationReport {
       }
     } else inc(`solutions/MN${y}`, "no worked solutions yet");
 
-    const status = !rawPaper ? "not-imported" : qCount === rs.totals.questions && keysMissing === 0 && rs.status === "paper-stated" ? "complete" : "incomplete";
+    const rulesKnown = rs.status === "paper-stated" || rs.status === "brochure-confirmed";
+    const status = !rawPaper ? "not-imported" : qCount === rs.totals.questions && keysMissing === 0 && rulesKnown ? "complete" : "incomplete";
     years.push({ year: y, questions: qCount, expected: rs.totals.questions, keysMissing, solutions: solCount, rules: rs.status, status });
   }
   years.sort((a, b) => a.year - b.year);

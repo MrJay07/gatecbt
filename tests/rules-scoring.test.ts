@@ -31,19 +31,38 @@ describe("rule resolution (data-driven, from each paper)", () => {
     expect(negativeFor({ id: "MN2009-MN-Q58", type: "MCQ", marks: 2 }, r)).toBe(0);
   });
 
-  it("2017 keeps the penalties as printed (−0.33 / −0.66)", () => {
-    const r = resolveRules(loadRules("MN2017"), ref);
-    expect(r.mcqNegative).toEqual({ 1: 0.33, 2: 0.66 });
-    expect(negativeLabel({ id: "MN2017-MN-Q1", type: "MCQ", marks: 1 }, r)).toBe("0.33");
+  it("2017 uses the brochure's ⅓ / ⅔ (owner's decision) and keeps the printed −0.33 / −0.66 as a note", () => {
+    const rs = loadRules("MN2017");
+    const r = resolveRules(rs, ref);
+    expect(r.mcqNegative[1]).toBeCloseTo(1 / 3, 15);
+    expect(negativeLabel({ id: "MN2017-MN-Q1", type: "MCQ", marks: 1 }, r)).toBe("1/3");
+    expect(r.sources.mcqNegative?.kind).toBe("brochure");
+    expect(rs.notes.join(" ")).toMatch(/-0\.33 \/ -0\.66/);
   });
 
-  it("a year whose paper states nothing falls back to the 2027 reference and says so", () => {
-    const r = resolveRules(loadRules("MN2024"), ref);
+  it("2024: duration and all penalties come from the official brochure, with quotes; no fallback for them", () => {
+    const rs = loadRules("MN2024");
+    const r = resolveRules(rs, ref);
+    expect(rs.status).toBe("brochure-confirmed");
+    expect(r.durationMinutes).toBe(180);
+    expect(r.fallbackFields).not.toEqual(expect.arrayContaining(["duration"]));
+    for (const f of ["duration", "mcqNegative", "natNegative", "msqNegative"] as const) {
+      expect(r.sources[f]?.kind).toBe("brochure");
+      expect(r.sources[f]?.quote).toBeTruthy();
+    }
+    expect(rs.marking.MSQ.partialCredit).toBe(false);
+    expect(rs.references?.[0].url).toMatch(/gate2024\.iisc\.ac\.in/);
+    // not in any brochure → still the labelled reference fallback
+    expect(r.fallbackFields).toEqual(expect.arrayContaining(["markedAnsweredEvaluated", "submitLocked"]));
+  });
+
+  it("2018 (brochure lost) falls back to the 2027 reference and says so", () => {
+    const r = resolveRules(loadRules("MN2018"), ref);
     expect(r.durationMinutes).toBe(180);
     expect(r.fallbackFields).toEqual(expect.arrayContaining(["duration", "mcqNegative", "natNegative", "msqNegative"]));
     expect(r.sources.mcqNegative?.kind).toBe("fallback");
-    expect(negativeLabel({ id: "MN2024-MN-Q40", type: "MCQ", marks: 2 }, r)).toBe("2/3");
-    expect(negativeLabel({ id: "MN2024-MN-Q50", type: "NAT", marks: 2 }, r)).toBe("0");
+    expect(negativeLabel({ id: "MN2018-MN-Q40", type: "MCQ", marks: 2 }, r)).toBe("2/3");
+    expect(negativeLabel({ id: "MN2018-MN-Q50", type: "NAT", marks: 2 }, r)).toBe("0");
   });
 });
 

@@ -4,8 +4,13 @@
   "label": "GATE 2021 Mining Engineering (MN)",
   "sourcePaper": "sources/pdf/papers/MN2021.pdf",
   "durationMinutes": {
-    "value": null,
-    "source": null
+    "value": 180,
+    "source": {
+      "kind": "brochure",
+      "ref": "GATE 2021 Information Brochure Version 3 (updated 9 Sep 2020) - file hosted on Google Drive, linked from the official page below; downloaded live — https://drive.google.com/file/d/1-XqQ2FP5kh1vp-aQ3FhAvTqjFGp5H-IN/view; Brochure sec 5.1, PDF p.34 (printed p.26); also table 'Total Time (Minutes)' = 180 for row incl. MN, PDF p.6",
+      "quote": "All the papers of the GATE 2021 examination will be for 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+      "status": "machine-checked"
+    }
   },
   "totals": {
     "questions": 65,
@@ -51,9 +56,14 @@
       }
     },
     "MSQ": {
-      "negative": null,
-      "partialCredit": null,
-      "source": null
+      "negative": "0",
+      "partialCredit": false,
+      "source": {
+        "kind": "brochure",
+        "ref": "GATE 2021 Information Brochure Version 3 (updated 9 Sep 2020) - file hosted on Google Drive, linked from the official page below; downloaded live — https://drive.google.com/file/d/1-XqQ2FP5kh1vp-aQ3FhAvTqjFGp5H-IN/view; Brochure sec 5.2.1, PDF p.35-36 (printed p.27-28)",
+        "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... Note: There is NO negative marking for a wrong answer in MSQ questions. ... Note: There is NO negative marking for a wrong answer in NAT questions. ... However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... Also, there is NO partial credit in NAT questions.",
+        "status": "machine-checked"
+      }
     },
     "NAT": {
       "negative": "0",
@@ -85,6 +95,23 @@
     "value": null,
     "source": null
   },
-  "notes": [],
-  "status": "partial"
+  "notes": [
+    "The 2021 brochure confirms the MCQ penalties stated in the paper.",
+    "Rules confirmed from the official GATE 2021 information brochure (IIT Bombay); applied with the owner's approval on 2026-12-04."
+  ],
+  "status": "brochure-confirmed",
+  "references": [
+    {
+      "title": "GATE 2021 Information Brochure Version 3 (updated 9 Sep 2020) - file hosted on Google Drive, linked from the official page below; downloaded live",
+      "url": "https://drive.google.com/file/d/1-XqQ2FP5kh1vp-aQ3FhAvTqjFGp5H-IN/view",
+      "archivedUrl": null,
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "GATE 2021 official brochure page ('Click here to Download GATE 2021 Information Brochure Version 3 (updated on 9th September 2020)')",
+      "url": "https://gate.iitb.ac.in/brochure.php",
+      "archivedUrl": "https://web.archive.org/web/20200916073343/https://gate.iitb.ac.in/brochure.php",
+      "accessed": "2026-12-03"
+    }
+  ]
 }

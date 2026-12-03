@@ -1,0 +1,1046 @@
+[
+  {
+    "year": 2015,
+    "organising_institute": "IIT Kanpur",
+    "sources": [
+      {
+        "url": "http://gate.iitk.ac.in/GATE2015/docs/ib.pdf",
+        "archived_url": "https://web.archive.org/web/20140801003433/http://gate.iitk.ac.in:80/GATE2015/docs/ib.pdf",
+        "title": "GATE 2015 Information Brochure (Aug 2014 capture)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "http://gate.iitk.ac.in/GATE2015/announcement.php",
+        "archived_url": "https://web.archive.org/web/20150106120446/http://gate.iitk.ac.in/GATE2015/announcement.php?_=1420545883413",
+        "title": "GATE 2015 IIT Kanpur - Important Notification (announcement panel; same text also in 2015-01-26 capture)",
+        "official": true,
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "http://gate.iitk.ac.in/GATE2015/faqexam.php",
+        "archived_url": "https://web.archive.org/web/20150207112733/http://gate.iitk.ac.in:80/GATE2015/faqexam.php",
+        "title": "FAQ about GATE 2015 Examination (Feb 2015 capture; Aug/Sep 2014 captures said the opposite about calculators)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "http://gate.iitk.ac.in/GATE2015/qp_pattern.php",
+        "archived_url": "https://web.archive.org/web/20140807060957/http://gate.iitk.ac.in:80/GATE2015/qp_pattern.php",
+        "title": "GATE2015 Pattern of Question Papers and Marking Scheme (web page)",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "The GATE examination consists of a single paper of 3-hour duration that contains 65 questions carrying a maximum of 100 marks.",
+    "duration_location": "Brochure sec 5.2 'Duration and Examination Type', PDF p.23 (printed p.22)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.4.2, papers other than GG, XE, XL)",
+      "engineering_maths_marks": "around 15% of total (MN listed)",
+      "quote": "In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks are in General Aptitude (GA). ... In the papers bearing the codes AE, AG, BT, CE, CH, CS, EC, EE, IN, ME, MN, MT, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks).",
+      "location": "Brochure sec 5.3.1 (PDF p.23), 5.4.1 and 5.4.2 'Question Papers other than GG, XE and XL' (PDF p.25, printed p.24)"
+    },
+    "question_types": [
+      "MCQ",
+      "NAT"
+    ],
+    "types_quote": "The question paper will consist of both multiple choice questions (MCQ) and numerical answer type questions.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": null,
+      "nat": "none",
+      "msq_note": "MSQ not part of the 2015 pattern",
+      "quote": "For a wrong answer chosen for the multiple choice questions (MCQs), there would be negative marking. For 1-mark multiple choice questions, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark multiple choice questions, 2/3 mark will be deducted for a wrong answer. However, there is NO negative marking for a wrong answer in numerical answer type questions.",
+      "location": "Brochure sec 5.4.6, PDF p.26 (printed p.25)"
+    },
+    "nat_tolerance_quote": "An appropriate range will be considered while evaluating the numerical answer type questions so that the candidate is not penalized due to the usual round-off errors.",
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null,
+      "note": "MSQ not part of the 2015 pattern"
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "own non-programmable physical calculator allowed; on-line virtual calculator NOT available (official Jan 2015 notification superseded the Aug 2014 brochure, which said a virtual calculator would be provided)",
+      "quote": "GATE 2015 committee has decided to allow the candidates to use their own non-programmable calculator for the GATE 2015 examination and hence, please note that the on-line virtual calculator will not be available for GATE 2015.",
+      "supporting_quote": "Can I use a calculator during the examination? ... Yes. You can use your own non-programmable calculator.",
+      "superseded_quote": "NO. During the online GATE 2015 examination, all candidates will be provided with an online scientific calculator which has to be used to answer the questions.",
+      "location": "Announcement panel (Wayback 2015-01-06 and 2015-01-26); FAQ Q06 (Wayback 2015-02-07); superseded text: brochure FAQ 7.3 Q6, PDF p.80 (printed p.79)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "At the end of the 3-hour window, the computer will automatically close the screen from further actions.",
+      "location": "Brochure sec 5.2, PDF p.23"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "calculator: official sources conflict over time (brochure Aug 2014 = virtual calculator only; site notification Jan 2015 and FAQ Feb 2015 = own non-programmable calculator, no virtual calculator). The later notification is taken as the rule in force; the 2016 brochure also lists the virtual calculator as 'New in GATE 2016'."
+    ]
+  },
+  {
+    "year": 2016,
+    "organising_institute": "IISc Bangalore",
+    "sources": [
+      {
+        "url": "http://www.gate.iisc.ernet.in/wp-content/uploads/2015/08/Brochure.pdf",
+        "archived_url": "https://web.archive.org/web/20150806184923/http://www.gate.iisc.ernet.in:80/wp-content/uploads/2015/08/Brochure.pdf",
+        "title": "GATE 2016 Information Brochure (Aug 2015 capture)",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "The GATE examination consists of a single paper of 3-hour duration that contains 65 questions carrying a maximum of 100 marks.",
+    "duration_location": "Brochure sec 5.2, PDF p.22 (printed p.21)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.4.2, papers other than GG, XE, XL)",
+      "engineering_maths_marks": "around 15% of total (MN listed)",
+      "quote": "In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA). ... In the papers bearing the codes AE, AG, BT, CE, CH, CS, EC, EE, IN, ME, MN, MT, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks).",
+      "location": "Brochure sec 5.3.1 (PDF p.22), 5.4.1 and 5.4.2 (PDF p.24, printed p.23)"
+    },
+    "question_types": [
+      "MCQ",
+      "NAT"
+    ],
+    "types_quote": "The question paper will consist of both multiple choice questions (MCQ) and numerical answer type (NAT) questions.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": null,
+      "nat": "none",
+      "msq_note": "MSQ not part of the 2016 pattern",
+      "quote": "For a wrong answer chosen for the multiple choice questions (MCQs), there would be negative marking. For 1-mark multiple choice questions, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark multiple choice questions, 2/3 mark will be deducted for a wrong answer. However, there is NO negative marking for a wrong answer in numerical answer type questions.",
+      "location": "Brochure sec 5.4.6, PDF p.25 (printed p.24)"
+    },
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null,
+      "note": "MSQ not part of the 2016 pattern"
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual (online) calculator only; physical calculators not allowed",
+      "quote": "An online virtual calculator will be available to examinees at the time of examination. No physical calculator will be allowed.",
+      "supporting_quote": "NO. During the online GATE 2016 examination, all candidates will be provided with an online scientific calculator which has to be used to answer the questions. No physical calculator will be allowed inside the examination hall.",
+      "location": "Brochure 'New in GATE 2016' box, PDF p.4 (printed p.3); FAQ Q7, PDF p.31-32"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "At the end of the 3-hour window, the computer will automatically close the screen from further actions.",
+      "location": "Brochure sec 5.2, PDF p.22"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Only the Aug 2015 brochure version was retrieved; later revisions (if any) not checked."
+    ]
+  },
+  {
+    "year": 2017,
+    "organising_institute": "IIT Roorkee",
+    "sources": [
+      {
+        "url": "http://gate.iitr.ernet.in/wp-content/uploads/2016/08/Brochure-GATE2017.pdf",
+        "archived_url": "https://web.archive.org/web/20160804032138/http://gate.iitr.ernet.in:80/wp-content/uploads/2016/08/Brochure-GATE2017.pdf",
+        "title": "GATE 2017 Information Brochure (Aug 2016 capture)",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "The GATE examination consists of a single paper of 3-hour duration that contains 65 questions carrying a maximum of 100 marks.",
+    "duration_location": "Brochure sec 5.2 'Duration and Marks', PDF p.36 (printed p.36)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.4.2, papers other than GG, XE, XL)",
+      "engineering_maths_marks": "around 15% of total (MN listed)",
+      "quote": "In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA). ... In the papers bearing the codes AE, AG, BT, CE, CH, CS, EC, EE, IN, ME, MN, MT, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks).",
+      "location": "Brochure sec 5.3 (PDF p.37), 5.4.1 and 5.4.2 (PDF p.39)"
+    },
+    "question_types": [
+      "MCQ",
+      "NAT"
+    ],
+    "types_quote": "The question paper will consist of both multiple choice questions (MCQ) and numerical answer type (NAT) questions.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": null,
+      "nat": "none",
+      "msq_note": "MSQ not part of the 2017 pattern",
+      "quote": "For a wrong answer chosen for the multiple choice questions (MCQs), there would be negative marking. For 1-mark multiple choice questions, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark multiple choice questions, 2/3 mark will be deducted for a wrong answer. However, there is NO negative marking for a wrong answer in numerical answer type questions.",
+      "location": "Brochure sec 5.4.6, PDF p.41"
+    },
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null,
+      "note": "MSQ not part of the 2017 pattern"
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual on-screen calculator only; physical calculators prohibited",
+      "quote": "A virtual on screen calculator only shall be used during examination. The candidates shall use ONLY virtual calculator to be provided by GATE. Physical calculator, mobile phone and wrist watches with calculation facility are strictly prohibited and candidates possessing these in the examination hall (even if not using) shall be disqualified.",
+      "location": "Brochure sec 3 'Basic Features of GATE 2017', PDF p.10"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "At the end of the 3-hour window, the computer will automatically close the screen from further actions.",
+      "location": "Brochure sec 5.2, PDF p.36"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Only the Aug 2016 brochure version was retrieved; later revisions (if any) not checked."
+    ]
+  },
+  {
+    "year": 2018,
+    "organising_institute": "IIT Guwahati",
+    "sources": [
+      {
+        "url": "http://gate.iitg.ac.in/?page_id=73",
+        "archived_url": "https://web.archive.org/web/20170917103646/http://gate.iitg.ac.in/?page_id=73",
+        "title": "GATE2018 'Examination' page - FAQs about GATE 2018 Examination",
+        "official": true,
+        "accessed": "2026-12-04"
+      },
+      {
+        "url": "http://gate.iitg.ac.in/",
+        "archived_url": "https://web.archive.org/web/20170902151929/http://gate.iitg.ac.in/",
+        "title": "GATE2018 home page (its 'Brochure' link points to drive.google.com/file/d/0B2kqrqyN1YIJTlF5Y09NaS1yUms - now HTTP 403/404; archived copies of that link are also 403)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": null,
+    "duration_quote": null,
+    "duration_location": null,
+    "pattern": {
+      "total_questions": null,
+      "total_marks": null,
+      "ga_questions": null,
+      "ga_marks": null,
+      "ga_1mark_questions": null,
+      "ga_2mark_questions": null,
+      "subject_questions": null,
+      "subject_marks": null,
+      "subject_1mark_questions": null,
+      "subject_2mark_questions": null,
+      "subject_split_basis": null,
+      "engineering_maths_marks": null,
+      "quote": null,
+      "location": null
+    },
+    "question_types": null,
+    "types_quote": null,
+    "negative_marking": {
+      "mcq_1mark": null,
+      "mcq_2mark": null,
+      "msq": null,
+      "nat": null,
+      "quote": null,
+      "location": null
+    },
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; physical calculators not permitted",
+      "quote": "NO. During the online GATE 2018 examination, all candidates will be provided with a virtual scientific calculator which has to be used to answer the questions. Mobile phones, physical calculators, wristwatches, or any other electronic items are NOT permitted inside the examination hall.",
+      "location": "GATE2018 site, Examination/FAQ page, Q07 (Wayback 2017-09-17)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": null,
+      "quote": null
+    },
+    "confidence": "low",
+    "gaps": [
+      "GATE 2018 Information Brochure could not be retrieved: the official site linked it via Google Drive, which now returns 403/404, and no copy exists in the Wayback Machine. No other GATE2018 page found (Pre Exam, Admit Card, Mock Exam, Post Exam, Exam schedule, Syllabi, answer-key and qualifying-marks pages) states the pattern.",
+      "duration_minutes: not found in an official 2018 source",
+      "pattern (questions/marks/GA split/1-2 mark counts): not found in an official 2018 source",
+      "question_types: not found in an official 2018 source",
+      "negative_marking (MCQ/NAT): not found in an official 2018 source",
+      "msq_partial_credit: not found",
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "auto-termination at end of time: not found in an official 2018 source"
+    ]
+  },
+  {
+    "year": 2019,
+    "organising_institute": "IIT Madras",
+    "sources": [
+      {
+        "url": "http://gate.iitm.ac.in/gate2019/pdfs/GATE_2019_Information_Brochure.pdf",
+        "archived_url": "https://web.archive.org/web/20190819142749/http://gate.iitm.ac.in:80/gate2019/pdfs/GATE_2019_Information_Brochure.pdf",
+        "title": "GATE 2019 Information Brochure",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All the papers of the GATE 2019 examination will be for 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1 'Examination Duration', PDF p.22 (printed p.19)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than GG, XE, XL)",
+      "engineering_maths_marks": "around 15% of total (MN listed)",
+      "quote": "In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA), which is intended to test the Language and Analytical Skills. ... In the papers bearing the codes AE, AG, BT, CE, CH, CS, EC, EE, IN, ME, MN, MT, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of both the MCQ and NAT Questions.",
+      "location": "Brochure sec 5.2.2 (PDF p.23, printed p.20), 5.3.1 and 5.3.2 (PDF p.24, printed p.21)"
+    },
+    "question_types": [
+      "MCQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2019 would contain questions of two different types in all the papers: ... (i) Multiple Choice Questions (MCQ) carrying 1 or 2 marks each in all the papers and sections. ... (ii) Numerical Answer Type (NAT) Questions carrying 1 or 2 marks each in all the papers and sections.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": null,
+      "nat": "none",
+      "msq_note": "MSQ not part of the 2019 pattern",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.22 (printed p.19)"
+    },
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null,
+      "note": "MSQ not part of the 2019 pattern"
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, wristwatches, mobile phones or any other electronic devices are NOT allowed inside the examination hall.",
+      "location": "Brochure sec 5, PDF p.21 (printed p.18)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "Since the examination is an ONLINE computer based test, at the end of the stipulated time (3-hours), computer will automatically close the screen inhibiting any further action.",
+      "location": "Brochure sec 5.1, PDF p.22"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ"
+    ]
+  },
+  {
+    "year": 2020,
+    "organising_institute": "IIT Delhi",
+    "sources": [
+      {
+        "url": "http://gate.iitd.ac.in/PDFs/GATE_2020_IB.pdf",
+        "archived_url": "https://web.archive.org/web/20190725073850/http://gate.iitd.ac.in/PDFs/GATE_2020_IB.pdf",
+        "title": "GATE 2020 Information Brochure (Jul 2019 capture)",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All the papers of the GATE 2020 examination will be for 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1, PDF p.25 (printed p.19)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than GG, XE, XL)",
+      "engineering_maths_marks": "around 15% of total (MN listed)",
+      "quote": "In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA), which is intended to test the Language and Analytical Skills. ... In the papers bearing the codes AE, AG, BM, BT, CE, CH, CS, EC, EE, IN, ME, MN, MT, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining around 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of both the MCQ and NAT Questions.",
+      "location": "Brochure sec 5.2.2 (PDF p.26, printed p.20), 5.3.1 and 5.3.2 (PDF p.27, printed p.21)"
+    },
+    "question_types": [
+      "MCQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2020 would contain questions of two different types in all the papers: ... (i) Multiple Choice Questions (MCQ) carrying 1 or 2 marks each in all the papers and sections. ... (ii) Numerical Answer Type (NAT) Questions carrying 1 or 2 marks each in all the papers and sections.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": null,
+      "nat": "none",
+      "msq_note": "MSQ not part of the 2020 pattern",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.25-26 (printed p.19-20)"
+    },
+    "msq_partial_credit": {
+      "value": null,
+      "quote": null,
+      "note": "MSQ not part of the 2020 pattern"
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, wristwatches, mobile phones or any other electronic devices are NOT allowed in side the examination hall.",
+      "location": "Brochure sec 5, PDF p.25 (printed p.19)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "Since the examination is an ONLINE computer based test, at the end of the stipulated time (3-hours), computer will automatically close the screen inhibiting any further action.",
+      "location": "Brochure sec 5.1, PDF p.25"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Only the Jul 2019 brochure version was retrieved; later revisions (if any) not checked."
+    ]
+  },
+  {
+    "year": 2021,
+    "organising_institute": "IIT Bombay",
+    "sources": [
+      {
+        "url": "https://drive.google.com/file/d/1-XqQ2FP5kh1vp-aQ3FhAvTqjFGp5H-IN/view",
+        "archived_url": null,
+        "title": "GATE 2021 Information Brochure Version 3 (updated 9 Sep 2020) - file hosted on Google Drive, linked from the official page below; downloaded live",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate.iitb.ac.in/brochure.php",
+        "archived_url": "https://web.archive.org/web/20200916073343/https://gate.iitb.ac.in/brochure.php",
+        "title": "GATE 2021 official brochure page ('Click here to Download GATE 2021 Information Brochure Version 3 (updated on 9th September 2020)')",
+        "official": true,
+        "accessed": "2026-12-03"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All the papers of the GATE 2021 examination will be for 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1, PDF p.34 (printed p.26); also table 'Total Time (Minutes)' = 180 for row incl. MN, PDF p.6",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than GG, XE, XH, XL)",
+      "engineering_maths_marks": 13,
+      "quote": "Number of Questions 10 (GA) + 55 (subject) = 65 Questions ... In the papers bearing the codes AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, IN, ME, MN, MT, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining around 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of some MCQ type questions, while the remaining may be MSQ and / or NAT questions.",
+      "table_quote": "Distribution of Marks in all Papers EXCEPT papers AR, CY, EY, GG, MA, PH, XH and XL: General Aptitude: 15 Marks + Engineering Mathematics: 13 Marks + Subject Questions: 72 Marks = Total: 100 Marks [table cells, PDF p.5]",
+      "location": "Pattern table PDF p.5; sec 5.2.2 (PDF p.36, printed p.28); 5.3.1, 5.3.2 (PDF p.37, printed p.29)"
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2021 may contain questions of THREE different types in all the papers:",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... Note: There is NO negative marking for a wrong answer in MSQ questions. ... Note: There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.35-36 (printed p.27-28)"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... Also, there is NO partial credit in NAT questions."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, any type of watches, wallets, mobile phones or any electronic / communication devices are NOT allowed inside the examination hall.",
+      "location": "Brochure sec 5, PDF p.34 (printed p.26)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "Since the examination is an ONLINE computer based test (CBT), at the end of the stipulated time (3-hours), the computer screen will automatically close the examination inhibiting any further action.",
+      "location": "Brochure sec 5.1, PDF p.34"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Brochure file itself is on Google Drive (no Wayback copy of the PDF); provenance is via the archived official brochure.php page that links to it."
+    ]
+  },
+  {
+    "year": 2022,
+    "organising_institute": "IIT Kharagpur",
+    "sources": [
+      {
+        "url": "https://gate.iitkgp.ac.in/documents/GATE-2022_brochure.pdf",
+        "archived_url": "https://web.archive.org/web/20210802113016/https://gate.iitkgp.ac.in/documents/GATE-2022_brochure.pdf",
+        "title": "GATE 2022 Information Brochure (Aug 2021 capture)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate.iitkgp.ac.in/documents/ANS/MN_ANS_GATE2022.pdf",
+        "archived_url": "https://web.archive.org/web/20220318133117/https://gate.iitkgp.ac.in/documents/ANS/MN_ANS_GATE2022.pdf",
+        "title": "GATE 2022 MN answer key (checked only for 'MTA' entries)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All the papers of the GATE 2022 examination will be of 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1, PDF p.32 (printed p.25 of 171); table 'Total Time (Minutes)' 180, PDF p.5",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than AR, GE, GG, XE, XH, XL)",
+      "engineering_maths_marks": 13,
+      "quote": "Number of Questions 10 (GA) + 55 (subject) = 65 Questions ... In the papers bearing the codes AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, GE, IN, ME, MN, MT, NM, PE, PI, TF and XE, the Engineering Mathematics will carry around 15% of the total marks, the General Aptitude section will carry 15% of the total marks and the remaining around 70% of the total marks is devoted to the subject of the paper. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of some MCQ type questions, while the remaining may be MSQ and / or NAT questions.",
+      "table_quote": "Distribution of Marks in all Papers EXCEPT papers AR, CY, EY, GG, MA, PH, XH and XL: General Aptitude: 15 Marks + Engineering Mathematics: 13 Marks + Subject Questions: 72 Marks = Total: 100 Marks [table cells, PDF p.4]",
+      "location": "Pattern table PDF p.4; sec 5.2.2 (PDF p.34); 5.3.1, 5.3.2 (PDF p.35, printed p.28)"
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2022 may contain questions of THREE different types in all the papers:",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... Note: There is NO negative marking for a wrong answer in MSQ questions. ... Note: There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.33-34 (printed p.26-27)"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... Also, there is NO partial credit in NAT questions."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null,
+      "note": "No policy statement in brochure. The archived official MN answer key (Mar 2022) contains no 'MTA' entries."
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, any type of watches, wallets, mobile phones or any electronic / communication devices are NOT allowed inside the examination hall.",
+      "location": "Brochure sec 5, PDF p.32 (printed p.25)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "Since the examination is an ONLINE computer based test (CBT), at the end of the stipulated time (3-hours), the computer screen will automatically close the examination inhibiting any further action.",
+      "location": "Brochure sec 5.1, PDF p.32"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Only the Aug 2021 brochure version was retrieved; later revisions (if any) not checked."
+    ]
+  },
+  {
+    "year": 2023,
+    "organising_institute": "IIT Kanpur",
+    "sources": [
+      {
+        "url": "https://gate.iitk.ac.in/doc/GATE_2023_brochure_V2B.pdf",
+        "archived_url": "https://web.archive.org/web/20230116165621/https://gate.iitk.ac.in/doc/GATE_2023_brochure_V2B.pdf",
+        "title": "GATE 2023 Information Brochure V2B (Jan 2023 capture; earlier Sep 2022 captures are truncated)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All the papers of the GATE 2023 examination will be of 3 hours duration and they consist of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1, PDF p.37 (printed p.29); table 'Total Time (Minutes)' 180 for row incl. MN, PDF p.6",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than AR, GE, GG, XE, XH, XL)",
+      "engineering_maths_marks": 13,
+      "quote": "Number of Questions 10 (GA) + 55 (Subject) = 65 Questions ... In all the papers, there will be a total of 65 questions carrying 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA) ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of some MCQ type questions, while the remaining may be MSQ and / or NAT questions.",
+      "table_quote": "Distribution of Marks in all Papers EXCEPT papers AR, CY, EY, GG, MA, PH, ST, XH and XL: General Aptitude: 15 Marks + Engineering Mathematics*: 13 Marks + Subject Questions: 72 Marks = Total: 100 Marks [table cells, PDF p.5]",
+      "location": "Pattern table PDF p.5 (printed iv); sec 5.2.2 (PDF p.38); 5.3.1, 5.3.2 (PDF p.40, printed p.32)",
+      "note": "Sec 5.2.2 text says Engineering Mathematics is '15%' of the subject part, while the pattern table says 13 marks; table value recorded."
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2023 may contain questions of THREE different types in all the papers:",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... Note 5.2: There is NO negative marking for a wrong answer in MSQ questions. ... Note 5.3: There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.37-38 (printed p.29-30)"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... Also, there is NO partial credit in NAT questions."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, any type of watches, wallets, mobile phones or any electronic / communication devices are NOT allowed inside the examination hall.",
+      "location": "Brochure sec 5, PDF p.36 (printed p.28)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "Since the examination is a computer-based test (CBT), at the end of the stipulated time (3-hours), the computer screen will automatically close the examination inhibiting any further action.",
+      "location": "Brochure sec 5.1, PDF p.37"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "Live site gate.iitk.ac.in did not resolve; Wayback copy used."
+    ]
+  },
+  {
+    "year": 2024,
+    "organising_institute": "IISc Bangalore",
+    "sources": [
+      {
+        "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf",
+        "archived_url": "https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf",
+        "title": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate2024.iisc.ac.in/faqs/",
+        "archived_url": null,
+        "title": "GATE 2024 FAQs (live)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All test papers of GATE 2024 will be of three hours duration (four hours in case of candidates availing compensatory time), consisting of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 11, PDF p.23",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "DERIVED, not stated: 55 subject questions worth 85 marks, each 1 or 2 marks => 25 x 1 + 30 x 2. The 2024 brochure gives no explicit 1-/2-mark count for MN-type papers.",
+      "engineering_maths_marks": 13,
+      "quote": "10 (General Aptitude) + 55 (Subject) = 65 Questions ... In test papers AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, GE, IN, ME, MN, MT, NM, PE, PI and TF, the General Aptitude section will carry 15 marks and the remaining 85 marks are devoted to the subject component, out of which Engineering Mathematics will carry 13 marks. ... In all test papers, GA questions carry a total of 15 marks. The GA section includes 5 questions carrying 1 mark each and 5 questions carrying 2 marks each.",
+      "location": "Pattern table PDF p.7; sec 12.3 (PDF p.24); GA (PDF p.25)"
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2024 test papers contain questions of three types: Multiple Choice Questions (MCQs); Multiple Select Questions (MSQs); and Numerical Answer Type (NAT).",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "For a wrong answer chosen in a MCQ, there will be negative marking. For a 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in MSQ questions. ... There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 12.1, PDF p.24"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of answers. ... There is no partial marking for any question."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; physical calculators prohibited",
+      "quote": "A virtual scientific calculator will be available on the computer screen. Calculators, mobile phones, Blue-tooth devices, electronic/communication devices, wallets, books, papers, loose sheets, data or handbooks, tables, pen/pencil box/pouch, analog/digital/smart watches are strictly prohibited in the exam halls and candidates found in possession of such devices will be disqualified regardless of whether they use them or not.",
+      "supporting_quote": "NO. During the online GATE 2024 examination, all candidates will be provided with a virtual scientific calculator which has to be used to answer the questions.",
+      "location": "Brochure sec 11, PDF p.23 (PDF text layer drops 'fi' ligatures; restored in quote); FAQ page"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "After the examination duration has elapsed, the examination will terminate automatically.",
+      "location": "Brochure sec 11, PDF p.23"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ",
+      "subject 1-mark/2-mark counts are arithmetically derived, not stated for 2024"
+    ]
+  },
+  {
+    "year": 2025,
+    "organising_institute": "IIT Roorkee",
+    "sources": [
+      {
+        "url": "https://gate2025.iitr.ac.in/doc/download/GATE2025_InformationBrochure.pdf",
+        "archived_url": "https://web.archive.org/web/20240821023043/https://gate2025.iitr.ac.in/doc/download/GATE2025_InformationBrochure.pdf",
+        "title": "GATE 2025 Information Brochure (linked from live Download page)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate2025.iitr.ac.in/doc/2025/2025_Key/MN_Keys.pdf",
+        "archived_url": null,
+        "title": "GATE 2025 MN answer key (checked only for 'MTA' entries)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All test papers of the GATE 2025 examination will be of 3 hours duration (4 hours in case of candidates availing compensatory time), consisting of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 5.1, PDF p.30 (printed p.24)",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "stated (sec 5.3.2, papers other than AR, GE, GG, XE, XH, XL)",
+      "engineering_maths_marks": 13,
+      "quote": "10 (General Aptitude) + 55 (Subject) = 65 Questions ... In test papers AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, GE, IN, ME, MN, MT, NM, PE, PI and TF, the General Aptitude section will carry 15 marks and the remaining 85 marks are devoted to the subject component, out of which Engineering Mathematics will carry 13 marks. ... The GA section includes 5 questions carrying 1-mark each (sub-total 5 marks) and 5 questions carrying 2-marks each (sub-total 10 marks). ... These papers would contain 25 questions carrying 1-mark each (sub-total 25 marks) and 30 questions carrying 2-marks each (sub-total 60 marks) consisting of some MCQ type questions, while the remaining may be MSQ and/or NAT questions.",
+      "location": "Pattern table PDF p.4 (printed iii); sec 5.2.2 (PDF p.31); 5.3.1, 5.3.2 (PDF p.32, printed p.26)"
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2025 test papers contain three types of questions: Multiple Choice Questions (MCQs); Multiple Select Questions (MSQs); and Numerical Answer Type (NAT).",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "Negative Marking for Wrong Answers: There will be negative marking for a wrong chosen answer in MCQ. For 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... Note 5.2: There is NO negative marking for a wrong answer in MSQ. ... Note 5.3: There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 5.2.1, PDF p.30-31 (printed p.24-25)"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... There is no partial marking for any question."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": null,
+      "quote": null,
+      "note": "No policy statement in brochure. The official 2025 MN answer key contains no 'MTA' entries."
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; personal calculators not allowed",
+      "quote": "A Virtual Scientific Calculator will be available on the computer screen during the examination. Candidates have to use the same during the examination. Personal calculators, any type of watches, wallets, mobile phones, bluetooth devices or any electronic/ communication devices are NOT allowed inside the examination hall.",
+      "location": "Brochure sec 5, PDF p.29 (printed p.23)"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "After the examination duration has elapsed, the examination will terminate automatically.",
+      "location": "Brochure sec 5.1, PDF p.30"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ"
+    ]
+  },
+  {
+    "year": 2026,
+    "organising_institute": "IIT Guwahati",
+    "sources": [
+      {
+        "url": "https://gate2026.iitg.ac.in/doc/IB/GATE2026-IB-10102025.pdf",
+        "archived_url": null,
+        "title": "GATE 2026 Information Brochure (10 Oct 2025 version; linked from live Download page)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate2026.iitg.ac.in/question-paper-pattern.html",
+        "archived_url": null,
+        "title": "GATE 2026 Question Paper Pattern (live)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate2026.iitg.ac.in/faqs.html",
+        "archived_url": null,
+        "title": "GATE 2026 FAQs (live)",
+        "official": true,
+        "accessed": "2026-12-03"
+      },
+      {
+        "url": "https://gate2026.iitg.ac.in/doc/download/2026/Keys/MN_Keys.pdf",
+        "archived_url": null,
+        "title": "GATE 2026 MN answer key, linked from QPs-answer-keys.html (live)",
+        "official": true,
+        "accessed": "2026-12-04"
+      }
+    ],
+    "duration_minutes": 180,
+    "duration_quote": "All test papers of GATE 2026 will be of the duration of three hours (four hours in case of candidates availing compensatory time), consisting of 65 questions for a total of 100 marks.",
+    "duration_location": "Brochure sec 7.1, PDF p.26 (printed p.22); website pattern table gives 'Total Time* (Minutes)' 180 for the row including MN",
+    "pattern": {
+      "total_questions": 65,
+      "total_marks": 100,
+      "ga_questions": 10,
+      "ga_marks": 15,
+      "ga_1mark_questions": 5,
+      "ga_2mark_questions": 5,
+      "subject_questions": 55,
+      "subject_marks": 85,
+      "subject_1mark_questions": 25,
+      "subject_2mark_questions": 30,
+      "subject_split_basis": "DERIVED, not stated: 55 subject questions worth 85 marks, each 1 or 2 marks => 25 x 1 + 30 x 2. The 2026 brochure gives no explicit 1-/2-mark count for MN-type papers.",
+      "engineering_maths_marks": 13,
+      "quote": "10 (General Aptitude) + 55 (Subject) = 65 Questions ... Every test paper has 65 questions carrying a total of 100 marks, out of which 10 questions carrying a total of 15 marks will be on General Aptitude (GA) ... In test papers AE, AG, BM, BT, CE, CH, CS, EC, EE, ES, IN, ME, MN, MT, NM, PE, PI, and TF, the General Aptitude section will carry 15 marks and the remaining 85 marks are devoted to the subject component, out of which Engineering Mathematics will carry 13 marks. ... In all test papers, GA questions carry a total of 15 marks. The GA section includes 5 questions carrying 1 mark each and 5 questions carrying 2 marks each.",
+      "location": "Pattern table PDF p.8 (printed p.4); sec 7.3 (PDF p.27-28); 7.3.1 (PDF p.28, printed p.24)",
+      "website_quote": "For a 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. ... For a 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is no negative marking for wrong answer(s) to MSQ or NAT questions. ... There is no partial marking in MSQ."
+    },
+    "question_types": [
+      "MCQ",
+      "MSQ",
+      "NAT"
+    ],
+    "types_quote": "GATE 2026 test papers contain questions of three types: Multiple Choice Questions (MCQs); Multiple Select Questions (MSQs); and Numerical Answer Type (NAT) questions.",
+    "negative_marking": {
+      "mcq_1mark": "1/3",
+      "mcq_2mark": "2/3",
+      "msq": "none",
+      "nat": "none",
+      "quote": "Negative Marking for Wrong Answers: For a wrong answer chosen in a MCQ, there will be negative marking. For a 1-mark MCQ, 1/3 of a mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 of a mark will be deducted for a wrong answer. ... Note: There is NO negative marking for a wrong answer in MSQ. ... Note: There is NO negative marking for a wrong answer in NAT questions.",
+      "location": "Brochure sec 7.2.1, PDF p.26-27 (printed p.22-23)"
+    },
+    "msq_partial_credit": {
+      "value": "none (all-or-nothing)",
+      "quote": "However, there is NO partial credit for choosing partially correct combinations of choices or any single wrong choice. ... There are NO partial marks in this type of question. ... There is no partial marking for any question."
+    },
+    "marked_for_review_evaluated": {
+      "value": null,
+      "quote": null
+    },
+    "marks_to_all": {
+      "value": "No general policy statement. The official 2026 MN answer key marks one question 'MTA' (Q.44, MCQ, 2 marks).",
+      "quote": "44 1 MCQ MN MTA* 2 ... *MTA= Marks To All",
+      "location": "MN_Keys.pdf (raw text order); a -layout extraction misaligns this row, raw extraction confirms Q.44"
+    },
+    "calculator": {
+      "value": "virtual scientific calculator only; physical calculators prohibited",
+      "quote": "A virtual scientific calculator will be available on the computer screen. Calculators, mobile phones, Bluetooth devices, electronic/communication devices, wallets, books, papers, loose sheets, data or handbooks, tables, pen/pencil box/pouch, analog/digital/smart watches are strictly prohibited in the exam halls and candidates found in possession of such devices will be disqualified regardless of whether they use them or not.",
+      "supporting_quote": "NO. Candidates are not allowed to bring a physical calculator inside the examination hall. During the online GATE 2026 examination, all candidates will be provided with a virtual scientific calculator which has to be used to answer the questions.",
+      "location": "Brochure sec 7, PDF p.26 (printed p.22); FAQ page"
+    },
+    "submit_locked_until_end": {
+      "value": null,
+      "quote": null
+    },
+    "auto_terminates_at_end": {
+      "value": true,
+      "quote": "After the examination duration has elapsed, the examination will terminate automatically.",
+      "location": "Brochure sec 7.1, PDF p.26"
+    },
+    "confidence": "high",
+    "gaps": [
+      "marked_for_review_evaluated: no statement found in the official brochure/FAQ/website pages checked",
+      "submit_locked_until_end: no statement about a Submit button found in official sources checked (only that the exam terminates/closes automatically at the end of the time)",
+      "marks_to_all: no general 'marks to all' policy statement found in the official brochure/FAQ (only the per-question MTA flag in the answer key)",
+      "subject 1-mark/2-mark counts are arithmetically derived, not stated for 2026",
+      "The official mock-test links (cdn4.digialm.com, TCS iON) returned HTTP 403 to automated fetch, so the on-screen exam instructions (review/submit behaviour) could not be read."
+    ]
+  }
+]

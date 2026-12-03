@@ -45,14 +45,14 @@
   "marking": {
     "MCQ": {
       "negative": {
-        "1": "0.33",
-        "2": "0.66"
+        "1": "1/3",
+        "2": "2/3"
       },
       "source": {
-        "kind": "paper",
-        "ref": "sources/pdf/papers/MN2017.pdf",
-        "quote": "Per-question header only, e.g. \"Correct : 1  Wrong : -0.33\" (1-mark MCQ), \"Correct : 2  Wrong : -0.66\" (2-mark MCQ), \"Correct : 1  Wrong : 0\" / \"Correct : 2  Wrong : 0\" (NAT). No general rule text.",
-        "status": "agent-extracted"
+        "kind": "brochure",
+        "ref": "GATE 2017 Information Brochure (Aug 2016 capture) — http://gate.iitr.ernet.in/wp-content/uploads/2016/08/Brochure-GATE2017.pdf (archived: https://web.archive.org/web/20160804032138/http://gate.iitr.ernet.in:80/wp-content/uploads/2016/08/Brochure-GATE2017.pdf); Brochure sec 5.4.6, PDF p.41",
+        "quote": "For a wrong answer chosen for the multiple choice questions (MCQs), there would be negative marking. For 1-mark multiple choice questions, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark multiple choice questions, 2/3 mark will be deducted for a wrong answer. However, there is NO negative marking for a wrong answer in numerical answer type questions.",
+        "status": "machine-checked"
       }
     },
     "MSQ": {
@@ -91,7 +91,18 @@
     "source": null
   },
   "notes": [
-    "2017 states penalties only per question as decimals (-0.33 / -0.66); stored exactly as printed."
+    "The 2017 brochure confirms the 180-minute duration stated in the paper.",
+    "The 2017 paper prints the MCQ penalties as -0.33 / -0.66 beside each question; the official brochure states 1/3 and 2/3. The brochure values are used (owner's decision, 2026-12-04).",
+    "MSQ: MSQ not part of the 2017 pattern (brochure).",
+    "Rules confirmed from the official GATE 2017 information brochure (IIT Roorkee); applied with the owner's approval on 2026-12-04."
   ],
-  "status": "partial"
+  "status": "brochure-confirmed",
+  "references": [
+    {
+      "title": "GATE 2017 Information Brochure (Aug 2016 capture)",
+      "url": "http://gate.iitr.ernet.in/wp-content/uploads/2016/08/Brochure-GATE2017.pdf",
+      "archivedUrl": "https://web.archive.org/web/20160804032138/http://gate.iitr.ernet.in:80/wp-content/uploads/2016/08/Brochure-GATE2017.pdf",
+      "accessed": "2026-12-03"
+    }
+  ]
 }

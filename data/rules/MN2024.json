@@ -4,8 +4,13 @@
   "label": "GATE 2024 Mining Engineering (MN)",
   "sourcePaper": "sources/pdf/papers/MN2024.pdf",
   "durationMinutes": {
-    "value": null,
-    "source": null
+    "value": 180,
+    "source": {
+      "kind": "brochure",
+      "ref": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page) — https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf (archived: https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf); Brochure sec 11, PDF p.23",
+      "quote": "All test papers of GATE 2024 will be of three hours duration (four hours in case of candidates availing compensatory time), consisting of 65 questions for a total of 100 marks.",
+      "status": "machine-checked"
+    }
   },
   "totals": {
     "questions": 65,
@@ -39,17 +44,35 @@
   ],
   "marking": {
     "MCQ": {
-      "negative": null,
-      "source": null
+      "negative": {
+        "1": "1/3",
+        "2": "2/3"
+      },
+      "source": {
+        "kind": "brochure",
+        "ref": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page) — https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf (archived: https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf); Brochure sec 12.1, PDF p.24",
+        "quote": "For a wrong answer chosen in a MCQ, there will be negative marking. For a 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in MSQ questions. ... There is NO negative marking for a wrong answer in NAT questions.",
+        "status": "machine-checked"
+      }
     },
     "MSQ": {
-      "negative": null,
-      "partialCredit": null,
-      "source": null
+      "negative": "0",
+      "partialCredit": false,
+      "source": {
+        "kind": "brochure",
+        "ref": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page) — https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf (archived: https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf); Brochure sec 12.1, PDF p.24",
+        "quote": "For a wrong answer chosen in a MCQ, there will be negative marking. For a 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in MSQ questions. ... There is NO negative marking for a wrong answer in NAT questions. ... However, there is NO partial credit for choosing partially correct combinations of answers. ... There is no partial marking for any question.",
+        "status": "machine-checked"
+      }
     },
     "NAT": {
-      "negative": null,
-      "source": null
+      "negative": "0",
+      "source": {
+        "kind": "brochure",
+        "ref": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page) — https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf (archived: https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf); Brochure sec 12.1, PDF p.24",
+        "quote": "For a wrong answer chosen in a MCQ, there will be negative marking. For a 1-mark MCQ, 1/3 mark will be deducted for a wrong answer. Likewise, for 2-mark MCQ, 2/3 mark will be deducted for a wrong answer. ... There is NO negative marking for a wrong answer in MSQ questions. ... There is NO negative marking for a wrong answer in NAT questions.",
+        "status": "machine-checked"
+      }
     },
     "noNegative": {
       "questions": [],
@@ -73,7 +96,21 @@
     "source": null
   },
   "notes": [
-    "The supplied paper PDF has no instructions page; duration and marking rules are not stated in it. Pending official brochure (decision D1)."
+    "Rules confirmed from the official GATE 2024 information brochure (IISc Bangalore); applied with the owner's approval on 2026-12-04."
   ],
-  "status": "unstated"
+  "status": "brochure-confirmed",
+  "references": [
+    {
+      "title": "GATE 2024 Information Brochure (27 Sep 2023 version; the version linked from the live Download page)",
+      "url": "https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf",
+      "archivedUrl": "https://web.archive.org/web/20230930143722/https://gate2024.iisc.ac.in/wp-content/uploads/2023/09/GATE2024InformationBrochureSep27.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "title": "GATE 2024 FAQs (live)",
+      "url": "https://gate2024.iisc.ac.in/faqs/",
+      "archivedUrl": null,
+      "accessed": "2026-12-04"
+    }
+  ]
 }

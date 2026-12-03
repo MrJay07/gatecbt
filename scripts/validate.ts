@@ -31,10 +31,10 @@ if (require.main === module) {
   const errors = report.findings.filter((f) => f.level === "error");
   const incomplete = report.findings.filter((f) => f.level === "incomplete");
   console.log("\nGATE MN question bank — validation report\n");
-  console.log("Year  Questions  Keys missing  Solutions  Rules         Status");
+  console.log("Year  Questions  Keys missing  Solutions  Rules               Status");
   for (const y of report.years) {
     console.log(
-      `${y.year}  ${`${y.questions}/${y.expected}`.padEnd(9)}  ${String(y.keysMissing).padEnd(12)}  ${String(y.solutions).padEnd(9)}  ${y.rules.padEnd(12)}  ${y.status}`,
+      `${y.year}  ${`${y.questions}/${y.expected}`.padEnd(9)}  ${String(y.keysMissing).padEnd(12)}  ${String(y.solutions).padEnd(9)}  ${y.rules.padEnd(18)}  ${y.status}`,
     );
   }
   const byWhere = new Map<string, number>();

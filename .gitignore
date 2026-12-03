@@ -15,3 +15,5 @@ next-env.d.ts
 *.pem
 npm-debug.log*
 .DS_Store
+public/bank/data/
+.claude/settings.local.json

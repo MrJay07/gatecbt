@@ -2,7 +2,7 @@
 
 A computer-based test (CBT) practice app for GATE Mining Engineering, built from the official question papers and answer keys for 2007–2026. The screens follow the official GATE mock test closely. The app is unofficial and is not affiliated with GATE or any IIT.
 
-> **Status: Phase 1 (foundation) complete.** The scoring, rules, timer, navigation and calculator logic are implemented and tested. The exam screens come in Phase 2 and the question bank import in Phase 3. See [`docs/PLAN.md`](docs/PLAN.md) for the full plan and [`docs/source-survey.md`](docs/source-survey.md) for what the source papers contain.
+> **Status: Phase 2 (exam screens) complete; GATE 2026 is playable.** Login → instructions → exam → summary → confirm → completion → basic result, with the reference-style calculator, Question Paper view, palette, timer, autosave and resume. The other 19 years arrive in Phase 3; topic tests and the full results dashboard in Phase 4. See [`docs/PLAN.md`](docs/PLAN.md) for the plan and progress, and [`docs/source-survey.md`](docs/source-survey.md) for what the source papers contain.
 
 ## Requirements
 - Node.js ≥ 20.9 (developed on Node 26) and npm.
@@ -23,6 +23,23 @@ npm run build        # validate, then production build
 ```
 
 npm 11 holds back esbuild's optional install script. The project doesn't need it, so leave it unapproved.
+
+`npm run dev` and `npm run build` first run `npm run bank`. That step publishes `data/` to `public/bank/data/` (generated and git-ignored) for the browser to load.
+
+## Importing a year's paper
+Born-digital papers with a "Q.n" label column (2026 so far) are imported with:
+```bash
+pip install -r pipeline/requirements.txt          # PyMuPDF + Pillow
+python -P pipeline/import_paper.py 2026           # needs sources/pdf/ (see sources/manifest.json)
+```
+The importer writes `data/papers/MN<year>.json` plus one exact snapshot per question, `public/bank/MN<year>/*.webp`. Snapshots are lossless WebP rendered at 200 dpi from the official PDF. The only edit is that the paper's own "Q.n" label is painted white, because the CBT shows its own numbering; the masked box is recorded in each image's metadata. The importer **stops** if any of these fail:
+- a crop's text doesn't start with the stem recorded in the survey;
+- the key read from the key PDF disagrees with the survey's independent reading of the key image;
+- type or marks disagree;
+- a question has no region or no key row.
+
+## Where attempts are kept
+Attempts are saved in the browser's `localStorage` on every click (`gatemn.v1.*` keys). A refresh or closed tab resumes the attempt, and the timer counts down to a fixed deadline, so time keeps running as it does in the real exam. Clearing site data deletes them. Nothing is sent to a server.
 
 ## How the data is organised
 | Path | What it holds |
