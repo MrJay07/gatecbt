@@ -22,7 +22,7 @@ Open http://localhost:3000. On the home page:
 - **Practice test:** build one in "Practice tests".
 - **Browse:** open the question bank.
 
-The login screen is click-only: no account or password.
+There is no sign-in: a test opens on its instructions, and the "I am ready to begin" button starts it. Each test opens with the reference CBT's two instruction pages: the general rules, then the paper's own marking rules and data notes.
 
 ## Commands
 ```bash
@@ -190,7 +190,7 @@ Attempts are saved in the browser's `localStorage` on every click (`gatemn.v1.*`
 - **Calculator:** reproduces all 110 recorded sequences from the reference calculator, including displays such as `(Infinity)`, `Math Error`, `(2i)` and `(-3)`.
 - **Exam rules:** each rule set records whether it came from the year's own paper, from the 2027 reference (fallback, labelled unverified for that year), or, later, from an official brochure.
 - **Navigation:** four edge behaviours could not be confirmed on the reference, because its exam opens only in a popup window that automation cannot drive. They are configurable (`NavConfig` in `src/domain/attempt.ts`). `docs/PLAN.md` lists the defaults, with a two-minute manual check for each of the first three.
-- **Accessibility:** automated axe checks (WCAG 2.1 A and AA) find no serious or critical issues on any page. Two colours, the CBT footer and the Sign In button, are a shade darker than the reference so their text meets AA contrast.
+- **Accessibility:** automated axe checks (WCAG 2.1 A and AA) find no serious or critical issues on any page. The CBT footer is a shade darker than the reference, so its text meets AA contrast.
 - **Worked solutions:** unofficial and not yet expert-reviewed. Every one was solved, its numbers re-computed by script, compared with the key by script, and the doubtful ones given a second pass. The official key always decides the score, and every disagreement is flagged (28, listed in `docs/key-checks.md`), never silently corrected.
 - **Official keys:** kept exactly as published.
   - 13 questions are "marks to all".

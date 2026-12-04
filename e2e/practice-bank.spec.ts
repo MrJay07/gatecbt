@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { signInAndBegin, submitAndOpenResult } from "./helpers";
+import { readInstructionsAndBegin, submitAndOpenResult } from "./helpers";
 
 test("a topic test: built from chosen topics, shows each question's source, submits early, analyses by topic", async ({ page }) => {
   await page.goto("/");
@@ -9,7 +9,7 @@ test("a topic test: built from chosen topics, shows each question's source, subm
   await expect(setup.getByText(/5 questions · \d+ marks · \d+ min/)).toBeVisible();
   await setup.getByRole("button", { name: "Start test" }).click();
 
-  await signInAndBegin(page);
+  await readInstructionsAndBegin(page);
   await expect(page.getByText(/GATE \d{4} · MN Q\.\d+/).first()).toBeVisible();
   // practice tests can always be submitted
   await expect(page.getByRole("button", { name: "Submit", exact: true })).toBeEnabled();
@@ -24,7 +24,6 @@ test("the full pattern test has the GATE 2027 composition", async ({ page }) => 
   await page.getByRole("tab", { name: "Full pattern test" }).click();
   await expect(page.getByText("65 questions · 100 marks · 180 min")).toBeVisible();
   await page.getByRole("button", { name: "Start test" }).click();
-  await page.getByRole("button", { name: "Sign In" }).click();
   await page.getByRole("button", { name: "Next >" }).click();
   await expect(page.getByText(/This test has 65 questions for a total of 100 marks/)).toBeVisible();
 });

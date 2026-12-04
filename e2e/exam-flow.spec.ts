@@ -1,9 +1,12 @@
 import { expect, test } from "@playwright/test";
-import { signInAndBegin, startYearPaper, submitAndOpenResult } from "./helpers";
+import { readInstructionsAndBegin, startYearPaper, submitAndOpenResult } from "./helpers";
 
 test("a full paper end to end: answer, resume after reload, submit, score, review with worked solution", async ({ page }) => {
   await startYearPaper(page, 2026);
-  await signInAndBegin(page);
+  // no sign-in screen: the test opens on its instructions
+  await expect(page.getByRole("button", { name: "Sign In" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "General Instructions" })).toBeVisible();
+  await readInstructionsAndBegin(page);
 
   // GATE 2026 GA Q.1: the official key is (D)
   await expect(page.getByText("Question No . 1")).toBeVisible();
@@ -39,15 +42,29 @@ test("a full paper end to end: answer, resume after reload, submit, score, revie
 test("the submit lock holds for a full paper unless early submit is allowed", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("row", { name: /^2025\b/ }).getByRole("button", { name: "Start" }).click();
-  await signInAndBegin(page);
+  await readInstructionsAndBegin(page);
   await expect(page.getByRole("button", { name: "Submit", exact: true })).toBeDisabled();
 });
 
 test("the calculator works on the exam screen", async ({ page }) => {
   await startYearPaper(page, 2024);
-  await signInAndBegin(page);
+  await readInstructionsAndBegin(page);
   await page.getByRole("button", { name: "Open calculator" }).click();
   const calc = page.getByRole("dialog", { name: "Scientific Calculator" });
   for (const k of ["7", "Multiply", "6", "Equals"]) await calc.getByTitle(k, { exact: true }).click();
   await expect(calc.getByRole("textbox", { name: "Result" })).toHaveValue("42");
+});
+
+test("an attempt saved at the old sign-in screen reopens on the instructions", async ({ page }) => {
+  await startYearPaper(page, 2022);
+  const id = new URL(page.url()).searchParams.get("id")!;
+  // rewrite the stored attempt as an older version of the app would have saved it
+  await page.evaluate((attemptId) => {
+    const key = `gatemn.v1.attempt.${attemptId}`;
+    const rec = JSON.parse(localStorage.getItem(key)!);
+    localStorage.setItem(key, JSON.stringify({ ...rec, uiPhase: "login" }));
+  }, id);
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "General Instructions" })).toBeVisible();
+  await readInstructionsAndBegin(page);
 });

@@ -23,8 +23,7 @@ test("a practice test works on a phone: instructions, question, palette drawer",
   await page.goto("/");
   await page.getByRole("checkbox", { name: /^Mine Ventilation \(\d+\)$/ }).check();
   await page.getByRole("button", { name: "Start test" }).click();
-  await page.getByRole("button", { name: "Sign In" }).click();
-  // nothing covers the instruction buttons (the candidate panel is hidden on a narrow screen)
+  // the test opens on its instructions; nothing covers their buttons (the candidate panel is hidden on a narrow screen)
   await page.getByRole("button", { name: "Next >" }).click();
   await page.getByRole("checkbox").check();
   await page.getByRole("button", { name: "I am ready to begin" }).click();

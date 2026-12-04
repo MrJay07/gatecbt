@@ -1,8 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 
-/** From the exam login screen to the first question: sign in, read both instruction pages, agree, begin. */
-export async function signInAndBegin(page: Page) {
-  await page.getByRole("button", { name: "Sign In" }).click();
+/** From the instructions a test opens on (there is no sign-in) to the first question: read both pages, agree, begin. */
+export async function readInstructionsAndBegin(page: Page) {
   await page.getByRole("button", { name: "Next >" }).click();
   await page.getByRole("checkbox").check();
   await page.getByRole("button", { name: "I am ready to begin" }).click();

@@ -9,7 +9,7 @@ import { type AttemptRecord, loadAttempt, saveAttempt, type UiPhase } from "@/li
 import { useBundles } from "@/lib/useBundles";
 import { CompletedScreen, ConfirmScreen, SummaryScreen } from "./EndScreens";
 import { ExamScreen } from "./ExamScreen";
-import { InstructionsScreen, LoginScreen } from "./Instructions";
+import { InstructionsScreen } from "./Instructions";
 
 const LIVE_PHASES: UiPhase[] = ["exam", "summary", "confirm"];
 
@@ -95,13 +95,12 @@ function Exam({ id }: { id: string }) {
 
   const { test, state, candidateName } = rec;
   switch (rec.uiPhase) {
-    case "login":
-      return <LoginScreen candidateName={candidateName} onSignIn={() => setPhase("instructions-1")} />;
+    case "login": // older attempts saved before the sign-in screen was removed
     case "instructions-1":
     case "instructions-2":
       return (
         <InstructionsScreen
-          page={rec.uiPhase === "instructions-1" ? 1 : 2}
+          page={rec.uiPhase === "instructions-2" ? 2 : 1}
           candidateName={candidateName}
           test={test}
           questions={ordered}

@@ -6,6 +6,7 @@ import { type AttemptState, createAttempt } from "@/domain/attempt";
 import type { QuestionType } from "@/domain/schema";
 import type { TestDefinition } from "@/domain/testBuilder";
 
+/** "login" is no longer shown (tests open on the instructions); it remains only so older saved or exported attempts still load. */
 export type UiPhase = "login" | "instructions-1" | "instructions-2" | "exam" | "summary" | "confirm" | "completed";
 
 export interface AttemptRecord {
@@ -72,7 +73,10 @@ export function parseAttempts(raw: string): AttemptSummary[] {
 export function loadAttempt(id: string): AttemptRecord | null {
   try {
     const raw = localStorage.getItem(`${PREFIX}attempt.${id}`);
-    return raw ? (JSON.parse(raw) as AttemptRecord) : null;
+    if (!raw) return null;
+    const rec = JSON.parse(raw) as AttemptRecord;
+    // there is no sign-in screen any more: an attempt saved there opens on the instructions
+    return rec.uiPhase === "login" ? { ...rec, uiPhase: "instructions-1" } : rec;
   } catch {
     return null;
   }
@@ -121,7 +125,7 @@ export function storeNewAttempt(test: TestDefinition, types: Record<string, Ques
     durationMinutes: test.durationMinutes,
     submitLocked: test.submitLocked,
   });
-  saveAttempt({ version: 1, id, createdAt: Date.now(), candidateName: getCandidateName(), years, test, uiPhase: "login", state });
+  saveAttempt({ version: 1, id, createdAt: Date.now(), candidateName: getCandidateName(), years, test, uiPhase: "instructions-1", state });
   return id;
 }
 

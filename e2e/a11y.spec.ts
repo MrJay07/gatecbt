@@ -25,8 +25,6 @@ test("home, question bank, history and review pages", async ({ page }) => {
 
 test("exam screens and the result page", async ({ page }) => {
   await startYearPaper(page, 2023);
-  await expectAccessible(page, "login");
-  await page.getByRole("button", { name: "Sign In" }).click();
   await expectAccessible(page, "general instructions");
   await page.getByRole("button", { name: "Next >" }).click();
   await expectAccessible(page, "paper instructions");

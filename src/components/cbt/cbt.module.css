@@ -639,66 +639,6 @@
 }
 
 /* ---------- pre-exam pages ---------- */
-.loginBand {
-  background: #5d5d5d;
-  color: #fff;
-  height: 120px;
-  flex: none;
-  display: flex;
-  justify-content: space-between;
-  padding: 6px 10px;
-}
-.yellow {
-  color: #f7f64e;
-}
-.bigYellow {
-  color: #f7f64e;
-  font-size: 34px;
-  line-height: 40px;
-}
-.loginCard {
-  width: 270px;
-  margin: 40px auto 0;
-  border: 1px solid #d6d6d6;
-  border-radius: 3px;
-  background: #fafafa;
-}
-.loginCardHead {
-  background: #e6e6e6;
-  padding: 7px 10px;
-  font-weight: bold;
-  color: #444;
-}
-.loginField {
-  margin: 10px 12px 0;
-  display: flex;
-  align-items: center;
-  border: 1px solid #ccc;
-  background: #eee;
-  height: 28px;
-}
-.loginField input {
-  border: 0;
-  background: transparent;
-  flex: 1;
-  padding: 0 6px;
-  color: #777;
-}
-.signIn {
-  display: block;
-  width: calc(100% - 24px);
-  margin: 22px 12px 14px;
-  height: 30px;
-  /* darker than the reference (#3a9ad9) so the white label meets WCAG AA contrast */
-  background: #1b74b0;
-  color: #fff;
-  border: 0;
-  font-size: 13px;
-  cursor: pointer;
-}
-.signIn:hover {
-  background: #15608f;
-}
 .instrTitleBar {
   flex: none;
   height: 30px;
