@@ -220,7 +220,7 @@ export default function Home() {
 
       <p className="mt-10 border-t border-gray-200 pt-3 text-[12px] text-gray-500">
         Worked solutions are unofficial (AI-prepared) and the official keys decide every score.{" "}
-        <Link className="text-[#147eb3] hover:underline" href="/review">
+        <Link className="text-[#147eb3] underline" href="/review">
           Subject experts: review topics, solutions and question text
         </Link>
         .

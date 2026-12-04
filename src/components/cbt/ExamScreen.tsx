@@ -57,7 +57,7 @@ function QuestionPaperModal({ test, questions, rulesFor, onClose }: { test: Test
             Close ✕
           </button>
         </div>
-        <div className={s.modalBody}>
+        <div className={s.modalBody} tabIndex={0} role="region" aria-label="Question paper">
           <div className={s.qpNote}>Note that the timer is ticking while you read this question paper. Close this page to return to answering the questions.</div>
           {test.sections.map((sec) => (
             <section key={sec.code}>
@@ -96,7 +96,7 @@ function InstructionsModal({ test, questions, rulesFor, onClose }: { test: TestD
             Close ✕
           </button>
         </div>
-        <div className={`${s.modalBody} ${s.instrBody}`}>
+        <div className={`${s.modalBody} ${s.instrBody}`} tabIndex={0} role="region" aria-label="Instructions">
           <GeneralInstructions durationMinutes={test.durationMinutes} />
           <PaperInstructions test={test} questions={questions} rules={rulesFor} />
         </div>
@@ -107,7 +107,8 @@ function InstructionsModal({ test, questions, rulesFor, onClose }: { test: TestD
 
 export function ExamScreen({ test, state, questions, rulesFor, candidateName, now, dispatch, onSubmit }: Props) {
   const [calcOpen, setCalcOpen] = useState(false);
-  const [collapsed, setCollapsed] = useState(false);
+  // on a narrow screen the palette is a drawer over the question, so it starts closed (its tab opens it)
+  const [collapsed, setCollapsed] = useState(() => window.matchMedia("(max-width: 900px)").matches);
   const [showQP, setShowQP] = useState(false);
   const [showInstr, setShowInstr] = useState(false);
   const [infoFor, setInfoFor] = useState<number | null>(null);
@@ -184,13 +185,13 @@ export function ExamScreen({ test, state, questions, rulesFor, candidateName, no
               Time Left : <b>{formatClock(left)}</b>
             </span>
           </div>
-          <div className={s.sectionTabs} role="tablist" aria-label="Sections">
+          {/* section switches: buttons (not ARIA tabs: there are no tab panels, and each carries an info button) */}
+          <div className={s.sectionTabs} role="group" aria-label="Sections">
             {state.sections.map((x, i) => (
               <span key={x.code} className={`${s.sectionTab} ${i === si ? s.sectionTabActive : ""}`}>
                 <button
                   type="button"
-                  role="tab"
-                  aria-selected={i === si}
+                  aria-pressed={i === si}
                   className={s.tabBtn}
                   title={x.name}
                   onClick={() => act({ type: "gotoSection", section: i })}
@@ -307,7 +308,10 @@ export function ExamScreen({ test, state, questions, rulesFor, candidateName, no
                     else palette.current.delete(id);
                   }}
                   onKeyDown={(e) => paletteKeys(e, i)}
-                  onClick={() => act({ type: "goto", section: si, index: i })}
+                  onClick={() => {
+                    act({ type: "goto", section: si, index: i });
+                    if (window.matchMedia("(max-width: 900px)").matches) setCollapsed(true);
+                  }}
                 />
               );
             })}

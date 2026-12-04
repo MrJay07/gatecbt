@@ -299,7 +299,7 @@ export function InstructionsScreen({
       <div className={s.body}>
         <div className={s.left}>
           <div className={s.instrTitleBar}>{page === 1 ? "Instructions" : "Other Important Instructions"}</div>
-          <div className={s.instrBody}>{page === 1 ? <GeneralInstructions durationMinutes={test.durationMinutes} /> : <PaperInstructions test={test} questions={questions} rules={rules} />}</div>
+          <div className={s.instrBody} tabIndex={0} role="region" aria-label={page === 1 ? "General instructions" : "Paper-specific instructions"}>{page === 1 ? <GeneralInstructions durationMinutes={test.durationMinutes} /> : <PaperInstructions test={test} questions={questions} rules={rules} />}</div>
           <div className={s.instrFoot}>
             {page === 2 ? (
               <label className={s.declaration}>
@@ -328,7 +328,7 @@ export function InstructionsScreen({
             )}
           </div>
         </div>
-        <aside className={s.right} style={{ alignItems: "center", paddingTop: 30, background: "#fff" }}>
+        <aside className={`${s.right} ${s.sideInfo}`} style={{ alignItems: "center", paddingTop: 30, background: "#fff" }}>
           <Avatar className={s.photo} />
           <div className={s.candName} style={{ marginTop: 10 }}>
             {candidateName}

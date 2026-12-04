@@ -90,7 +90,8 @@
 .footer {
   height: 22px;
   flex: none;
-  background: #617b8c;
+  /* a shade darker than the reference (#617b8c) so the white text meets WCAG AA contrast */
+  background: #56707f;
   color: #fff;
   font-size: 11px;
   line-height: 22px;
@@ -688,14 +689,15 @@
   width: calc(100% - 24px);
   margin: 22px 12px 14px;
   height: 30px;
-  background: #3a9ad9;
+  /* darker than the reference (#3a9ad9) so the white label meets WCAG AA contrast */
+  background: #1b74b0;
   color: #fff;
   border: 0;
   font-size: 13px;
   cursor: pointer;
 }
 .signIn:hover {
-  background: #2f86c0;
+  background: #15608f;
 }
 .instrTitleBar {
   flex: none;
@@ -903,6 +905,10 @@
   }
   .instrBody {
     padding: 10px 14px;
+  }
+  /* the candidate panel beside the instructions and end screens is decorative: give its width to the content */
+  .sideInfo {
+    display: none;
   }
 }
 

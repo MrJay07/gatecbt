@@ -2,13 +2,27 @@
 
 A computer-based test (CBT) practice app for GATE Mining Engineering, built from the official question papers and answer keys for 2007–2026. The screens follow the official GATE mock test closely. The app is unofficial and is not affiliated with GATE or any IIT.
 
-> **Status: Phases 1–5b complete.** All 20 papers, 2007–2026, are playable as full-year tests, and practice tests can be built by topic, by year + topic, or in the full GATE 2027 pattern. 1,335 questions are shown as 1,411 exact snapshots of the official papers, with the official keys. Every question has a worked solution (unofficial, AI-prepared, checked against the key; see [`docs/key-checks.md`](docs/key-checks.md)). After each test a results dashboard shows section-, topic- and year-wise performance and a question-by-question review with the solutions; a history page tracks scores and exports or imports results. A question bank page browses and searches every question, and an expert-review page records corrections for a maintainer to apply. See [`docs/PLAN.md`](docs/PLAN.md) for the plan and progress, and [`docs/source-survey.md`](docs/source-survey.md) for what the source papers contain.
+> **Status: all phases (1–6) complete.** All 20 papers, 2007–2026, are playable as full-year tests, and practice tests can be built by topic, by year + topic, or in the full GATE 2027 pattern. 1,335 questions are shown as 1,411 exact snapshots of the official papers, with the official keys. Every question has a worked solution (unofficial, AI-prepared, checked against the key; see [`docs/key-checks.md`](docs/key-checks.md)). After each test a results dashboard shows section-, topic- and year-wise performance and a question-by-question review with the solutions; a history page tracks scores and exports or imports results. A question bank page browses and searches every question, and an expert-review page records corrections for a maintainer to apply. See [`docs/PLAN.md`](docs/PLAN.md) for the plan and progress, and [`docs/source-survey.md`](docs/source-survey.md) for what the source papers contain.
 
 ## Requirements
 - Node.js ≥ 20.9 (developed on Node 26) and npm.
 - Only for re-importing the papers: Python 3.12 with PyMuPDF, Pillow and numpy (`pip install -r pipeline/requirements.txt`). The app itself does not need Python.
 
-No environment variables, database or accounts are needed. Attempts are stored in the browser.
+No environment variables, database or accounts are needed (see [`.env.example`](.env.example)). Attempts are stored in the browser.
+
+## Getting started
+```bash
+git clone <your repository URL> gate-mn-cbt
+cd gate-mn-cbt
+npm install
+npm run dev
+```
+Open http://localhost:3000. On the home page:
+- **Full paper:** pick a year and press Start.
+- **Practice test:** build one in "Practice tests".
+- **Browse:** open the question bank.
+
+The login screen is click-only: no account or password.
 
 ## Commands
 ```bash
@@ -20,9 +34,27 @@ npm run lint
 npm run validate     # data checks + per-year completeness report (add -- --verbose for every item)
 npm run check        # all of the above
 npm run build        # validate, then production build
+npm run start        # serve the production build (after npm run build)
+npm run test:e2e     # end-to-end, accessibility and phone-layout tests (Playwright; needs a build)
 npm run report:key-checks              # regenerate docs/key-checks.md from data/solutions
 npm run review:apply -- review.json    # apply an expert's exported review decisions to data/
 ```
+
+## Testing and verification
+- **`npm run check`:** runs, in order:
+  - the TypeScript typecheck and ESLint;
+  - the Vitest unit tests: scoring, rules, test builder, attempt state machine, calculator (110 recorded reference sequences), analysis, export/import, review, and the data itself;
+  - the data validation.
+- **Data tests:** they check every year's crops, masks and overlaps. They also confirm that every worked solution's "agrees" or "disagrees" really matches the official key, and that all solution maths typesets.
+- **`npm run test:e2e`:** Playwright tests against the production build. Before the first run, install the browser once with `npx playwright install chromium`, then run `npm run build`. The tests cover:
+  - a full paper end to end (answer, reload and resume, submit, score, review with the worked solution, history);
+  - the submit lock and the calculator;
+  - topic and pattern tests;
+  - question-bank search;
+  - the review page;
+  - an axe accessibility check (WCAG 2.1 A and AA, no serious or critical issues) on every page, including the exam screens;
+  - phone-sized layout, including the exam screen with its palette drawer.
+- **CI:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs install, `npm run check`, `npm run build` and the end-to-end tests on every push and pull request.
 
 npm 11 holds back esbuild's optional install script. The project doesn't need it, so leave it unapproved.
 
@@ -157,7 +189,8 @@ Attempts are saved in the browser's `localStorage` on every click (`gatemn.v1.*`
 ## What is verified, and what is not
 - **Calculator:** reproduces all 110 recorded sequences from the reference calculator, including displays such as `(Infinity)`, `Math Error`, `(2i)` and `(-3)`.
 - **Exam rules:** each rule set records whether it came from the year's own paper, from the 2027 reference (fallback, labelled unverified for that year), or, later, from an official brochure.
-- **Navigation:** four edge behaviours could not yet be confirmed on the reference. They are configurable (`NavConfig` in `src/domain/attempt.ts`) and listed in `docs/PLAN.md`.
+- **Navigation:** four edge behaviours could not be confirmed on the reference, because its exam opens only in a popup window that automation cannot drive. They are configurable (`NavConfig` in `src/domain/attempt.ts`). `docs/PLAN.md` lists the defaults, with a two-minute manual check for each of the first three.
+- **Accessibility:** automated axe checks (WCAG 2.1 A and AA) find no serious or critical issues on any page. Two colours, the CBT footer and the Sign In button, are a shade darker than the reference so their text meets AA contrast.
 - **Worked solutions:** unofficial and not yet expert-reviewed. Every one was solved, its numbers re-computed by script, compared with the key by script, and the doubtful ones given a second pass. The official key always decides the score, and every disagreement is flagged (28, listed in `docs/key-checks.md`), never silently corrected.
 - **Official keys:** kept exactly as published.
   - 13 questions are "marks to all".
@@ -167,5 +200,33 @@ Attempts are saved in the browser's `localStorage` on every click (`gatemn.v1.*`
   - 1,064 tags are high confidence, 232 medium and 39 low.
   - None has been reviewed by a person yet. The medium- and low-confidence ones are listed by `npm run validate -- --verbose`, and the `/review` page filters them.
 
-## Deployment
-Push the repository to GitHub and import it in Vercel (framework preset: Next.js). No settings or secrets are needed. Full step-by-step instructions arrive with Phase 6.
+## Deployment (GitHub → Vercel)
+The site is static: every page is prerendered, and the question bank is plain files under `public/`. Vercel's free tier is enough. No environment variables, database or secrets are needed.
+
+1. **Create a GitHub repository.** On GitHub, create an empty repository; private works too.
+2. **Push this project.** From the project folder:
+   ```bash
+   git remote add origin https://github.com/<you>/<repo>.git
+   git push -u origin HEAD:main
+   ```
+   - `sources/pdf/` (the downloaded papers) stays out of git (`.gitignore`); the app does not need it.
+   - The question images in `public/bank/` (about 47 MB) are committed and deploy with the site.
+3. **Check CI.** On GitHub, open the Actions tab. The CI workflow should pass: checks, build and end-to-end tests.
+4. **Import the repository into Vercel.**
+   - Sign in at https://vercel.com, choose **Add New… → Project**, and import the repository.
+   - Framework preset: **Next.js**. Keep the defaults:
+     - install command `npm install`;
+     - build command `npm run build` (it validates the data, publishes the bank and builds);
+     - output: Next.js default.
+   - Node.js version (Project Settings → General): 20.x or later; 24.x is what CI uses.
+   - Environment variables: none.
+5. **Deploy.** Vercel builds and gives the site a `*.vercel.app` address. Every later push to `main` redeploys, and every pull request gets a preview deployment.
+6. **Check the live site.** Open the address and check that:
+   - the home page lists the 20 papers;
+   - a paper starts;
+   - `/bank` shows questions with their worked solutions.
+7. **Custom domain (optional).** Add one in Vercel under Project → Settings → Domains.
+
+**Updating content:**
+- **Data:** a change to `data/` (for example an applied expert review) or `public/bank/` goes live with the next push.
+- **Re-importing papers:** this needs the source PDFs locally (`sources/manifest.json` lists their Drive IDs and checksums) and Python; see "Importing the papers".

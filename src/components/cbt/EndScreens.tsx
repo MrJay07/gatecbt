@@ -13,7 +13,7 @@ function Shell({ title, candidateName, children }: { title: string; candidateNam
         <div className={s.left}>
           <div className={s.centerPage}>{children}</div>
         </div>
-        <aside className={s.right}>
+        <aside className={`${s.right} ${s.sideInfo}`}>
           <div className={s.candidate}>
             <Avatar className={s.photo} />
             <div className={s.candName}>{candidateName}</div>
