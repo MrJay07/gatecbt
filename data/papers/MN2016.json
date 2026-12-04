@@ -1,0 +1,4440 @@
+{
+ "year": 2016,
+ "code": "MN",
+ "ruleSetId": "MN2016",
+ "questions": [
+  {
+   "id": "MN2016-GA-Q1",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 1,
+     "bbox": [
+      50.0,
+      82.14,
+      541.0,
+      122.31
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 112,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        87.3,
+        75.57,
+        99.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The volume of a sphere of diameter 1 unit is ________ than the volume of a cube of side 1 unit.\n(A) least (B) less (C) lesser (D) low",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The volume of a sphere of diameter 1 unit is"
+  },
+  {
+   "id": "MN2016-GA-Q2",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 1,
+     "bbox": [
+      50.0,
+      139.92,
+      541.0,
+      180.09
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 113,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        145.07,
+        75.56,
+        157.23
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The unruly crowd demanded that the accused be _____________ without trial.\n(A) hanged (B) hanging (C) hankering (D) hung",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The unruly crowd demanded that the accused be"
+  },
+  {
+   "id": "MN2016-GA-Q3",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 1,
+     "bbox": [
+      50.0,
+      197.76,
+      541.0,
+      301.17
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 288,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.38,
+        202.92,
+        75.55,
+        215.07
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Choose the statement(s) where the underlined word is used correctly:\n(i) A prone is a dried plum.\n(ii) He was lying prone on the floor.\n(iii) People who eat a lot of fat are prone to heart disease.\n(A) (i) and (iii) only (B) (iii) only (C) (i) and (ii) only (D) (ii) and (iii) only",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the statement(s) where the underlined word is used"
+  },
+  {
+   "id": "MN2016-GA-Q4",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 1,
+     "bbox": [
+      50.0,
+      318.78,
+      541.0,
+      485.42
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 464,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        323.93,
+        75.57,
+        336.09
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Fact: If it rains, then the field is wet.\nRead the following statements:\n(i) It rains\n(ii) The field is not wet\n(iii) The field is wet\n(iv) It did not rain\nWhich one of the options given below is NOT logically possible, based on the given fact?\n(A) If (iii), then (iv). (B) If (i), then (iii).\n(C) If (i), then (ii). (D) If (ii), then (iv).",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Fact: If it rains, then the field is wet."
+  },
+  {
+   "id": "MN2016-GA-Q5",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 1,
+     "bbox": [
+      50.0,
+      504.41,
+      541.0,
+      582.51
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        509.56,
+        75.56,
+        521.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A window is made up of a square portion and an equilateral triangle portion above it. The base of\nthe triangular portion coincides with the upper side of the square. If the perimeter of the window is\n6 m, the area of the window in m2 is ___________.\n(A) 1.43 (B) 2.06 (C) 2.68 (D) 2.88",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A window is made up of a square portion"
+  },
+  {
+   "id": "MN2016-GA-Q6",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      76.14,
+      541.0,
+      255.44
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 499,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        81.3,
+        75.57,
+        93.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Students taking an exam are divided into two groups, P and Q such that each group has the same\nnumber of students. The performance of each of the students in a test was evaluated out of 200\nmarks. It was observed that the mean of group P was 105, while that of group Q was 85. The\nstandard deviation of group P was 25, while that of group Q was 5. Assuming that the marks were\ndistributed on a normal distribution, which of the following statements will have the highest\nprobability of being TRUE?\n(A) No student in group Q scored less marks than any student in group P.\n(B) No student in group P scored less marks than any student in group Q.\n(C) Most students of group Q scored marks in a narrower range than students in group P.\n(D) The median of the marks of group P is 100.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Students taking an exam are divided into two groups,"
+  },
+  {
+   "id": "MN2016-GA-Q7",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      273.05,
+      541.0,
+      465.01
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 534,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        278.2,
+        75.56,
+        290.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A smart city integrates all modes of transport, uses clean energy and promotes sustainable use of\nresources. It also uses technology to ensure safety and security of the city, something which critics\nargue, will lead to a surveillance state.\nWhich of the following can be logically inferred from the above paragraph?\n(i) All smart cities encourage the formation of surveillance states.\n(ii) Surveillance is an integral part of a smart city.\n(iii) Sustainability and surveillance go hand in hand in a smart city.\n(iv) There is a perception that smart cities promote surveillance.\n(A) (i) and (iv) only (B) (ii) and (iii) only\n(C) (iv) only (D) (i) only",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A smart city integrates all modes of transport, uses"
+  },
+  {
+   "id": "MN2016-GA-Q8",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      483.99,
+      541.0,
+      562.08
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.38,
+        489.15,
+        75.55,
+        501.3
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Find the missing sequence in the letter series.\nB, FH, LNP, _ _ _ _.\n(A) SUWY (B) TUVW (C) TVXZ (D) TWXZ",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Find the missing sequence in the letter series."
+  },
+  {
+   "id": "MN2016-GA-Q9",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      579.75,
+      541.0,
+      657.87
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.37,
+        584.9,
+        75.54,
+        597.06
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The binary operation □ is defined as a □ b = ab+(a+b), where a and b are any two real numbers.\nThe value of the identity element of this operation, defined as the number x such that a □ x = a, for\nany a, is .\n(A) 0 (B) 1 (C) 2 (D) 10",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The binary operation □ is defined as a □"
+  },
+  {
+   "id": "MN2016-GA-Q10",
+   "year": 2016,
+   "section": "GA",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-GA-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      743.54
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 1928,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Which of the following curves represents the function ݕ= ln(|݁ሾ|ୱ୧୬(|௫|)|ሿ|) for |ݔ| < 2ߨ?\nHere, ݔ represents the abscissa and ݕ represents the ordinate.\n(A)\n(B)\n(C)\n(D)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Which of the following curves represents the function y"
+  },
+  {
+   "id": "MN2016-MN-Q1",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      82.14,
+      541.0,
+      131.28
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 137,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        87.3,
+        75.57,
+        99.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": " , with respect to x is 2 2 x y 1\nThe differential of the equation,\n  x y (B) x y y x (D) y x (A) (C)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The differential of the equation, x2 + y2 = 1,"
+  },
+  {
+   "id": "MN2016-MN-Q2",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      150.96,
+      541.0,
+      198.01
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 132,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        156.12,
+        75.58,
+        168.27
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": " If [ ][ ] A B [ ] I then\n (D) [ ] B [ ] A A     [ ]T [ ]T 1 (A) [ ] B A (B) [ ] A B [ ] B [ ] (C)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If [A][B] = [I] then"
+  },
+  {
+   "id": "MN2016-MN-Q3",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      217.92,
+      541.0,
+      281.15
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 176,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        223.07,
+        75.57,
+        235.23
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "X4 + C is the general integral of"
+  },
+  {
+   "id": "MN2016-MN-Q4",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      298.62,
+      541.0,
+      360.11
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 172,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        303.77,
+        75.58,
+        315.92
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Sinh (x) is\ne e e e     x x x x x x x x e e e e\n(A) (B) (C) (D)\n4 2 2 4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Sinh (x) is"
+  },
+  {
+   "id": "MN2016-MN-Q5",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      377.64,
+      541.0,
+      479.41
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 284,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        382.79,
+        75.58,
+        394.95
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the correct statement.\nNONEL is used for surface connection of the blast holes in order to\n(A) achieve better water resistance over detonating fuse\n(B) have a precise delay timing\n(C) provide noiseless shock front movement\n(D) avoid deflagration",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Identify the correct statement. NONEL is used for surface"
+  },
+  {
+   "id": "MN2016-MN-Q6",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      497.04,
+      541.0,
+      746.11
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 693,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        502.19,
+        75.57,
+        514.35
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the pattern of surface blasting given in the figure. The values of delay time, in ms,\nare given against each blasthole.\n100 75 50 25 25 50 75 100\n50 25 0 0 0 0 25 50\n(A) V- cut\n(B) extended V- cut\n(C) row to row\n(D) en echelon",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Identify the pattern of surface blasting given in the"
+  },
+  {
+   "id": "MN2016-MN-Q7",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      133.03
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 232,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        75.57,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the initiation sequence which is NOT possible for surface blasting.\n(A) Detonating fuse NonelElectronic detonator\n(B) Electric detonatorNonelDetonating fuse\n(C) Electric detonator Detonating fuse  Nonel\n(D) Electronic detonator Detonating fuse  Nonel",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Identify the initiation sequence which is NOT possible for"
+  },
+  {
+   "id": "MN2016-MN-Q8",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      150.72,
+      541.0,
+      206.89
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 157,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        155.88,
+        75.57,
+        168.03
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Parallel holes at right angles to the face with some holes uncharged are associated with the\nfollowing shot hole pattern\n(A) drag cut (B) wedge cut (C) pyramid cut (D) burn cut",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Parallel holes at right angles to the face with"
+  },
+  {
+   "id": "MN2016-MN-Q9",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      224.58,
+      541.0,
+      315.33
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 253,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        229.74,
+        75.57,
+        241.89
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Bieniawski’s Rock Mass Rating considers the parameters: RQD, spacing of joints, condition of\njoints, ground water condition, and\n(A) tensile strength\n(B) uniaxial compressive strength\n(C) shear strength\n(D) buckling strength",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Bieniawski's Rock Mass Rating considers the parameters: RQD, spacing"
+  },
+  {
+   "id": "MN2016-MN-Q10",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 10,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      333.0,
+      541.0,
+      370.35
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 104,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        338.15,
+        81.1,
+        350.31
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A rockmass is subjected to hydrostatic pressure of 6 MPa. If each of the measured strains\n    \n, is 2.0 mm/m, then the bulk modulus, in GPa, is _______\nxx yy zz",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.0,
+      "hi": 1.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A rockmass is subjected to hydrostatic pressure of 6"
+  },
+  {
+   "id": "MN2016-MN-Q11",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      400.49,
+      541.0,
+      609.92
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 583,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        405.65,
+        81.1,
+        417.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the uniaxial compressive loading condition from the following four Mohr circles.\n(A) (1) (B) (2) (C) (3) (D) (4)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Identify the uniaxial compressive loading condition from the following"
+  },
+  {
+   "id": "MN2016-MN-Q12",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      277.54
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 633,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Out of the given stress-strain curves, identify the rock type that is most prone to rock burst.\n(1)\n(2)\nσ\n(3)\n(4)\nε 0,0\n(A) (1) (B) (2) (C) (3) (D) (4)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Out of the given stress-strain curves, identify the rock"
+  },
+  {
+   "id": "MN2016-MN-Q13",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      295.14,
+      541.0,
+      340.77
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 128,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        300.3,
+        81.1,
+        312.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A longwall panel of width 120 m is extracted at a depth of 200 m. Critical subsidence is reached\nwhen the panel length becomes 150 m. If the seam were to be worked at a depth of 300 m, critical\nsubsidence would be observed at a panel length, in m, of _______.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 225.0,
+      "hi": 225.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A longwall panel of width 120 m is extracted"
+  },
+  {
+   "id": "MN2016-MN-Q14",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      372.06,
+      541.0,
+      450.14
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        377.21,
+        81.11,
+        389.37
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The support system followed along the goaf edge in a depillaring panel is\n(A) rope stitching\n(B) cable bolting\n(C) wooden/steel chock\n(D) hydraulic prop",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The support system followed along the goaf edge in"
+  },
+  {
+   "id": "MN2016-MN-Q15",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      467.75,
+      541.0,
+      545.9
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        472.9,
+        81.11,
+        485.06
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Which one of the following ropes CANNOT be an effective cable bolt?\n(A) locked coil wire rope\n(B) Langs lay wire rope\n(C) ordinary lay wire rope\n(D) bird-caged wire rope",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which one of the following ropes CANNOT be an"
+  },
+  {
+   "id": "MN2016-MN-Q16",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      563.51,
+      541.0,
+      641.59
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        568.66,
+        81.11,
+        580.81
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In metalliferous mines, the sublevel interval does NOT depend on\n(A) capacity of drilling equipment\n(B) capacity of loading equipment\n(C) strength of rib pillar\n(D) strength of wall rock",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In metalliferous mines, the sublevel interval does NOT depend"
+  },
+  {
+   "id": "MN2016-MN-Q17",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      139.95
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Jack hammer does NOT contain\n(A) pawl and ratchet\n(B) gear box\n(C) rifle bar\n(D) piston",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Jack hammer does NOT contain"
+  },
+  {
+   "id": "MN2016-MN-Q18",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      157.62,
+      541.0,
+      268.29
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 309,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        162.77,
+        81.1,
+        174.93
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "0 0 38 Cand 29 C , At the inlet of a mine roadway, the dry and wet bulb temperatures of air are\n0 0 32 C and 29 C , respectively. The respectively. At the outlet, the corresponding temperatures are\nprocess of heat transfer in the airway is described as\n(A) evaporative cooling\n(B) sensible cooling\n(C) sensible heating\n(D) dehumidification",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "At the inlet of a mine roadway, the dry"
+  },
+  {
+   "id": "MN2016-MN-Q19",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      285.96,
+      541.0,
+      364.05
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        291.12,
+        81.1,
+        303.27
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Underground coal mines are in principle ventilated by exhausting system, so that\n(A) spontaneous heating risk is reduced\n(B) fumes can be quickly removed in case of an underground fire\n(C) build-up of methane concentration is decreased\n(D) cool and fresh intake air can enter underground",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Underground coal mines are in principle ventilated by exhausting"
+  },
+  {
+   "id": "MN2016-MN-Q20",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      381.65,
+      541.0,
+      472.4
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 253,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        386.81,
+        81.1,
+        398.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the WRONG statement.\nPit bottom air lock\n(A) prevents the short circuiting of air when the flow is reversed in coal mines\n(B) has at least three doors\n(C) has at least one door that has provision for latching\n(D) all doors are in principle designed to open towards high pressure side of the air",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Identify the WRONG statement. Pit bottom air lock"
+  },
+  {
+   "id": "MN2016-MN-Q21",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      490.07,
+      541.0,
+      580.81
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 253,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        495.22,
+        81.1,
+        507.38
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Identify the WRONG statement.\nThe ‘temperature inversion’ of the atmosphere in surface mines aggravates the problem of\n(A) airborne dust\n(B) noise\n(C) ground vibrations\n(D) visibility",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Identify the WRONG statement. The 'temperature inversion' of the"
+  },
+  {
+   "id": "MN2016-MN-Q22",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      598.42,
+      541.0,
+      682.05
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 233,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        603.57,
+        81.1,
+        615.73
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In a CO self rescuer, the purpose of the calcium bromide and lithium chloride mixture is to\n(A) dry the incoming air\nCO (B) convert the CO catalytically to\n2\n(C) absorb and thereby neutralise CO\n(D) cool the inhaled air from excess exothermic heat due to chemical reaction",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a CO self rescuer, the purpose of the"
+  },
+  {
+   "id": "MN2016-MN-Q23",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      139.95
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "IRR of a project is the discount rate at which\n(A) profit after tax is zero\n(B) written down value of the project is zero\n(C) revenue from the project is zero\n(D) NPV is zero",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "IRR of a project is the discount rate at"
+  },
+  {
+   "id": "MN2016-MN-Q24",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      157.62,
+      541.0,
+      328.47
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 476,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        162.77,
+        81.1,
+        174.93
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "For the critical path network shown, the slack for the activity ‘b’, in months, is\n(A) 4 (B) 6 (C) 9 (D) 13",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "For the critical path network shown, the slack for"
+  },
+  {
+   "id": "MN2016-MN-Q25",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      346.14,
+      541.0,
+      424.23
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        351.29,
+        81.09,
+        363.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The three axes comprising the numerical codification of resources, as per the UNFC, are\n(A) Economic Viability, Geological Assessment, Geotechnical Assessment\n(B) Geological Assessment, Environmental Assessment, Feasibility Assessment\n(C) Feasibility Assessment, Geological Assessment, Mining Assessment\n(D) Economic Viability, Geological Assessment, Feasibility Assessment",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The three axes comprising the numerical codification of resources,"
+  },
+  {
+   "id": "MN2016-MN-Q26",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      474.84,
+      541.0,
+      511.78
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 103,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        480.0,
+        81.1,
+        492.15
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "z    4 z 4 3 x Equations of two planes are and . The included angle between the two planes in\ndegrees, is ____________",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 100.0,
+      "hi": 110.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Equations of two planes are z = 4 and"
+  },
+  {
+   "id": "MN2016-MN-Q27",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      544.17,
+      541.0,
+      608.5
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 180,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        554.52,
+        81.09,
+        566.67
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 22.0,
+      "hi": 22.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A force P = 2i - 5j + 6k acts"
+  },
+  {
+   "id": "MN2016-MN-Q28",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      649.08,
+      541.0,
+      743.84
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 264,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        654.24,
+        81.1,
+        666.39
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The value of x in the simultaneous equations is ______________\n   3 x y 2 z 3\n   2 x 3 y z 3\n   x 2 y z 4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.0,
+      "hi": 1.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of x in the simultaneous equations is"
+  },
+  {
+   "id": "MN2016-MN-Q29",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      94.83
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 93,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Two persons P and Q toss an unbiased coin alternately on an understanding that whoever gets the\nhead first wins. If P starts the game, then the probability of P winning the game is ____________",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.66,
+      "hi": 0.67
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Two persons P and Q toss an unbiased coin"
+  },
+  {
+   "id": "MN2016-MN-Q30",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      139.5,
+      541.0,
+      267.15
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 356,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        144.66,
+        81.1,
+        156.81
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Data pertaining to a surface bench blast is given below:\nBurden = 3.0 m Sub-grade drilling = 1.0 m\nSpacing = 4.0 m Collar stemming = 4.0 m\nBench height = 10.0 m Air decking length = 1.0 m\n3 kg/m Linear charge concentration = 10 kg/m Density of rock = 2000\nThe powder factor of the blast, in kg/tonne, is _______",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.25,
+      "hi": 0.25
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Data pertaining to a surface bench blast is given"
+  },
+  {
+   "id": "MN2016-MN-Q31",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      304.62,
+      541.0,
+      478.11
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 483,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        309.78,
+        81.1,
+        321.93
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following for a typical slurry explosive.\nChemical Purpose\nP. Calcium nitrate 1. Cross linking agent\nQ. Potassium dichromate 2. Gelling agent\nR. TNT 3. Oxidiser\nS. Starch 4. Fuel\n(A) P-1, Q-2, R-3, S-4\n(B) P-2, Q-4, R-3, S-1\n(C) P-3, Q-1, R-4, S-2\n(D) P-4, Q-3, R-2, S-1",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following for a typical slurry explosive."
+  },
+  {
+   "id": "MN2016-MN-Q32",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      495.71,
+      541.0,
+      547.77
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 146,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        500.86,
+        81.11,
+        513.02
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "3 m . The excavated A 10 m thick coal block is excavated by a contractor at a cost of Rs. 40 per\n2 50 cm . If the mine plan has been drawn to a scale area, measured in the mine plan, is found to be\nof 1:1000, the payment to be made to the contractor, in lakhs of Rs., is _______",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 20.0,
+      "hi": 20.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 10 m thick coal block is excavated by"
+  },
+  {
+   "id": "MN2016-MN-Q33",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      585.24,
+      541.0,
+      710.79
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 350,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        590.4,
+        81.11,
+        602.55
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Two vertical shafts of a mine have the following parameters:\nShaft Shaft‐A Shaft‐B\nCollar RL (m) 0.0 0.0\nDepth (m) 250 200\nNorthing (m) 200 100\nEasting (m) 100 ‐100\nThe gradient of the drift connecting the shaft bottoms, in degrees, is_____",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 12.0,
+      "hi": 13.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Two vertical shafts of a mine have the following"
+  },
+  {
+   "id": "MN2016-MN-Q34",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      331.58
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 784,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "For a station ‘A’ on the Earth’s surface, as shown in the figure, match the following\nP\nA\nEquator\nO\nL M\nReference meridian\nP’\nArc Description\nQ. MA 1. Longitude\nR. LM 2. Co-latitude\nS. PA 3. Latitude\n(A) Q-2, R-3, S-1\n(B) Q-3, R-1, S-2\n(C) Q-2, R-1, S-3\n(D) Q-3, R-2, S-1",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "For a station 'A' on the Earth's surface, as"
+  },
+  {
+   "id": "MN2016-MN-Q35",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      349.25,
+      541.0,
+      694.88
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 961,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        354.41,
+        81.1,
+        366.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following for the prismatic compass shown below\nComponent Name\nP. X1 1. Agate bearing\nQ. X2 2. Object vane\nR. X3 3. Magnetic needle\nS. X4 4. Prism\n(A) P-1, Q-2, R-3, S-4\n(B) P-1, Q-3, R-2, S-4\n(C) P-2, Q-1, R-4, S-3\n(D) P-3, Q-1, R-4, S-2",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the following for the prismatic compass shown below"
+  },
+  {
+   "id": "MN2016-MN-Q36",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      712.55,
+      541.0,
+      761.79
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 138,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        717.7,
+        81.11,
+        729.86
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "0 60 with horizontal, is in a state of A ladder placed against a frictionless wall at an inclination of\nlimiting equilibrium. The ladder has a length of 13 m and a uniform mass of 4 kg/m. The\ncoefficient of friction between the ladder and the floor is ______",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.28,
+      "hi": 0.3
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A ladder placed against a frictionless wall at an"
+  },
+  {
+   "id": "MN2016-MN-Q37",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      364.55
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 842,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A cubical rock sample is enclosed between two fixed hard steel plates as shown in the figure below.\nThe modulus of elasticity and Poisson’s ratio of the rock are 2 GPa and 0.25, respectively. If the\nrock is subjected to the stresses as shown in the figure, the strain in x-direction, in mm/m, is\n_______.\n10 MPa\nRock block\nSteel plate\n5 Mpa\nz\n8 MPa\nx\ny",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.2,
+      "hi": 0.3
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A cubical rock sample is enclosed between two fixed"
+  },
+  {
+   "id": "MN2016-MN-Q38",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      362.52,
+      541.0,
+      603.78
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 672,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        367.67,
+        81.12,
+        379.83
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In a hydrostatic stress field, point A is in the middle of two circular openings as shown in the\nfigure. The radial stress, in MPa, at point A is _________.\n5 MPa\nA\n5 MPa 5 MPa\n2.5 m 2.5 m\n10 m\n5 MPa",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 7.0,
+      "hi": 8.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In a hydrostatic stress field, point A is in"
+  },
+  {
+   "id": "MN2016-MN-Q39",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      291.08
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 671,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Curves (a) and (b) represent the stress distributions along the length of a ‘full column grouted bolt’\nshown in the figure. Curves (a) and (b) are\n(a)\n(b)\nRock surface\nGrouted material\nBolt\n0,0 Length\nPickup length\nAnchor length\n(A) Tensile stress, Compressive stress\n(B) Axial stress, Shear stress\n(C) Compressive stress, Tensile stress\n(D) Shear stress, Axial stress",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Curves (a) and (b) represent the stress distributions along"
+  },
+  {
+   "id": "MN2016-MN-Q40",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      308.7,
+      541.0,
+      483.03
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 485,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        313.85,
+        81.1,
+        326.01
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following mechanical properties with the formulae\nMechanical property Formula\n   P. Modulus of elasticity c tan 1.\nn\n  Q. Compressive strength / 2.\nlateral longitudinal\n / R. Shear Strength 3.\nS. Poisson’s ratio  2 nF / r 4.\n(A) P-1, Q-2, R-3, S-4\n(B) P-1, Q-4, R-3, S-2\n(C) P-3, Q-4, R-1, S-2\n(D) P-3, Q-2, R-1, S-4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following mechanical properties with the formulae"
+  },
+  {
+   "id": "MN2016-MN-Q41",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      500.64,
+      541.0,
+      562.59
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 173,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        505.79,
+        81.1,
+        517.95
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A skip of 10 tonne capacity hoists ore through a 1000 m deep shaft at a speed of 20 m/s. The skip\n2 m/s . The loading and unloading times for the skip are 2.5 min accelerates and decelerates at 2.0\nand 1.5 min, respectively. The maximum hourly capacity of the hoisting system, in tonnes, is\n_____________",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 100.0,
+      "hi": 110.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A skip of 10 tonne capacity hoists ore through"
+  },
+  {
+   "id": "MN2016-MN-Q42",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      600.06,
+      541.0,
+      767.42
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 466,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        605.22,
+        81.1,
+        617.37
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following:\nHaulage unit Safety device\nP. Friction winder 1. Run-away switch\nQ. Drum winder 2. Lilly controller\nR. Direct rope haulage 3. Regenerative braking\nS. Endless rope haulage 4. Monkey/back catch\n(A) P-1, Q-2, R-3, S-4\n(B) P-3, Q-2, R-1, S-4\n(C) P-1, Q-3, R-4, S-2\n(D) P-2, Q-3, R-1, S-4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following:"
+  },
+  {
+   "id": "MN2016-MN-Q43",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 13,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      267.96
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 607,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In the gear assembly shown, the rpm of Gear 1 is 600. The number of teeth in Gear 1, Gear 2, Gear\n3, Gear 4, Gear 5 and Gear 6 is 30, 45, 15, 20, 10 and 30, respectively. The rpm of Gear 6 is\n______",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 100.0,
+      "hi": 100.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In the gear assembly shown, the rpm of Gear"
+  },
+  {
+   "id": "MN2016-MN-Q44",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 13,
+     "bbox": [
+      50.0,
+      313.37,
+      541.0,
+      535.56
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 618,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        318.52,
+        81.1,
+        330.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An operating surface mine is proposed to be deepened by 30 m as shown in the figure. If the\n3 tonne m , the incremental stripping ratio for the deepening, in density of the ore is 2.4\n3 m tonne , is ______.\nProposed line of deepening\nOverburden\n150 m\nOre\n100 m 30 m\n300 300\n30 m\n300\n100 m",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.55,
+      "hi": 0.75
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "An operating surface mine is proposed to be deepened"
+  },
+  {
+   "id": "MN2016-MN-Q45",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 13,
+     "bbox": [
+      50.0,
+      573.24,
+      541.0,
+      635.13
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 173,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        578.39,
+        81.1,
+        590.54
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "From an openpit sump, mine water is lifted using a 250 m long straight pipeline laid along a\n0 34 . The pumping rate is 500 gpm (1 gallon = 3.8 litres). Additional head loss due to gradient of\npipe friction can be considered to be 10% of head lifted. At an overall efficiency of 70%, the\nelectric power consumed by the pump, in kW, is __________.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 60.0,
+      "hi": 70.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "From an openpit sump, mine water is lifted using"
+  },
+  {
+   "id": "MN2016-MN-Q46",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 14,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      233.05
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 510,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "With reference to Coward diagram, match the following in the context of explosibility of a mixture\nof ‘normal air’ and ‘methane’.\n(O2 %, CH4 %) Mixture status\nP. 20.5, 2.4 1. Impossible mixture\nQ. 19.0, 9.5 2. Non-explosive\nR. 17.0, 19.0 3. Potentially explosive\nS. 20.0, 19.5 4. Explosive\n(A) P-2, Q-4, R-3, S-1\n(B) P-2, Q-3, R-1, S-4\n(C) P-2, Q-4, R-1, S-3\n(D) P-3, Q-2, R-1, S-4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "With reference to Coward diagram, match the following in"
+  },
+  {
+   "id": "MN2016-MN-Q47",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 14,
+     "bbox": [
+      50.0,
+      250.74,
+      541.0,
+      527.88
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 771,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        255.9,
+        81.1,
+        268.05
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A U-tube manometer is subjected to differential pressure as shown. If specific gravity of kerosene\nis 0.8, the value of  \n P P , in Pa, is_________.\n1 2",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": -960.0,
+      "hi": -930.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A U-tube manometer is subjected to differential pressure as"
+  },
+  {
+   "id": "MN2016-MN-Q48",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 14,
+     "bbox": [
+      50.0,
+      565.25,
+      541.0,
+      634.2
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 192,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        570.41,
+        81.1,
+        582.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An air stream having an enthalpy of 100 kJ/kgda, is flowing at 20 kgda/s. It is cooled by water at\n0 10 C circulating in a cooling coil at a flow rate of 10.0 l/s. If the return temperature of temperature\n0 20 C , the enthalpy of the cooled air, in kJ/kgda, is ___________. water is\n0 kJ kg C ; kgda: kg of dry air). (Specific heat of water: 4.18",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 78.0,
+      "hi": 80.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An air stream having an enthalpy of 100 kJ/kgda,"
+  },
+  {
+   "id": "MN2016-MN-Q49",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 15,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      276.28
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 630,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "2 8 Ns m , The static pressure characteristic of a mine fan is as shown. If the mine resistance is 0.3\n3 m s , is _______. the quantity generated by the fan, in\n1000\n0.0 100\nQ (m3/s)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 43.0,
+      "hi": 44.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The static pressure characteristic of a mine fan is"
+  },
+  {
+   "id": "MN2016-MN-Q50",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 15,
+     "bbox": [
+      50.0,
+      316.92,
+      541.0,
+      551.42
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 652,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        322.08,
+        81.1,
+        334.23
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In the context of ventilation plan symbols, match the following:\nSymbol Description\nP. 1. Temporary stopping\nQ. 2. Regulator\nR. 3. Air-crossing\nR\nS. 4. Ventilation stopping\n(A) P-3, Q-4, R-2, S-1\n(B) P-2, Q-3, R-1, S-4\n(C) P-1, Q-3, R-4, S-2\n(D) P-3, Q-2, R-1, S-4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In the context of ventilation plan symbols, match the"
+  },
+  {
+   "id": "MN2016-MN-Q51",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 15,
+     "bbox": [
+      50.0,
+      569.04,
+      541.0,
+      614.67
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 128,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        574.19,
+        81.11,
+        586.35
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A mill concentrate, having 25% copper, is proposed to be sold at Rs. 1,25,000 per tonne. The grade\nof the deposit is 0.8% Cu and the overall cost of mining and milling is Rs. 2,520 per tonne of ore.\nAt a recovery of 75%, the estimated profit, in Rs./tonne of concentrate, is ________.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 19500.0,
+      "hi": 20500.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mill concentrate, having 25% copper, is proposed to"
+  },
+  {
+   "id": "MN2016-MN-Q52",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 16,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      233.76
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 512,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "\nf x , as shown in Copper grade distribution in an ore body has the probability density function,\nthe figure. The average grade of the deposit, in % Cu, is ______.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.77,
+      "hi": 0.84
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Copper grade distribution in an ore body has the"
+  },
+  {
+   "id": "MN2016-MN-Q53",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 16,
+     "bbox": [
+      50.0,
+      275.94,
+      541.0,
+      452.68
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 492,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        281.1,
+        81.09,
+        293.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The semivariogram shown belongs to a bauxite deposit. The expected difference in the Al2O3 (%)\nvalues between two boreholes separated by a distance of 200 m is _______.\n300 (%)2\nγ (h)\n100 (%)2\n0.0 300 m\nLag distance",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.0,
+      "hi": 0.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The semivariogram shown belongs to a bauxite deposit."
+  },
+  {
+   "id": "MN2016-MN-Q54",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 16,
+     "bbox": [
+      50.0,
+      493.02,
+      541.0,
+      571.1
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        498.17,
+        81.1,
+        510.33
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A surface mine has 15 identical dumpers and two shovels. For shovel 1, the dumper cycle time is\n30 min and the shovel loading time is 5 min. For shovel 2, the dumper cycle time is 32 min and the\nshovel loading time is 4.0 min. Based on match factor optimisation (equitable match factor), the\nideal allocation of dumpers to shovel 1 and shovel 2, respectively is\n(A) 6, 9 (B) 7, 8 (C) 9, 6 (D) 8, 7",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A surface mine has 15 identical dumpers and two"
+  },
+  {
+   "id": "MN2016-MN-Q55",
+   "year": 2016,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2016/MN2016-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2016.pdf",
+     "page": 17,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      294.36
+     ],
+     "dpi": 200,
+     "sha256": "a297c760d619dc6a789699376b4a584e90c24e918387aaf7e80d4bfefb54fb92",
+     "width": 1365,
+     "height": 680,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        81.1,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The composited grade value, in %, between the RLs 10 m to 20 m for the following borehole\nconfiguration is __________.\nRL = 0 m\n25% 14 m\n35%\n18 m",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 31.0,
+      "hi": 31.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2016ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The composited grade value, in %, between the RLs"
+  }
+ ]
+}

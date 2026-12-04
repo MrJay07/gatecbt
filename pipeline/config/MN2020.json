@@ -1,0 +1,45 @@
+{
+  "layout": "text",
+  "dpi": 200,
+  "pad": 3,
+  "year": 2020,
+  "paperPdf": "sources/pdf/papers/MN2020.pdf",
+  "keyPdf": "sources/pdf/keys/MN2020ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 2,
+    "sectionCol": 3,
+    "keyCol": 4,
+    "keyEnd": -1
+  },
+  "pages": [
+    1,
+    14
+  ],
+  "label": {
+    "pattern": "Q.No. n",
+    "x": [
+      49,
+      58
+    ]
+  },
+  "cropX": [
+    48,
+    565
+  ],
+  "skipStemCheck": true,
+  "note": "Question bodies are images in this PDF, so there is no text to compare with the survey stem; label order and a visual review are the checks.",
+  "webpQuality": 92,
+  "adjust": {
+    "GA-10": {
+      "1": {
+        "bottom": 343.0
+      }
+    },
+    "MN-55": {
+      "1": {
+        "bottom": 264.0
+      }
+    }
+  },
+  "adjustNote": "Manual edge corrections from the second visual review (trailing END OF PAPER line, section heading, footer); each was checked against the source page."
+}

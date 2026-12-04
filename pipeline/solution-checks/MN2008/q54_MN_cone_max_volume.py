@@ -1,0 +1,10 @@
+# GATE 2008 MN Q54: angle that maximises V = (pi/3) l^3 sin^2(t) cos(t)
+import math
+f = lambda t: math.sin(t) ** 2 * math.cos(t)
+t = math.acos(1 / math.sqrt(3))
+print("theta = acos(1/sqrt3) = %.4f deg, tan = %.4f" % (math.degrees(t), math.tan(t)))
+print("f(theta) = %.5f" % f(t))
+best = max((f(math.radians(d / 100)), d / 100) for d in range(1, 9000))
+print("numerical max of sin^2 cos at %.2f deg, value %.5f" % (best[1], best[0]))
+ta = math.asin(1 / math.sqrt(3))
+print("option A angle = %.4f deg, f = %.5f" % (math.degrees(ta), f(ta)))

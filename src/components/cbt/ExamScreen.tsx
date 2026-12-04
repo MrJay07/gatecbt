@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { type AttemptAction, type AttemptState, canSubmit, currentQuestionId, type QStatus, sectionSummaries } from "@/domain/attempt";
+import { sourceLabel } from "@/domain/display";
 import { type EffectiveRules, negativeLabel } from "@/domain/rules";
 import type { Question } from "@/domain/schema";
 import { formatClock, remainingMs, submitLockedTooltip } from "@/domain/timer";
@@ -66,7 +67,9 @@ function QuestionPaperModal({ test, questions, rulesFor, onClose }: { test: Test
                 const r = rulesFor(q);
                 return (
                   <div key={id} className={s.qpItem}>
-                    <div style={{ fontWeight: "bold", marginBottom: 6 }}>Q.{i + 1})</div>
+                    <div style={{ fontWeight: "bold", marginBottom: 6 }}>
+                      Q.{i + 1}){test.mode !== "year" ? <span className={s.qSource}>{sourceLabel(q)}</span> : null}
+                    </div>
                     <Snapshot q={q} />
                     <div className={s.qpMeta}>
                       Question Type: <b>{q.type}</b> ; Marks for correct answer: <span className={s.markPos}>{q.marks}</span> ; Negative Marks:{" "}
@@ -120,7 +123,8 @@ export function ExamScreen({ test, state, questions, rulesFor, candidateName, no
   const allQuestions = useMemo(() => test.sections.flatMap((x) => x.questionIds.map((id) => questions.get(id)!)), [test, questions]);
   const left = state.deadline ? remainingMs(state.deadline, now) : state.durationMs;
   const submitOk = canSubmit(state, now);
-  const fallbackNote = rules.fallbackFields.some((f) => f === "mcqNegative" || f === "natNegative" || f === "msqNegative")
+  // "*" only when the rule for THIS question's type is not stated by its paper
+  const fallbackNote = rules.fallbackFields.includes(q.type === "MCQ" ? "mcqNegative" : q.type === "NAT" ? "natNegative" : "msqNegative")
     ? `Not stated in the GATE ${q.year} paper; GATE 2027 reference value used (unverified for ${q.year}).`
     : undefined;
 
@@ -221,7 +225,10 @@ export function ExamScreen({ test, state, questions, rulesFor, candidateName, no
             </span>
           </div>
           <div className={s.qNoRow}>
-            <span>Question No . {qi + 1}</span>
+            <span>
+              Question No . {qi + 1}
+              {test.mode !== "year" ? <span className={s.qSource}>{sourceLabel(q)}</span> : null}
+            </span>
             <button type="button" className={s.scrollArrow} aria-label="Scroll to bottom of question" onClick={() => qArea.current?.scrollTo({ top: qArea.current.scrollHeight, behavior: "smooth" })}>
               ↓
             </button>

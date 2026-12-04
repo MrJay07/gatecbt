@@ -1,0 +1,3489 @@
+{
+ "year": 2015,
+ "code": "MN",
+ "ruleSetId": "MN2015",
+ "questions": [
+  {
+   "id": "MN2015-GA-Q1",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 1,
+     "bbox": [
+      8.0,
+      391.31,
+      587.0,
+      485.9
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 264,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Choose the appropriate word/phrase, out of the four options"
+  },
+  {
+   "id": "MN2015-GA-Q2",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 1,
+     "bbox": [
+      8.0,
+      604.84,
+      587.0,
+      699.43
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 263,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Fill in the blank with the correct idiom/phrase."
+  },
+  {
+   "id": "MN2015-GA-Q3",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      109.98
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 287,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Choose the statement where underlined word is used correctly."
+  },
+  {
+   "id": "MN2015-GA-Q4",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      228.91,
+      587.0,
+      392.99
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 457,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Tanya is older than Eric. Cliff is older"
+  },
+  {
+   "id": "MN2015-GA-Q5",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      511.92,
+      587.0,
+      589.71
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 217,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Five teams have to compete in a league, with"
+  },
+  {
+   "id": "MN2015-GA-Q6",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      131.36
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 346,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Select the appropriate option in place of underlined part"
+  },
+  {
+   "id": "MN2015-GA-Q7",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      250.29,
+      587.0,
+      464.01
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 594,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Given below are two statements followed by two conclusions."
+  },
+  {
+   "id": "MN2015-GA-Q8",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 8,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      582.94,
+      587.0,
+      737.85
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 431,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 280.0,
+      "hi": 280.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In the given figure angle Q is a right"
+  },
+  {
+   "id": "MN2015-GA-Q9",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      41.57,
+      587.0,
+      152.2
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 308,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Right triangle PQR is to be constructed in the"
+  },
+  {
+   "id": "MN2015-GA-Q10",
+   "year": 2015,
+   "section": "GA",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-GA-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      271.13,
+      587.0,
+      370.3
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 276,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "A coin is tossed thrice. Let X be the"
+  },
+  {
+   "id": "MN2015-MN-Q11",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      618.79,
+      587.0,
+      685.9
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 188,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Out of the support categories given for an underground"
+  },
+  {
+   "id": "MN2015-MN-Q12",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      87.83
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 225,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Massive sandstone in immediate roof delays the local fall"
+  },
+  {
+   "id": "MN2015-MN-Q13",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      206.77,
+      587.0,
+      250.19
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 121,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 104.0,
+      "hi": 105.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A back sight on a bench mark of RL"
+  },
+  {
+   "id": "MN2015-MN-Q14",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      362.76,
+      587.0,
+      416.12
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 149,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The angle in degrees at which a ridge line"
+  },
+  {
+   "id": "MN2015-MN-Q15",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      535.05,
+      587.0,
+      625.82
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 253,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a drum hoisting system through a vertical shaft,"
+  },
+  {
+   "id": "MN2015-MN-Q16",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      744.75,
+      587.0,
+      808.8
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 179,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The temperature of a parcel of air decreases from"
+  },
+  {
+   "id": "MN2015-MN-Q17",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      117.93,
+      587.0,
+      210.23
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 257,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The excess pore pressure in backfill material in a"
+  },
+  {
+   "id": "MN2015-MN-Q18",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      329.16,
+      587.0,
+      419.94
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 253,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The primary purpose of cut holes for blasting in"
+  },
+  {
+   "id": "MN2015-MN-Q19",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      538.87,
+      587.0,
+      643.38
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 292,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a triangle ABC, the bearings of the sides"
+  },
+  {
+   "id": "MN2015-MN-Q20",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      762.32,
+      587.0,
+      833.23
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 198,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a binomial distribution, the probability of success p"
+  },
+  {
+   "id": "MN2015-MN-Q21",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      131.93,
+      587.0,
+      182.23
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 141,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.0,
+      "hi": 4.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "For a function f(x), it is given that f(0)"
+  },
+  {
+   "id": "MN2015-MN-Q22",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      294.8,
+      587.0,
+      377.94
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 232,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The two sides of a parallelogram are given by the"
+  },
+  {
+   "id": "MN2015-MN-Q23",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      496.87,
+      587.0,
+      576.19
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 221,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a BOD test, 5 ml of wastewater is"
+  },
+  {
+   "id": "MN2015-MN-Q24",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      240.56
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 650,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 7900.0,
+      "hi": 7920.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A force of 50 N is applied to a"
+  },
+  {
+   "id": "MN2015-MN-Q25",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      353.13,
+      587.0,
+      449.24
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 268,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Dilatancy of rock is associated with"
+  },
+  {
+   "id": "MN2015-MN-Q26",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      568.18,
+      587.0,
+      610.08
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 117,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 25.0,
+      "hi": 26.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A bord and pillar panel having square pillars is"
+  },
+  {
+   "id": "MN2015-MN-Q27",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      722.65,
+      587.0,
+      817.24
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 264,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Low shock and high gas pressure explosive is generally"
+  },
+  {
+   "id": "MN2015-MN-Q28",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      117.93,
+      587.0,
+      190.38
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 202,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The covariance of copper grade for a certain lag"
+  },
+  {
+   "id": "MN2015-MN-Q29",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      309.31,
+      587.0,
+      430.63
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 338,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The matrix A = [3x3 matrix] is"
+  },
+  {
+   "id": "MN2015-MN-Q30",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      549.56,
+      587.0,
+      608.26
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 164,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.2,
+      "hi": 5.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A gas mixture contains CH4, C2H6 and H2 with"
+  },
+  {
+   "id": "MN2015-MN-Q31",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      720.83,
+      587.0,
+      782.58
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 172,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.6,
+      "hi": 4.9
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Intake air containing 0.2% methane enters a section of"
+  },
+  {
+   "id": "MN2015-MN-Q32",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      83.57,
+      587.0,
+      188.85
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 293,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a fully mechanised bord and pillar mining system,"
+  },
+  {
+   "id": "MN2015-MN-Q33",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      307.78,
+      587.0,
+      364.96
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 160,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 13.0,
+      "hi": 13.6
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An underground coal mine employing 1200 persons experiences 2"
+  },
+  {
+   "id": "MN2015-MN-Q34",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      477.53,
+      587.0,
+      546.92
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 194,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In self-contained chemical-oxygen self-rescuer, oxygen is produced by"
+  },
+  {
+   "id": "MN2015-MN-Q35",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      665.85,
+      587.0,
+      711.57
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 128,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.75,
+      "hi": 0.81
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The failure data of an equipment follows an exponential"
+  },
+  {
+   "id": "MN2015-MN-Q36",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      41.57,
+      587.0,
+      118.6
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 215,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a 4.2 m wide and 3.0 m high"
+  },
+  {
+   "id": "MN2015-MN-Q37",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      237.53,
+      587.0,
+      294.7
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 160,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 2.48,
+      "hi": 2.52
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The stadia readings with horizontal sight on a vertical"
+  },
+  {
+   "id": "MN2015-MN-Q38",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      407.27,
+      587.0,
+      514.84
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 300,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a shortwall panel, coal is extracted from the"
+  },
+  {
+   "id": "MN2015-MN-Q39",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      633.78,
+      587.0,
+      691.71
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 162,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4700.0,
+      "hi": 4700.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Vertical photographs of an area lying 500 m above"
+  },
+  {
+   "id": "MN2015-MN-Q40",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      177.18
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 474,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Match the following locations with support types in coal"
+  },
+  {
+   "id": "MN2015-MN-Q41",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      296.11,
+      587.0,
+      380.01
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 234,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "The value of [integral 0 to 4 of sqrt(16-x^2) dx] is"
+  },
+  {
+   "id": "MN2015-MN-Q42",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      498.94,
+      587.0,
+      686.69
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 523,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 161.0,
+      "hi": 165.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A rectangular field of area 20000 m2 is to"
+  },
+  {
+   "id": "MN2015-MN-Q43",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 13,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      179.47
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 480,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Match the following for a drilling system."
+  },
+  {
+   "id": "MN2015-MN-Q44",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 13,
+     "bbox": [
+      8.0,
+      298.4,
+      587.0,
+      512.88
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 597,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 10.2,
+      "hi": 10.8
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "For the ventilation system shown, the combined resistance of"
+  },
+  {
+   "id": "MN2015-MN-Q45",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 13,
+     "bbox": [
+      8.0,
+      625.45,
+      587.0,
+      684.91
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 166,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 82.0,
+      "hi": 86.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mine fan running at 300 rpm delivers 150"
+  },
+  {
+   "id": "MN2015-MN-Q46",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      169.54
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 452,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 20.0,
+      "hi": 21.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Subsidence profile function, s(x), along the lateral cross-section"
+  },
+  {
+   "id": "MN2015-MN-Q47",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      282.11,
+      587.0,
+      341.58
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 166,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 286.0,
+      "hi": 293.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A goaf void of 250 m3 is filled in"
+  },
+  {
+   "id": "MN2015-MN-Q48",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      454.15,
+      587.0,
+      509.79
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 156,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 83.0,
+      "hi": 87.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A single-acting reciprocating pump delivers 0.018 m3/s of"
+  },
+  {
+   "id": "MN2015-MN-Q49",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      622.36,
+      587.0,
+      815.46
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 538,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Match the method of mining with strength of orebody,"
+  },
+  {
+   "id": "MN2015-MN-Q50",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      117.93,
+      587.0,
+      248.41
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 364,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 3.8,
+      "hi": 4.2
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mine air sample contains CH4, CO, H2, N2"
+  },
+  {
+   "id": "MN2015-MN-Q51",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      360.98,
+      587.0,
+      511.32
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 419,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.5,
+      "hi": 0.6
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The initial investment for a small scale mining project"
+  },
+  {
+   "id": "MN2015-MN-Q52",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      623.89,
+      587.0,
+      812.4
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 524,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Given the following linear programming problem,"
+  },
+  {
+   "id": "MN2015-MN-Q53",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 16,
+     "bbox": [
+      8.0,
+      117.93,
+      587.0,
+      446.19
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 913,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 106.0,
+      "hi": 113.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The 3-period torque-time diagram of a statically balanced"
+  },
+  {
+   "id": "MN2015-MN-Q54",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 16,
+     "bbox": [
+      8.0,
+      558.76,
+      587.0,
+      635.02
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 212,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 220.0,
+      "hi": 228.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Airborne PM10 concentration in a residential area is monitored"
+  },
+  {
+   "id": "MN2015-MN-Q55",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      187.87
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 503,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 116.0,
+      "hi": 116.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The assignment problem given requires four different jobs to"
+  },
+  {
+   "id": "MN2015-MN-Q56",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 56,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      300.44,
+      587.0,
+      439.32
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 387,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Acceleration of a particle moving in a straight line"
+  },
+  {
+   "id": "MN2015-MN-Q57",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 57,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      558.25,
+      587.0,
+      686.44
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 357,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.88,
+      "hi": 1.92
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Rock bolts have length L = (150 + X) cm,"
+  },
+  {
+   "id": "MN2015-MN-Q58",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 58,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      103.11
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 268,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.8,
+      "hi": 0.85
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The properties for a bivariate distribution of two random"
+  },
+  {
+   "id": "MN2015-MN-Q59",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 59,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      215.68,
+      587.0,
+      472.92
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 715,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure",
+    "key-needs-review"
+   ],
+   "stemStart": "Biaxial stresses at a point inside a pillar are"
+  },
+  {
+   "id": "MN2015-MN-Q60",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 60,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 19,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      380.3
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 1038,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.6,
+      "hi": 0.6
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A circular tunnel is constructed in a biaxial far"
+  },
+  {
+   "id": "MN2015-MN-Q61",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 61,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      7.0,
+      587.0,
+      493.31
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 1352,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure",
+    "key-needs-review"
+   ],
+   "stemStart": "Peak particle velocity (PPV) at points A and B"
+  },
+  {
+   "id": "MN2015-MN-Q62",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 62,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      612.24,
+      587.0,
+      785.49
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 482,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "Copper ore of average grade 0.65% is mined, milled,"
+  },
+  {
+   "id": "MN2015-MN-Q63",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 63,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      98.84,
+      587.0,
+      216.34
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 327,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 19.1,
+      "hi": 19.25
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The ratio of horizontal to vertical in-situ stresses, K,"
+  },
+  {
+   "id": "MN2015-MN-Q64",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 64,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      328.91,
+      587.0,
+      398.3
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 194,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 13.0,
+      "hi": 14.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A coal seam of 2 m thickness is extracted"
+  },
+  {
+   "id": "MN2015-MN-Q65",
+   "year": 2015,
+   "section": "MN",
+   "paperQno": 65,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2015/MN2015-MN-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2015.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      510.87,
+      587.0,
+      572.63
+     ],
+     "dpi": 200,
+     "sha256": "be537fa6d840579ed68affe34bfe5a9370100786c4666208b28a3d2529b074b9",
+     "width": 1609,
+     "height": 172,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.055,
+      "hi": 0.065
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/papers/MN2015.pdf",
+    "page": null,
+    "method": "in-paper-marking",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A loaded dumper of total mass 75 tonne, having"
+  }
+ ]
+}

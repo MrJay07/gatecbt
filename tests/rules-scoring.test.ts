@@ -31,6 +31,15 @@ describe("rule resolution (data-driven, from each paper)", () => {
     expect(negativeFor({ id: "MN2009-MN-Q58", type: "MCQ", marks: 2 }, r)).toBe(0);
   });
 
+  it("keeps the paper's own linked-answer sentence verbatim for the instructions (2008–2013), none for 2007", () => {
+    expect(resolveRules(loadRules("MN2007"), ref).linkedRuleQuote).toBeNull();
+    expect(resolveRules(loadRules("MN2008"), ref).linkedRuleQuote).toBe(
+      "If the first question in the linked pair is wrongly answered or is un-attempted, then the answer to the second question in the pair will not be evaluated.",
+    );
+    for (const y of [2009, 2010, 2011, 2012, 2013]) expect(resolveRules(loadRules(`MN${y}`), ref).linkedRuleQuote).toMatch(/^If the first question in the linked pair is wrongly answered or is (un-?attempted|not attempted), then .* will not be evaluated\.$/);
+    expect(resolveRules(loadRules("MN2026"), ref).linkedRuleQuote).toBeNull();
+  });
+
   it("2017 uses the brochure's ⅓ / ⅔ (owner's decision) and keeps the printed −0.33 / −0.66 as a note", () => {
     const rs = loadRules("MN2017");
     const r = resolveRules(rs, ref);

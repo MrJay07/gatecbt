@@ -1,0 +1,53 @@
+{
+  "year": 2007,
+  "layout": "image",
+  "paperPdf": "sources/pdf/papers/MN2007.pdf",
+  "keyPdf": "sources/pdf/keys/MN2007ANSKEY.pdf",
+  "dpi": 200,
+  "webpQuality": 92,
+  "pages": [
+    2,
+    17
+  ],
+  "image": {
+    "dpi": 100,
+    "threshold": 160,
+    "top": 0.035,
+    "bottom": 0.93,
+    "left": 0.03,
+    "right": 0.97,
+    "marginX": 0.138,
+    "marginTol": 0.02,
+    "minGap": 0.014,
+    "maxLabelW": 0.06,
+    "minScore": 5
+  },
+  "cropX": [
+    40,
+    560
+  ],
+  "pad": 5,
+  "adjust": {
+    "MN-36": {
+      "1": {
+        "mask": [
+          55.5,
+          316.5,
+          81.5,
+          333.5
+        ]
+      }
+    },
+    "MN-7": {
+      "1": {
+        "bottom": 725.0
+      }
+    },
+    "MN-85": {
+      "2": {
+        "bottom": 510.0
+      }
+    }
+  },
+  "adjustNote": "Manual edge corrections from the second visual review (skewed scans, footers, END OF PAPER line); each was checked against the source page."
+}

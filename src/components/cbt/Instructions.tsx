@@ -3,7 +3,7 @@
 import { useState } from "react";
 import type { EffectiveRules } from "@/domain/rules";
 import type { Question } from "@/domain/schema";
-import type { TestDefinition } from "@/domain/testBuilder";
+import { formatYearList, type TestDefinition } from "@/domain/testBuilder";
 import { Avatar, Footer, Header, StatusShape } from "./parts";
 import s from "./cbt.module.css";
 
@@ -105,13 +105,73 @@ function countBy(questions: Question[], code: string, marks: number) {
   return questions.filter((q) => q.section === code && q.marks === marks).length;
 }
 
-/** Paper-specific instructions, generated from the test's own questions and rule set. */
+const FIELD_TEXT: Record<string, string> = { duration: "duration", mcqNegative: "MCQ penalty", natNegative: "NAT marking", msqNegative: "MSQ marking" };
+
+function markingSentence(r: EffectiveRules, types: string[]): string {
+  const parts: string[] = [];
+  if (types.includes("MCQ")) parts.push(`a wrong MCQ answer costs ${r.mcqNegativeText[1]} mark (1-mark questions) and ${r.mcqNegativeText[2]} mark (2-mark questions)`);
+  if (types.includes("NAT")) parts.push(`NAT questions: ${r.natNegative === 0 ? "no negative marking" : `−${r.natNegative}`}`);
+  if (types.includes("MSQ")) parts.push(`MSQ questions: ${r.msqNegative === 0 ? "no negative marking" : `−${r.msqNegative}`}`);
+  return parts.join("; ");
+}
+
+/** Paper-specific instructions, generated from the test's own questions and the rules each question is scored by. */
 export function PaperInstructions({ test, questions, rules }: { test: TestDefinition; questions: Question[]; rules: (q: Question) => EffectiveRules }) {
   const total = questions.reduce((t, q) => t + q.marks, 0);
   const types = Array.from(new Set(questions.map((q) => q.type)));
-  const sample = questions[0];
-  const r = sample ? rules(sample) : null;
-  const fallback = r?.fallbackFields.filter((f) => f === "duration" || f === "mcqNegative" || f === "natNegative" || f === "msqNegative") ?? [];
+  const official = test.mode === "year";
+  const years = [...new Set(questions.map((q) => q.year))].sort((a, b) => a - b);
+  // only rules that matter for a question of this type are worth a note (a practice test's duration is its own, not a paper's)
+  const TYPE_FIELD = { MCQ: "mcqNegative", NAT: "natNegative", MSQ: "msqNegative" } as const;
+  const relevantFor = (q: Question) => (f: string) => (f === "duration" && official) || f === TYPE_FIELD[q.type];
+
+  // marking, grouped by the values that apply: one group for a year paper or under GATE 2027 marking
+  const marking = new Map<string, { r: EffectiveRules; years: number[]; types: Set<string> }>();
+  const fallbackByYear = new Map<number, Set<string>>();
+  for (const q of questions) {
+    const r = rules(q);
+    const sig = [r.mcqNegativeText[1], r.mcqNegativeText[2], r.natNegative, r.msqNegative].join("|");
+    const g = marking.get(sig) ?? { r, years: [], types: new Set<string>() };
+    if (!g.years.includes(q.year)) g.years.push(q.year);
+    g.types.add(q.type);
+    marking.set(sig, g);
+    const f = r.fallbackFields.filter(relevantFor(q));
+    if (f.length) fallbackByYear.set(r.year, new Set([...(fallbackByYear.get(r.year) ?? []), ...f]));
+  }
+  const FIELD_ORDER = ["duration", "mcqNegative", "natNegative", "msqNegative"];
+  const fallbackNotes = [...fallbackByYear]
+    .sort(([a], [b]) => a - b)
+    .map(([year, set]) => [year, [...set].sort((a, b) => FIELD_ORDER.indexOf(a) - FIELD_ORDER.indexOf(b))] as const);
+  const markingGroups = [...marking.values()]
+    .map((g) => ({ ...g, years: g.years.sort((a, b) => a - b), types: [...g.types] }))
+    .sort((a, b) => a.years[0] - b.years[0]);
+
+  // Common Data / Linked Answer sets, named by the question numbers shown in this test (group ids repeat across years)
+  const shown = new Map<string, string>();
+  for (const sec of test.sections) sec.questionIds.forEach((id, i) => shown.set(id, test.sections.length > 1 ? `${sec.name} Q.${i + 1}` : `Q.${i + 1}`));
+  const groups = new Map<string, { kind: "linked" | "common-data"; members: Question[] }>();
+  for (const q of questions) {
+    if (!q.group) continue;
+    const k = `${q.year}:${q.group.id}`;
+    const g = groups.get(k) ?? { kind: q.group.kind, members: [] };
+    g.members.push(q);
+    groups.set(k, g);
+  }
+  const named = (g: { members: Question[] }) => `(${g.members.map((m) => shown.get(m.id) ?? m.id).join(", ")})`;
+  const sets = (kind: "linked" | "common-data") => [...groups.values()].filter((g) => g.kind === kind && g.members.length > 1);
+  const commonData = sets("common-data").map(named).join(", ");
+  const linkedSets = sets("linked");
+  const dependent = linkedSets.filter((g) => rules(g.members[0]).linkedDependency.has(g.members[1].id));
+  const independent = linkedSets.filter((g) => !dependent.includes(g));
+  const quote = official && dependent.length ? rules(dependent[0].members[0]).linkedRuleQuote : null;
+  const dependentText = quote
+    ? `The paper states: “${quote}”`
+    : `The second question is not evaluated if the first is answered wrongly or not attempted, as the source paper${new Set(dependent.map((g) => g.members[0].year)).size > 1 ? "s state" : " states"}.`;
+  const independentText =
+    test.scoring === "reference-2027"
+      ? "Under GATE 2027 marking each question of a pair is evaluated on its own."
+      : `The ${official ? "" : "source "}paper does not state that the second question depends on the first for scoring, so each is evaluated on its own.`;
+
   return (
     <div>
       <h2>Paper-specific instructions</h2>
@@ -141,27 +201,71 @@ export function PaperInstructions({ test, questions, rules }: { test: TestDefini
         </tbody>
       </table>
       <p>Question types in this test: {types.join(", ")}.</p>
-      {r ? (
+      {markingGroups.length === 1 ? (
         <p>
-          Marking: a wrong MCQ answer costs {r.mcqNegativeText[1]} mark (1-mark questions) and {r.mcqNegativeText[2]} mark (2-mark questions)
-          {types.includes("NAT") ? `; NAT questions: ${r.natNegative === 0 ? "no negative marking" : `−${r.natNegative}`}` : ""}
-          {types.includes("MSQ") ? `; MSQ questions: ${r.msqNegative === 0 ? "no negative marking" : `−${r.msqNegative}`}` : ""}. Unattempted
-          questions score zero.
+          Marking{!official && test.scoring === "reference-2027" ? " (GATE 2027 rules, for every question)" : ""}: {markingSentence(markingGroups[0].r, markingGroups[0].types)}. Unattempted questions
+          score zero.
+        </p>
+      ) : markingGroups.length > 1 ? (
+        <>
+          <p>Marking: each question is marked by the rules of its own year&apos;s paper. Unattempted questions score zero.</p>
+          <ul style={{ margin: "0 0 8px 20px", padding: 0 }}>
+            {markingGroups.map((g) => (
+              <li key={g.years.join(",")}>
+                GATE {formatYearList(g.years)}: {markingSentence(g.r, g.types)}.
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
+      {official ? (
+        <p>Questions are in the order of the official paper; the question number shown restarts at 1 in each section, as in the CBT.</p>
+      ) : (
+        <p>
+          {test.mode === "pattern" ? "This is a practice paper in the GATE 2027 pattern, not an official paper. " : "This is a practice test, not an official paper. "}
+          The questions come from the GATE MN papers of {formatYearList(years)}. Each is shown exactly as printed in its paper, with its source (year and question number) above it.
+          Within each section, 1-mark questions come before 2-mark questions.
+        </p>
+      )}
+      {commonData ? (
+        <p>
+          Common Data questions: {commonData}. The questions in each set use the same data, which is shown above each of them.
         </p>
       ) : null}
-      {test.mode === "year" ? <p>Questions are in the order of the official paper; the question number shown restarts at 1 in each section, as in the CBT.</p> : null}
-      {fallback.length || test.warnings.length ? (
+      {linkedSets.length ? (
+        <p>
+          Linked Answer questions: {linkedSets.map(named).join(", ")}. The answer to the second question of a pair depends on the answer to the first, and the shared statement is
+          shown above each of them.{" "}
+          {dependent.length && independent.length ? (
+            <>
+              <br />
+              {dependent.map(named).join(", ")}: {dependentText}
+              <br />
+              {independent.map(named).join(", ")}: {independentText}
+            </>
+          ) : dependent.length ? (
+            dependentText
+          ) : (
+            independentText
+          )}
+        </p>
+      ) : null}
+      {fallbackNotes.length || test.warnings.length ? (
         <div className={s.notice}>
           <b>Data notes for this test</b>
           <ul style={{ margin: "4px 0 0 16px", padding: 0 }}>
-            {fallback.length ? (
-              <li>
-                The source paper does not state its {fallback.map((f) => (f === "duration" ? "duration" : f === "mcqNegative" ? "MCQ penalty" : f === "natNegative" ? "NAT marking" : "MSQ marking")).join(", ")}; the GATE 2027 reference values are used and are unverified for this year.
+            {fallbackNotes.map(([year, fields]) => (
+              <li key={year}>
+                {official
+                  ? `The source paper does not state its ${fields.map((f) => FIELD_TEXT[f]).join(", ")}; the GATE 2027 reference values are used and are unverified for this year.`
+                  : `The GATE ${year} paper does not state its ${fields.map((f) => FIELD_TEXT[f]).join(", ")}; the GATE 2027 reference values are used for its questions (unverified for ${year}).`}
               </li>
-            ) : null}
-            {test.warnings.filter((w) => !/does not state/.test(w)).map((w) => (
-              <li key={w}>{w}</li>
             ))}
+            {test.warnings
+              .filter((w) => !/does not state/.test(w))
+              .map((w) => (
+                <li key={w}>{w}</li>
+              ))}
           </ul>
         </div>
       ) : null}

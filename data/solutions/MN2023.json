@@ -1,0 +1,2689 @@
+{
+ "year": 2023,
+ "paper": "MN",
+ "label": "Worked solution — unofficial (AI-prepared)",
+ "solutions": [
+  {
+   "questionId": "MN2023-GA-Q1",
+   "year": 2023,
+   "paperQno": 1,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Prepositions of position and movement: *across* means from one side of a surface to the other.",
+   "steps": "**What the blank needs:** a line that passes *right through the centre* and *divides the page into two* must run from one edge of the page to the opposite edge. The preposition must express that side-to-side crossing.\n\n**Meaning of each option**\n- *across*: from one side to the other side of a surface. *The line ran across the page* fits exactly.\n- *of*: shows belonging or a part-whole relation. *Ran of the page* is not grammatical.\n- *between*: needs two or more separate things, e.g. *between the margins*. A single page is not two things.\n- *about*: means *around* or *here and there*. It does not convey one straight crossing that splits the page.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: *across* means from one side to the other, which is what a dividing line through the centre does.",
+    "B": "*Ran of the page* is ungrammatical; *of* does not express movement over a surface.",
+    "C": "*Between* needs two or more reference objects; *the page* is only one.",
+    "D": "*About* means around or scattered over; it does not describe one line crossing the page from edge to edge."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Prepositions",
+    "Sentence completion"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q2",
+   "year": 2023,
+   "paperQno": 2,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Word-meaning analogy: *Often* and *Seldom* are antonyms, so the blank needs the antonym of *Kind*.",
+   "steps": "**Relation in the given pair:** *often* means frequently and *seldom* means rarely. They are **antonyms**.\n\n**Apply it to *Kind*:** *kind* has two senses:\n- as a noun, *a sort or type*;\n- as an adjective, *gentle and caring*.\n\nOnly the adjective sense has an opposite among the options: *cruel*. So *Kind : Cruel :: Often : Seldom*.\n\n**Why the others fail:** *variety* and *type* are synonyms of the noun *kind*, and *kindred* means related or similar. None of them is an opposite.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: *cruel* is the antonym of the adjective *kind*, matching *often : seldom*.",
+    "B": "*Variety* is a synonym of the noun *kind* (sort), not an antonym.",
+    "C": "*Type* is also a synonym of the noun *kind*.",
+    "D": "*Kindred* means related or of similar nature; it is not the opposite of *kind*."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Analogy",
+    "Antonyms"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q3",
+   "year": 2023,
+   "paperQno": 3,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Choosing one cell in each row with all columns different is a permutation of the columns, so the count is 3!.",
+   "steps": "**Counting row by row**\n- Row 1: the shaded cell can be in any of the 3 columns.\n- Row 2: it cannot use the column already used, so 2 choices remain.\n- Row 3: only 1 column is left.\n\n$$\\text{Number of shadings} = 3\\times2\\times1 = 3! = 6$$\n\nEach valid shading is a $3\\times3$ permutation pattern. A brute-force count of all $3^3 = 27$ row choices keeps exactly 6 in which no column repeats. The diagonal shown in the question is one of them.\n\n**Answer: (D) 6**",
+   "optionAnalysis": {
+    "A": "2 counts only the two diagonals; four other valid patterns (e.g. columns 2, 1, 3 by row) are missed.",
+    "B": "9 is the number of cells in the grid, not the number of valid shadings.",
+    "C": "3 counts only the cyclic shifts of the diagonal and misses the reflected patterns.",
+    "D": "Correct: $3! = 6$ permutation patterns."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Permutations",
+    "Counting principle"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q3_GA_grid_shading.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q4",
+   "year": 2023,
+   "paperQno": 4,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Pigeonhole principle: with 3 colours, 3 + 1 = 4 balls guarantee two of the same colour.",
+   "steps": "**Worst case.** There are only 3 colours (red, green, blue), and each colour has at least two balls in the box.\n- With 3 balls, the draw could be one red, one green and one blue: no colour repeats.\n- With 4 balls there are 4 balls but only 3 colours, so at least two must share a colour (pigeonhole principle).\n\n$$N_{min} = (\\text{number of colours}) + 1 = 3 + 1 = 4$$\n\nThe numbers 4, 5 and 6 of each colour do not matter, as long as every colour has at least two balls. A check over all possible draws confirms that every draw of 4 has a repeated colour, while some draw of 3 does not.\n\n**Answer: (A) 4**",
+   "optionAnalysis": {
+    "A": "Correct: 3 colours, so the 4th ball must repeat a colour.",
+    "B": "15 is the total number of balls; it guarantees much more than one matching pair and is not the smallest N.",
+    "C": "5 also guarantees a pair, but it is not the smallest such N.",
+    "D": "Two balls can easily be of different colours, so 2 guarantees nothing."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Pigeonhole principle",
+    "Worst-case reasoning"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q4_GA_pigeonhole.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q5",
+   "year": 2023,
+   "paperQno": 5,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Spatial Aptitude"
+   },
+   "concept": "Scaling along the axes and rotation about the origin are linear maps: they turn a circle centred at O into an ellipse that is still centred at O.",
+   "steps": "**Effect of each operation**\n- **Scaling** $x\\to ax$, $y\\to by$ turns $x^2+y^2=r^2$ into $\\dfrac{x^2}{a^2r^2}+\\dfrac{y^2}{b^2r^2}=1$: an ellipse centred at O with its axes along x and y.\n- **Rotation** about O turns the ellipse to any orientation but leaves its centre at O.\n\nNeither operation moves the centre (no translation is allowed). Both keep the curve **symmetric about O**: if $(x, y)$ lies on it, so does $(-x,-y)$. So only an ellipse (or circle) centred at O, at any tilt, can be produced.\n\n**Read the options**\n- (A) A tilted ellipse whose centre is at O. Its two crossings of the y-axis are equally far above and below O, and its two crossings of the x-axis are equally far left and right of O. ✓\n- (B) A tilted ellipse whose centre lies up and to the right of O. That would need a translation. ✗\n- (C) A rounded shape, flatter on the left and fuller on the right. It is not symmetric about O, so it is not an ellipse. ✗\n- (D) An egg shape, pointed at the top and broad at the bottom. It is not symmetric about O. ✗\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: an ellipse centred at O, obtained by unequal scaling followed by rotation.",
+    "B": "The ellipse's centre is shifted away from O; scaling and rotation about O cannot translate the figure.",
+    "C": "Not an ellipse: the curve is not symmetric about O, and no linear map of a circle gives such a shape.",
+    "D": "An egg shape with one pointed end is not centrally symmetric, so it cannot come from a circle by scaling and rotation."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Geometric transformations",
+    "Ellipse",
+    "Central symmetry"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q6",
+   "year": 2023,
+   "paperQno": 6,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Analytical Aptitude"
+   },
+   "concept": "Logical inference: a conditional 'if white flower, then love' cannot be reversed, and 'almost all' or 'often' do not support universal claims.",
+   "steps": "**What the passage states**\n1. *Almost all* emotions are expressed by gifting flowers.\n2. If anyone gifts a white flower, it is *always* taken as a declaration of love: **white flower $\\Rightarrow$ love**.\n3. A yellow flower *often* means anger.\n\n**Test each statement**\n- **(i) One always declares love by a white flower** (love $\\Rightarrow$ white flower). This is the converse of fact 2. Love could also be declared by other means. ✗\n- **(ii) All emotions are declared by flowers.** The passage says *almost all*. ✗\n- **(iii) Anger is sometimes shown by a non-yellow flower.** The passage says nothing about anger and other colours. It may be true, but it cannot be inferred. ✗\n- **(iv) Love is sometimes expressed by a white flower.** Whenever a white flower is gifted, it is a declaration of love, and the passage describes white flowers as gifted in practice. So love is at least sometimes expressed this way. ✓\n\nOnly (iv) follows with certainty.\n\n**Answer: (D) only (iv)**",
+   "optionAnalysis": {
+    "A": "(ii) contradicts *almost all* in the passage.",
+    "B": "(i) reverses the conditional, (ii) ignores *almost*, and (iii) has no support.",
+    "C": "(iv) is valid, but (i) reverses the conditional and (iii) has no support in the passage.",
+    "D": "Correct: white flower implies love, so love is at least sometimes expressed by a white flower."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Logical deduction",
+    "Converse of a conditional",
+    "Quantifiers"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q7",
+   "year": 2023,
+   "paperQno": 7,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Circular permutation of blocks: treat each couple as one unit, arrange the units in (n−1)! ways, then multiply by 2 for each couple's internal order.",
+   "steps": "**Treat each couple as one block.** Three blocks sit round the table. Only relative positions count, so fix one block and arrange the other two:\n$$(3-1)! = 2$$\n\n**Order inside each block.** Each couple can sit as husband–wife or wife–husband:\n$$2^3 = 8$$\n\n**Total**\n$$2\\times 8 = 16$$\n\n**Check:** a brute-force count over all $5! = 120$ distinct circular seatings of six people finds exactly 16 in which every husband is next to his wife.\n\n**Answer: (A) 16**",
+   "optionAnalysis": {
+    "A": "Correct: $(3-1)!\\times2^3 = 16$.",
+    "B": "4 = (3−1)! × 2 allows the swap within only one couple; each of the three couples can swap, giving $2^3$.",
+    "C": "120 = (6−1)! is the number of circular seatings with no restriction at all.",
+    "D": "720 = 6! counts linear arrangements of six people with no restriction."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Circular permutations",
+    "Grouping (block) method"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q7_GA_circular_couples.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q8",
+   "year": 2023,
+   "paperQno": 8,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Reading comprehension: choose only what the passage states or strictly implies.",
+   "steps": "**What the passage says about the singing at home:** it *annoyed her mother at times but most often made her become pensive*. *Pensive* means deeply thoughtful.\n\n**Test each option**\n- (A) The embarrassment in the passage was in church, during the special numbers. At home the mother was *annoyed at times* or *pensive*, not embarrassed. ✗\n- (B) *Only annoyance* contradicts *most often made her become pensive*. ✗\n- (C) The mother *was by now convinced* that Apenyo inherited her love of singing from her father. That is the opposite of *not sure*. ✗\n- (D) *Most often … pensive* means that she tended to become thoughtful when Apenyo hummed or sang at home. ✓\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "The embarrassment was in church; at home the passage mentions annoyance and pensiveness, not embarrassment.",
+    "B": "The passage says the singing *most often* made her pensive, so annoyance was not her only feeling.",
+    "C": "The passage says she was *convinced* about the inheritance from the father.",
+    "D": "Correct: *most often made her become pensive* means she tended to become thoughtful."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reading comprehension",
+    "Inference"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q9",
+   "year": 2023,
+   "paperQno": 9,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Exponential equations: write both sides with the same base, equate exponents, then solve the inner equation with logarithms.",
+   "steps": "**Outer equation.** $256 = 4^4$, so\n$$4^{8^x} = 4^4 \\;\\Rightarrow\\; 8^x = 4$$\n\n**Inner equation.** Write both sides as powers of 2:\n$$2^{3x} = 2^2 \\;\\Rightarrow\\; 3x = 2 \\;\\Rightarrow\\; x = \\frac{2}{3}$$\nEquivalently, $x = \\log_8 4 = 0.6667$.\n\n**Check:** $8^{2/3} = 4$ and $4^4 = 256$ ✓\n\n**Answer: (C) 2/3**",
+   "optionAnalysis": {
+    "A": "$x = 1/2$ gives $8^{1/2} = 2.83$ and $4^{2.83} \\approx 50.5$, not 256.",
+    "B": "$\\log_{16}8 = 3/4$, which gives $8^{3/4} = 4.76$ and $4^{4.76} \\approx 731$.",
+    "C": "Correct: $8^{2/3} = 4$ and $4^4 = 256$.",
+    "D": "$\\log_4 8 = 3/2$ inverts the correct logarithm ($\\log_8 4$); $8^{1.5} = 22.6$ and $4^{22.6}$ is far larger than 256."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Exponents",
+    "Logarithms"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q9_GA_exponent.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-GA-Q10",
+   "year": 2023,
+   "paperQno": 10,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Every point of a rotating sphere has the same angular speed; its linear speed is ω times its distance from the axis, R cos(latitude).",
+   "steps": "**Principle.** All points of the globe turn through the same angle in the same time, so they share one angular speed $\\omega$. A point at latitude $\\lambda$ moves on a circle of radius $R\\cos\\lambda$ about the axis, so\n$$v = \\omega R\\cos\\lambda$$\n\n**The three points**\n- **P** on the equator, $\\lambda = 0^\\circ$: $v_P = \\omega R$.\n- **R** midway between the equator and the pole, $\\lambda = 45^\\circ$: $v_R = \\omega R\\cos45^\\circ = 0.7071\\,\\omega R$.\n- **Q** at the north pole, $\\lambda = 90^\\circ$: $v_Q = 0$, because Q lies on the axis.\n\nSo $v_P > v_R > v_Q$.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Reverses the order: the equator point is farthest from the axis and is the fastest.",
+    "B": "The pole lies on the axis, so $v_Q = 0$ is the smallest speed, not a middle value.",
+    "C": "Correct: $v_P = \\omega R > v_R = 0.707\\,\\omega R > v_Q = 0$.",
+    "D": "Equal angular speeds do not give equal linear speeds; R is closer to the axis than P."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Angular velocity",
+    "Linear speed",
+    "Latitude"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q10_GA_globe_speeds.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q11",
+   "year": 2023,
+   "paperQno": 11,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mining Geology"
+   },
+   "concept": "Faults are classified by the direction of net slip on the fault plane: along the dip (dip-slip), along the strike (strike-slip), or with both components (oblique-slip).",
+   "steps": "**Reading the figure**\n- The fault plane dips to the right, beneath the right-hand block, which is labelled HW (hanging wall). FW is the footwall.\n- On the front face of the footwall: AB is vertical, BC is horizontal, and AC runs down the dip of the fault plane. The angle $\\phi$ between AB and AC is the hade. AB and BC are the throw and heave of the dip component.\n- D is a point on the fault plane offset from C **along the strike** of the fault, parallel to the long edges of the blocks.\n- The dashed line AD carries the paired half-arrows. AD is the **net slip**: the relative movement of two points that were together before faulting.\n\n**Resolving the net slip**\n$$\\vec{AD} = \\vec{AC}\\ (\\text{dip-slip component}) + \\vec{CD}\\ (\\text{strike-slip component})$$\nBoth components are non-zero. The movement is neither purely down the dip nor purely along the strike.\n\n**Classification**\n- Net slip along the dip line only: dip-slip fault (normal if the hanging wall moves down, reverse if it moves up).\n- Net slip along the strike only: strike-slip fault.\n- Net slip with both components: **oblique-slip fault**. That is the case shown.\n\n**Answer: (D) Oblique slip fault**",
+   "optionAnalysis": {
+    "A": "A normal fault is a dip-slip fault: the net slip would lie along the dip line AC. Here the slip AD also has a strike component CD.",
+    "B": "A reverse fault is also dip-slip, with the hanging wall moving up the dip. The figure's net slip AD is not along the dip.",
+    "C": "In a strike-slip fault the net slip is horizontal, along the strike (like CD alone). AD also has the dip component AC.",
+    "D": "Correct: the net slip AD has both a dip-slip component (AC) and a strike-slip component (CD)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Fault classification",
+    "Net slip",
+    "Dip-slip and strike-slip components",
+    "Hade, throw and heave"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q12",
+   "year": 2023,
+   "paperQno": 12,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Angled cuts are identified by the planes in which the cut holes converge: one plane gives a wedge (V) cut, both planes give a pyramid cut, none (parallel holes) gives a burn cut.",
+   "steps": "**Reading the three views**\n- **Front view:** eight cut holes are placed symmetrically about the centre of the face: two columns on each side, upper and lower. There are four more holes at the corners.\n- **Top (plan) view:** the holes start at the face (bottom line) at the same horizontal positions as in the front view. As they go into the solid they lean towards the centre line, so they **converge horizontally**.\n- **Side view:** the face is the left edge. The upper holes slope downward and the lower holes slope upward as they go in, so they **converge vertically** as well.\n\n**Identify the cut**\n- Every cut hole points diagonally inward, towards a central point behind the face. Holes that converge in **both** the horizontal and vertical planes form a pyramid (also called a diamond cut). Firing them first blows out a pyramid-shaped core, which opens a free face for the rest of the round.\n- A wedge cut converges in only one plane. A drag cut is inclined only towards the floor or roof. A burn cut uses parallel holes.\n\n**Answer: (B) pyramid cut**",
+   "optionAnalysis": {
+    "A": "A burn cut uses closely spaced holes drilled parallel to each other and perpendicular to the face, with uncharged relief holes. The holes here are inclined.",
+    "B": "Correct: the holes converge in both plan and elevation towards a central point, forming a pyramid.",
+    "C": "In a wedge (V) cut the holes converge in one plane only. The other view would show them parallel, but here both views show convergence.",
+    "D": "A drag cut has holes inclined in the vertical plane only, towards the floor or roof, and parallel in plan. Here the plan view also shows convergence."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Cut holes",
+    "Pyramid cut",
+    "Wedge cut",
+    "Burn cut",
+    "Drag cut"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q13",
+   "year": 2023,
+   "paperQno": 13,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Shear strain is the angular distortion: the relative tangential displacement divided by the distance between the two sheared faces.",
+   "steps": "**Reading the figure.** The bottom face is fixed. The shear stress $\\tau$ on the top face displaces it by $\\Delta w$. The height between the two faces is $h$, and $w$ is the length of the block along the direction of shear. The two $\\Delta w$ marks show that the **whole top face** moves by the same $\\Delta w$. Both vertical edges tilt by the same angle.\n\n**Shear strain.** It is the change in the original right angle between a vertical edge and the base:\n$$\\gamma = \\tan\\gamma \\approx \\frac{\\Delta w}{h}\\qquad(\\text{small deformation})$$\nThe displacement is measured relative to the fixed face, a distance $h$ away. The length $w$ along the shear direction plays no part.\n\n**Answer: (B) $\\Delta w/h$**",
+   "optionAnalysis": {
+    "A": "Divides by the length $w$ along the shear direction. Shear strain is the displacement per unit distance between the sheared faces, which is $h$.",
+    "B": "Correct: $\\gamma \\approx \\tan\\gamma = \\Delta w/h$.",
+    "C": "Uses $w$ and doubles $\\Delta w$. The two marks in the figure show the same displacement at both ends of the top face, not $2\\Delta w$.",
+    "D": "The two $\\Delta w$ marks show that the whole top face moves by $\\Delta w$; they are not added. The strain is $\\Delta w/h$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Shear strain",
+    "Simple shear"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q14",
+   "year": 2023,
+   "paperQno": 14,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Vector Calculus"
+   },
+   "concept": "The scalar projection of A on B is A·B divided by |B|.",
+   "steps": "**Formula.** The component (scalar projection) of $\\vec A$ along $\\vec B$ is\n$$\\text{proj}_{\\vec B}\\vec A = \\frac{\\vec A\\cdot\\vec B}{|\\vec B|}$$\n\n**Working**\n- $\\vec A\\cdot\\vec B = 3(1) + 2(1) = 5$.\n- $|\\vec B| = \\sqrt{1^2+1^2} = \\sqrt2$.\n- Projection $= \\dfrac{5}{\\sqrt2} = 3.5355$.\n\n**Answer: (A) $5/\\sqrt2$**",
+   "optionAnalysis": {
+    "A": "Correct: $\\vec A\\cdot\\vec B/|\\vec B| = 5/\\sqrt2$.",
+    "B": "$5/\\sqrt{13} = \\vec A\\cdot\\vec B/|\\vec A|$ is the projection of $\\vec B$ on $\\vec A$, not of $\\vec A$ on $\\vec B$.",
+    "C": "$5/\\sqrt{26} = \\vec A\\cdot\\vec B/(|\\vec A||\\vec B|)$ is $\\cos\\theta$, the cosine of the angle between the vectors.",
+    "D": "5 is the dot product itself; it has not been divided by $|\\vec B|$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Dot product",
+    "Scalar projection"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q14_MN_vector_projection.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q15",
+   "year": 2023,
+   "paperQno": 15,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Terzaghi's effective stress principle: pore pressure lowers the effective confining stress, and with it the peak and residual strength of a porous rock.",
+   "steps": "**Reading the figure**\n- Both curves start on the same elastic line, so the rock and its stiffness are the same.\n- Curve A, with $U = 10$ MPa, has the higher peak and residual stress.\n- Curve B peaks lower and falls to a lower residual stress.\n\n**Principle.** Strength depends on effective stress:\n$$\\sigma' = \\sigma - U$$\nIn both tests the same total confining pressure is applied (the usual comparison). A higher pore pressure therefore means a lower effective confining stress $\\sigma_3' = \\sigma_3 - U$. The Mohr circle moves towards the failure envelope, so the rock fails at a lower axial stress.\n\n**Apply it.** Curve B is weaker than curve A, so its effective confinement is lower. Its pore pressure must therefore be **higher** than that of A:\n$$U_B > 10\\ \\text{MPa}$$\n\n**Answer: (C) $U > 10$**",
+   "optionAnalysis": {
+    "A": "Negative pore pressure (suction) raises the effective stress, so the strength would be even higher than in the drained case, above curve A.",
+    "B": "$U = 0$ gives the full effective confinement, so the peak would lie above curve A, not below it.",
+    "C": "Correct: a pore pressure above 10 MPa lowers the effective confinement below that of curve A, so the strength is lower.",
+    "D": "A pore pressure below 10 MPa leaves more effective confinement than in test A, so the curve would lie above curve A."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Effective stress principle",
+    "Pore pressure",
+    "Undrained triaxial test"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q16",
+   "year": 2023,
+   "paperQno": 16,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "Expectation is linear: E(aX + bY) = aE(X) + bE(Y) for any random variables, dependent or not.",
+   "steps": "**Principle.** Expectation is a weighted sum (or integral), so it is linear. For constants $a$ and $b$:\n$$E(aX+bY) = aE(X)+bE(Y)$$\nThis holds whether or not $X$ and $Y$ are independent. Independence is needed only for products, $E(XY) = E(X)E(Y)$.\n\n**Apply it** with $a = 3$, $b = -5$:\n$$E(3X-5Y) = 3E(X)-5E(Y)$$\n\n**Check:** a simulated pair with $Y$ deliberately dependent on $X$ gives the same value for both sides (−7.7414).\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: linearity of expectation.",
+    "B": "Drops the minus sign on the $Y$ term.",
+    "C": "Adds a spurious product term. $E(XY)$ appears in variances and covariances, not in the expectation of a linear combination.",
+    "D": "Drops the constants 3 and 5 and adds a product term; neither is justified."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Expectation",
+    "Linearity of expectation"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q16_MN_expectation_linear.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q17",
+   "year": 2023,
+   "paperQno": 17,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Lime neutralisation of acid mine drainage: calcium hydroxide consumes the acidity and raises the pH, iron precipitates as ferric hydroxide, and calcium stays in solution.",
+   "steps": "**Acidic ferruginous mine water** carries free acidity ($\\mathrm{H^+}$, mostly from sulphuric acid formed by pyrite oxidation) and dissolved iron. Ferrous iron is oxidised to ferric iron as the water is aerated.\n\n**Reactions with calcium hydroxide (hydrated lime)**\n- Neutralisation:\n$$\\mathrm{2H^+ + Ca(OH)_2 \\rightarrow Ca^{2+} + 2H_2O}$$\n- Iron removal as the pH rises:\n$$\\mathrm{2Fe^{3+} + 3Ca(OH)_2 \\rightarrow 2Fe(OH)_3\\downarrow + 3Ca^{2+}}$$\n\nIn molecular form, e.g. $\\mathrm{Fe_2(SO_4)_3 + 3Ca(OH)_2 \\rightarrow 2Fe(OH)_3 + 3CaSO_4}$. The calcium sulphate is largely dissolved as $\\mathrm{Ca^{2+}}$ and $\\mathrm{SO_4^{2-}}$.\n\n**Products:** ferric hydroxide sludge, $\\mathrm{Ca^{2+}}$ ions and water.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "FeO is not formed in aqueous neutralisation, calcium does not form a Ca⁺ ion, and H⁺ is consumed rather than produced.",
+    "B": "CaO (quicklime) is a form of the reagent, not a product, and FeO is not the iron precipitate.",
+    "C": "FeH₃ is not formed, and Ca³⁺ does not exist; calcium is divalent.",
+    "D": "Correct: iron precipitates as Fe(OH)₃, calcium remains as Ca²⁺, and the acid is neutralised to water."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Acid mine drainage",
+    "Lime neutralisation",
+    "Ferric hydroxide precipitation"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q18",
+   "year": 2023,
+   "paperQno": 18,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Injury rate per 1000 persons employed = (total number of injuries ÷ average employment) × 1000.",
+   "steps": "**Total injuries.** Serious, reportable and minor injuries are separate categories, so all are counted:\n$$5 + 15 + 25 = 45$$\n\n**Rate per 1000 persons employed**\n$$\\text{Injury rate} = \\frac{45}{1200}\\times1000 = 37.50$$\n\n**Answer: (C) 37.5**",
+   "optionAnalysis": {
+    "A": "54.0 = 45 × 1.2: it multiplies by the employment in thousands instead of dividing by it.",
+    "B": "20.83 counts only the 25 minor injuries.",
+    "C": "Correct: 45 injuries per 1200 persons = 37.5 per 1000.",
+    "D": "60.0 would need 72 injuries among 1200 persons; it does not match the data."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Injury rate",
+    "Safety statistics"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q18_MN_injury_rate.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q19",
+   "year": 2023,
+   "paperQno": 19,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "An LP is unbounded when the feasible region extends without limit in a direction that keeps improving the objective.",
+   "steps": "**Feasible region**\n- $4x_1\\le80$ gives $x_1\\le20$.\n- $2x_1-2x_2\\le20$ gives $x_2\\ge x_1-10$. This is a lower bound on $x_2$, not an upper bound.\n- With $x_1, x_2 \\ge 0$, nothing limits $x_2$ from above. The region is unbounded in the $+x_2$ direction.\n\n**Objective along that direction.** Take $x_1 = 20$ and $x_2 = t \\ge 10$. Every constraint holds, and\n$$Z = 4(20) + 2t = 80 + 2t \\to \\infty \\quad\\text{as } t\\to\\infty$$\nFor example, $t = 1000$ gives $Z = 2080$, and $t = 10^6$ gives $Z = 2\\,000\\,080$. Moving in the direction $(0, 1)$ never violates a constraint ($2(0)-2(1) = -2 \\le 0$) and raises $Z$ by 2 per unit.\n\nSo there is no finite maximum.\n\n**Answer: (A) Unbounded solution**",
+   "optionAnalysis": {
+    "A": "Correct: $x_2$ can increase without limit while staying feasible, and $Z$ grows with it.",
+    "B": "The region is not empty; for example, $(0, 0)$ satisfies every constraint.",
+    "C": "Multiple optima need a finite optimum on an edge parallel to the objective line; here there is no finite optimum.",
+    "D": "A unique optimum needs a bounded best vertex; $Z$ has no upper limit here."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Linear programming",
+    "Unbounded solution",
+    "Feasible region"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q19_MN_lp_unbounded.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q20",
+   "year": 2023,
+   "paperQno": 20,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Flat, thin, tabular orebodies in competent ground are mined by open stoping with pillars (breast or stope-and-pillar stoping), leaving pillars in low-grade spots.",
+   "steps": "**Deposit conditions**\n- Tabular and flat-lying (dip below 30°): broken ore will not flow by gravity, so it must be moved mechanically or by scraper.\n- Thin (under 2 m): one horizontal advance covers the full thickness.\n- Competent ore and wall rock: openings stand unsupported, so no fill is needed.\n- Erratic grade: the method should let pillars be placed flexibly, in the low-grade or barren spots.\n\n**Matching method.** Breast stoping (stope-and-pillar, a form of room and pillar for metal mines) suits these conditions:\n- The face is advanced horizontally across the flat orebody.\n- The roof is held by random pillars, and these can be left in the waste or low-grade patches. This suits an erratic grade distribution.\n\n**Answer: (D) Breast stoping**",
+   "optionAnalysis": {
+    "A": "Cut-and-fill is used for steep orebodies with weak walls that need backfill support; competent flat ground does not need it.",
+    "B": "Sub-level stoping needs a steep (above about 50°), thick, regular orebody so that blasted ore falls to the draw points.",
+    "C": "Underhand open stoping mines steep veins downward from a level; it does not suit a flat orebody under 30°.",
+    "D": "Correct: breast (stope-and-pillar) stoping suits flat, thin, competent orebodies, with random pillars left in the low-grade patches."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Breast stoping",
+    "Room and pillar (stope-and-pillar)",
+    "Mining method selection"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q21",
+   "year": 2023,
+   "paperQno": 21,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "The Jacobian of the polar-to-Cartesian transformation, ∂(x, y)/∂(r, θ), equals r.",
+   "steps": "**Definition**\n$$J = \\frac{\\partial(x,y)}{\\partial(r,\\theta)} = \\begin{vmatrix} \\dfrac{\\partial x}{\\partial r} & \\dfrac{\\partial x}{\\partial\\theta} \\\\[2mm] \\dfrac{\\partial y}{\\partial r} & \\dfrac{\\partial y}{\\partial\\theta}\\end{vmatrix} = \\begin{vmatrix}\\cos\\theta & -r\\sin\\theta\\\\ \\sin\\theta & r\\cos\\theta\\end{vmatrix}$$\n\n**Evaluate**\n$$J = r\\cos^2\\theta + r\\sin^2\\theta = r$$\n\n**Check:** a finite-difference Jacobian at $(r, \\theta) = (2, 0.3)$, $(5, 1.2)$ and $(0.7, 2.5)$ gives 2.0000, 5.0000 and 0.7000, equal to $r$ each time.\n\n**Answer: (D) $r$**",
+   "optionAnalysis": {
+    "A": "$\\tan\\theta = y/x$; it is not the determinant of the partial derivatives.",
+    "B": "$r^2\\sin\\theta\\cos\\theta$ is the product $xy$, not the determinant of the partial derivatives.",
+    "C": "$r^2 = x^2+y^2$; the determinant has one factor of $r$, from $\\partial x/\\partial\\theta$ and $\\partial y/\\partial\\theta$ only.",
+    "D": "Correct: $J = r(\\cos^2\\theta+\\sin^2\\theta) = r$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Jacobian",
+    "Partial derivatives",
+    "Polar coordinates"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q21_MN_jacobian_polar.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q22",
+   "year": 2023,
+   "paperQno": 22,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "CPM uses one fixed time per activity (deterministic); PERT uses three time estimates and a beta distribution (probabilistic).",
+   "steps": "**CPM (Critical Path Method)**\n- Each activity has a single, known duration.\n- The method is **deterministic**. It is used for repetitive projects with known durations, and it supports time-cost trade-off (crashing).\n\n**PERT (Program Evaluation and Review Technique)**\n- Each activity has three time estimates: optimistic $a$, most likely $m$ and pessimistic $b$.\n- The duration is treated as a beta-distributed random variable, with\n$$t_e = \\frac{a+4m+b}{6},\\qquad \\sigma^2 = \\left(\\frac{b-a}{6}\\right)^2$$\n- The method is **probabilistic**. It gives the probability of finishing the project by a given date.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "PERT is not deterministic: it models activity times as random variables.",
+    "B": "CPM is not probabilistic: it uses one fixed duration for each activity.",
+    "C": "Correct: CPM is deterministic and PERT is probabilistic.",
+    "D": "This reverses the two techniques."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "CPM",
+    "PERT",
+    "Network analysis"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q23",
+   "year": 2023,
+   "paperQno": 23,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "In the DGMS risk-assessment-based Safety Management Plan, each hazard's risk score is Consequence × Exposure × Probability (the Fine–Kinney method).",
+   "steps": "**Risk scoring in a DGMS Safety Management Plan.** The risk-assessment-based SMP rates each identified hazard on three factors:\n- **Consequence:** the severity of the likely outcome, from a first-aid case up to multiple fatalities.\n- **Exposure:** how often people or equipment are exposed to the hazard, from rarely to continuously.\n- **Probability:** the likelihood that the exposure produces the consequence.\n\n$$\\text{Risk score} = \\text{Consequence}\\times\\text{Exposure}\\times\\text{Probability}$$\nThe hazards are then ranked by this score to set priorities and control measures.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "Leaves out the probability that exposure leads to the outcome.",
+    "B": "Correct: the DGMS SMP scores risk as Consequence × Exposure × Probability.",
+    "C": "Leaves out the consequence (severity), the most important factor of the three.",
+    "D": "Consequence × likelihood is the simple two-factor matrix; the DGMS scheme also multiplies by exposure."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Safety Management Plan",
+    "Risk assessment",
+    "Fine–Kinney risk score"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q24",
+   "year": 2023,
+   "paperQno": 24,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Iso-lines join points of equal value of a quantity: isopachs for thickness, isotherms for temperature, isoclines for slope (dip).",
+   "steps": "**Meaning of each term**\n- **Isopach** (Greek *pachys*, thick): a line joining points of equal thickness of a bed or seam. P → (2).\n- **Isotherm** (Greek *therme*, heat): a line joining points of equal temperature. Q → (3).\n- **Isocline** (Greek *klinein*, to slope): a line joining points of equal dip or slope (or of equal inclination). R → (1).\n\n**Match:** P→2, Q→3, R→1.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Gives isopachs as slope and isoclines as thickness; these two are swapped.",
+    "B": "Isopachs do not show temperature and isotherms do not show slope.",
+    "C": "Correct: isopach–thickness, isotherm–temperature, isocline–slope.",
+    "D": "Gives isotherms as slope and isoclines as temperature; these two are swapped."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Contour maps",
+    "Isopach",
+    "Isotherm",
+    "Isocline"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q25",
+   "year": 2023,
+   "paperQno": 25,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "The altitude of the celestial pole equals the observer's latitude; the pole star is close to the north celestial pole.",
+   "steps": "**Principle.** For an observer at latitude $\\phi$, the celestial pole stands at an altitude equal to $\\phi$ above the horizon. The pole star (Polaris) lies within about 0.7° of the north celestial pole, so to a first approximation\n$$\\text{altitude of pole star} \\approx \\text{latitude}$$\n\n**Apply it.** The altitude is 27°, so the latitude is 27°. The pole star is visible only in the northern hemisphere, so the latitude is **27° N**.\n\nThe zenith distance of the pole star, $90^\\circ - 27^\\circ = 63^\\circ$, is the co-latitude, not the latitude.\n\n**Answer: (A) 27° N**",
+   "optionAnalysis": {
+    "A": "Correct: the pole star's altitude equals the latitude, and it is seen only from the northern hemisphere.",
+    "B": "63° is the co-latitude ($90^\\circ - 27^\\circ$), the pole star's zenith distance, not the latitude.",
+    "C": "The pole star is below the horizon in the southern hemisphere, so the latitude cannot be south.",
+    "D": "Uses the co-latitude and also the wrong hemisphere."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Astronomical survey",
+    "Latitude by Polaris",
+    "Altitude of the celestial pole"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q26",
+   "year": 2023,
+   "paperQno": 26,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "GPS fixes a position from measured distances (pseudo-ranges) to satellites at known positions, which is trilateration.",
+   "steps": "**How GPS fixes a point**\n- Each satellite broadcasts its precise position and the time of transmission.\n- The receiver turns the signal travel time into a distance, the pseudo-range $= c\\times\\Delta t$.\n- Each distance places the receiver on a sphere centred on that satellite. The intersection of the spheres gives the position.\n- Four satellites are needed: three for the coordinates X, Y, Z and one more for the receiver clock error.\n\nFixing a position from **distances** to known points is **trilateration**. Triangulation and resection use measured **angles**.\n\n**Answer: (D) Trilateration**",
+   "optionAnalysis": {
+    "A": "Graphical resection is a plane-table method that uses sight lines (angles) to known points.",
+    "B": "Analytical resection computes a position from angles observed to known points, not from ranges.",
+    "C": "Triangulation uses measured angles with one or a few measured baselines; GPS measures distances, not angles.",
+    "D": "Correct: the position comes from ranges to satellites at known positions."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "GPS",
+    "Trilateration",
+    "Pseudo-range"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q27",
+   "year": 2023,
+   "paperQno": 27,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Linear Algebra"
+   },
+   "concept": "A negative definite (symmetric) matrix has all eigenvalues negative; its trace is negative but its determinant has the sign of (−1)^n.",
+   "steps": "**Definition.** A real matrix $A$ is negative definite if $\\mathbf x^T A\\mathbf x < 0$ for every non-zero $\\mathbf x$. Definiteness is defined for symmetric matrices, so (A) is accepted as true.\n\n**Consequences**\n- **Eigenvalues:** all eigenvalues $\\lambda_i < 0$. (C) is true.\n- **Trace:** $\\text{tr}A = \\sum\\lambda_i < 0$. Also each $a_{ii} = \\mathbf e_i^T A\\mathbf e_i < 0$. (D) is true.\n- **Determinant:** $\\det A = \\prod_{i=1}^n\\lambda_i = (-1)^n\\times(\\text{positive number})$. It is negative only when $n$ is odd.\n\n**Counter-example.** $A = \\begin{bmatrix}-2 & 1\\\\ 1 & -3\\end{bmatrix}$ has eigenvalues $-3.618$ and $-1.382$, so it is negative definite. Yet $\\det A = 6-1 = +5 > 0$. A $3\\times3$ example gives $\\det = -18$. So the sign of the determinant depends on $n$.\n\n(B) is therefore NOT correct.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "True by convention: definiteness is defined for symmetric (Hermitian) matrices.",
+    "B": "Correct choice (the false statement): $\\det A = \\prod\\lambda_i$ is positive for even $n$, e.g. +5 for a 2×2 negative definite matrix.",
+    "C": "True: negative definiteness is equivalent to all eigenvalues being negative.",
+    "D": "True: the trace is the sum of the negative eigenvalues (and of the negative diagonal entries)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Negative definite matrix",
+    "Eigenvalues",
+    "Determinant and trace"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q27_MN_negative_definite.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q28",
+   "year": 2023,
+   "paperQno": 28,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "Sale value per tonne of ore = ore mass × grade × overall recovery × metal price.",
+   "steps": "**Metal in one tonne of ore**\n$$1000\\ \\text{kg}\\times0.009 = 9.00\\ \\text{kg Cu}$$\n\n**Metal recovered** after processing, smelting and refining (85 %)\n$$9.00\\times0.85 = 7.65\\ \\text{kg}$$\n\n**Sale value** at Rs 640 per kg\n$$7.65\\times640 = 4896.0\\ \\text{Rs per tonne of ore}$$\n\n**Answer: 4896.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 4896.0,
+    "display": "4896.0"
+   },
+   "commonMistakes": [
+    "Ignoring the 85 % recovery gives 9 × 640 = 5760.0.",
+    "Taking 0.9 % as 0.0009 (a factor of 10 too small) gives 489.6.",
+    "Taking the grade as 9 % instead of 0.9 % gives 48960.0."
+   ],
+   "concepts": [
+    "In-situ metal value",
+    "Metallurgical recovery",
+    "Mine valuation"
+   ],
+   "officialKey": "4895 to 4897",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q28_MN_ore_sale_value.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q29",
+   "year": 2023,
+   "paperQno": 29,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Net (total) displacement of a monitored point is the magnitude of its 3-D displacement vector, √(Δx² + Δy² + Δz²).",
+   "steps": "**Displacement components** (new minus old position)\n- $\\Delta x = 200.05-200 = 0.05$ m\n- $\\Delta y = 700.1-700 = 0.10$ m\n- $\\Delta z = -60.75-(-60) = -0.75$ m\n\n**Net displacement**\n$$d = \\sqrt{0.05^2+0.10^2+0.75^2} = \\sqrt{0.0025+0.0100+0.5625} = \\sqrt{0.5750} = 0.758288\\ \\text{m}$$\n\nIn centimetres: $d = 75.83$ cm. The movement is mostly downward settlement of the dump.\n\n**Answer: 75.83**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 75.8288,
+    "display": "75.83"
+   },
+   "commonMistakes": [
+    "Using only the horizontal components gives $\\sqrt{0.05^2+0.1^2}$ = 11.18 cm.",
+    "Adding the components arithmetically gives 0.05 + 0.10 + 0.75 = 90.00 cm.",
+    "Forgetting to convert metres to centimetres gives 0.76."
+   ],
+   "concepts": [
+    "Slope monitoring radar",
+    "Displacement vector",
+    "Dump stability monitoring"
+   ],
+   "officialKey": "75.00 to 76.50",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q29_MN_net_displacement.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q30",
+   "year": 2023,
+   "paperQno": 30,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "In principal-stress form, σ1 = C0 + kσ3 with k = tan²(45° + φ/2); the failure plane makes 45° + φ/2 with the σ3 direction.",
+   "steps": "**Mohr–Coulomb in principal-stress form**\n$$\\sigma_1 = C_0 + k\\,\\sigma_3,\\qquad k = \\tan^2\\!\\left(45^\\circ+\\frac{\\phi}{2}\\right) = \\frac{1+\\sin\\phi}{1-\\sin\\phi}$$\nHere $C_0 = 30$ MPa and $k = 3.5$.\n\n**Friction angle**\n$$\\tan\\!\\left(45^\\circ+\\frac{\\phi}{2}\\right) = \\sqrt{3.5} = 1.870829 \\;\\Rightarrow\\; 45^\\circ+\\frac{\\phi}{2} = 61.8745^\\circ$$\n$$\\phi = 33.749^\\circ\\qquad\\left(\\text{check: } \\sin^{-1}\\frac{k-1}{k+1} = \\sin^{-1}\\frac{2.5}{4.5} = 33.749^\\circ\\right)$$\n\n**Orientation of the failure plane.** Take $\\sigma_1$ vertical and $\\sigma_3$ horizontal. The normal to the failure plane makes $45^\\circ + \\phi/2$ with the $\\sigma_1$ direction, so the plane itself makes the same angle with the $\\sigma_3$ direction:\n$$\\theta = 45^\\circ + \\frac{33.749^\\circ}{2} = 61.87^\\circ$$\nCorrespondingly, the plane is inclined at $45^\\circ - \\phi/2 = 28.1^\\circ$ to the $\\sigma_1$ direction.\n\n**Answer: 61.9**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 61.8745,
+    "display": "61.9"
+   },
+   "commonMistakes": [
+    "Giving the angle to the σ1 direction, 45° − φ/2 = 28.1°.",
+    "Reporting the friction angle φ = 33.7° instead of the plane's orientation.",
+    "Taking tan θ = k instead of tan²θ = k gives arctan(3.5) = 74.1°."
+   ],
+   "concepts": [
+    "Mohr–Coulomb criterion",
+    "Friction angle from triaxial slope",
+    "Failure plane orientation"
+   ],
+   "officialKey": "60.00 to 63.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q30_MN_mc_failure_angle.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q31",
+   "year": 2023,
+   "paperQno": 31,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Punching shears the plate on the cylindrical surface around the punch, so P = τ × πdt.",
+   "steps": "**Reading the figure.** A cylindrical punch of diameter $d = 10$ mm is pushed through a plate of thickness $t = 5$ mm.\n\n**Principle.** The punch pushes out a disc. The plate fails in shear on the cylindrical surface between the disc and the rest of the plate. Its area is the circumference times the thickness:\n$$A_s = \\pi d t = \\pi\\times10\\times5 = 157.08\\ \\text{mm}^2$$\n\n**Punch force.** The given strength of 25 MPa (25 N/mm²) is taken as the stress that must be overcome on this sheared surface:\n$$P = \\tau A_s = 25\\times157.08 = 3927.0\\ \\text{N} = 3.927\\ \\text{kN}$$\n\n**Answer: 3.9**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 3.92699,
+    "display": "3.9"
+   },
+   "commonMistakes": [
+    "Using the punch face area πd²/4 = 78.54 mm² gives 1.96 ≈ 2.0 kN; the resisting area is the sheared cylinder πdt.",
+    "Using the radius in place of the diameter (π × 5 × 5) also gives 1.96 kN.",
+    "Leaving the answer in newtons gives 3927.0."
+   ],
+   "concepts": [
+    "Punching shear",
+    "Shear area",
+    "Direct shear stress"
+   ],
+   "officialKey": "3.50 to 4.50",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q31_MN_punch_force.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q32",
+   "year": 2023,
+   "paperQno": 32,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "For a constant angle of draw γ, the critical width of a flat panel is W_c = 2h tan γ, so it is proportional to depth.",
+   "steps": "**Principle.** Maximum (critical) subsidence is just reached when the panel is wide enough for the two draw zones to meet at the surface centre-line. With angle of draw $\\gamma$ measured from the vertical at the panel edges:\n$$W_c = 2h\\tan\\gamma$$\nFor the same strata, $\\gamma$ is fixed, so $W_c/h$ is constant.\n\n**From the first panel** (the 150 m panel is taken as just critical at 200 m)\n$$\\tan\\gamma = \\frac{150}{2\\times200} = 0.375\\qquad(\\gamma = 20.56^\\circ),\\qquad \\frac{W_c}{h} = 0.75$$\n\n**At 300 m depth**\n$$W_c = 2\\times300\\times0.375 = 225.0\\ \\text{m}$$\n\n**Answer: 225.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 225.0,
+    "display": "225.0"
+   },
+   "commonMistakes": [
+    "Assuming width inversely proportional to depth gives 150 × 200/300 = 100.0 m.",
+    "Adding the 100 m increase in depth to the width gives 250.0 m."
+   ],
+   "concepts": [
+    "Critical width",
+    "Angle of draw",
+    "Subsidence"
+   ],
+   "officialKey": "225.00 to 225.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q32_MN_critical_width.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q33",
+   "year": 2023,
+   "paperQno": 33,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "A regulator is a sharp-edged orifice. Its shock loss sets the resistance it adds, which for an opening much smaller than the airway is $R = \\rho/(2C_c^2A_r^2)$ (the equivalent-orifice relation).",
+   "steps": "**Loss at a regulator.** The air contracts to a vena contracta of area $C_cA_r$, with $C_c \\approx 0.65$ for a sharp-edged opening. It then expands suddenly into the airway. When the airway is much larger than the opening, almost the whole velocity head at the vena contracta is lost:\n$$p = \\frac{\\rho}{2}\\left(\\frac{Q}{C_cA_r}\\right)^2 \\quad\\Rightarrow\\quad R_{reg} = \\frac{p}{Q^2} = \\frac{\\rho}{2C_c^2A_r^2}$$\n\n**Solve for the opening** (standard air, $\\rho = 1.2$ kg m⁻³; $C_c = 0.65$):\n$$A_r = \\frac{1}{C_c\\sqrt{2R/\\rho}} = \\frac{1}{0.65\\sqrt{2(1.5)/1.2}} = \\frac{1}{0.65\\times1.5811} = 0.973\\ \\text{m}^2$$\n\nThis is the familiar equivalent-orifice rule $A = 1.19/\\sqrt{R}$, which is the same as $A = 0.38\\,Q/\\sqrt{h}$ with $h$ in mm w.g.\n\n**Answer: 0.97**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.973,
+    "display": "0.97"
+   },
+   "commonMistakes": [
+    "Leaving out the coefficient of contraction ($C_c = 1$) gives 0.63 m².",
+    "Using $C_c = 0.61$ instead of 0.65 gives 1.04 m².",
+    "Rounding the constant up to $1.2/\\sqrt{R}$ gives 0.98 m²."
+   ],
+   "concepts": [
+    "regulator",
+    "equivalent orifice",
+    "coefficient of contraction",
+    "airway resistance"
+   ],
+   "officialKey": "0.95 to 1.07",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q33_MN_regulator_area.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q34",
+   "year": 2023,
+   "paperQno": 34,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Coal won per web is face length × web depth × cutting height × in-situ density; a 'cycle' may mean one web or a bi-directional round trip of two webs.",
+   "steps": "**Volume cut in one web.** The face (panel width) is 150 m long. The shearer takes a 0.5 m web over the full 3.0 m seam height. A DERDS cuts the full height in one pass: the leading drum cuts the roof coal and the trailing drum the floor coal.\n$$V = 150\\times0.5\\times3.0 = 225\\ \\text{m}^3,\\qquad m = 225\\times1.4 = 315.0\\ \\text{t per web}$$\n\n**What is one cycle?**\n- **One web across the face** (a single cutting run, or uni-directional cutting where the return run only loads the spillage): the face advances by one web, so the production per cycle is **315.0 t**.\n- **One round trip of a bi-directional DERDS:** the machine cuts a full web on the run along the face and another on the run back. A complete there-and-back cycle therefore produces two webs, $2\\times315.0 =$ **630.0 t**.\n\n**Answer: 315.0 (one web per cycle) or 630.0 (two webs in a bi-directional round trip)**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "alternatives",
+    "items": [
+     {
+      "kind": "number",
+      "value": 315.0,
+      "display": "315.0",
+      "reading": "One cycle = one web cut across the full 150 m face."
+     },
+     {
+      "kind": "number",
+      "value": 630.0,
+      "display": "630.0",
+      "reading": "One cycle = a there-and-back trip of a bi-directional DERDS, which cuts a web on each run (two webs)."
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Forgetting the density and quoting the volume gives 225.0.",
+    "Giving each drum only half the height (1.5 m) for a single pass gives 157.5 t; together the two drums cut the full 3.0 m on every run."
+   ],
+   "concepts": [
+    "longwall shearer",
+    "web depth",
+    "uni- and bi-directional cutting",
+    "production per cycle"
+   ],
+   "officialKey": "315 to 315 OR 630 to 630",
+   "keyCheck": "ambiguous-key-accepts-both",
+   "keyNote": "The key accepts both 315 and 630 because a 'cycle' can mean one web or one round trip of the shearer. One web across the 150 m face gives 150 × 0.5 × 3.0 × 1.4 = 315 t. A bi-directional DERDS cuts a web on each run, so a full there-and-back cycle gives two webs, 630 t.",
+   "verification": {
+    "numericScript": true,
+    "script": "q34_MN_shearer_cycle_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q35",
+   "year": 2023,
+   "paperQno": 35,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Oxygen balance: airflow × (intake O₂ fraction − minimum permitted O₂ fraction) must equal the oxygen the men consume. CMR 2017 requires at least 19% O₂.",
+   "steps": "**Oxygen consumed in the panel.**\n$$q = 50\\times2.5\\times10^{-3} = 0.125\\ \\text{m}^3\\ \\text{min}^{-1}$$\n\n**Permitted fall in oxygen.** CMR 2017 requires mine air to hold at least 19% oxygen by volume. The intake has 20.95%, so each cubic metre of air may give up\n$$0.2095-0.19 = 0.0195\\ \\text{m}^3\\ \\text{of O}_2$$\n\n**Air required.**\n$$Q = \\frac{0.125}{0.0195} = 6.41\\ \\text{m}^3\\ \\text{min}^{-1}$$\n\nThe small change in volume from CO₂ produced is neglected, as is usual.\n\n**Answer: 6.41**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 6.4103,
+    "display": "6.41"
+   },
+   "commonMistakes": [
+    "Taking the minimum as 20% gives 13.16 m³/min.",
+    "Taking 19% of a return volume reduced by the oxygen consumed gives 5.19 m³/min."
+   ],
+   "concepts": [
+    "oxygen requirement",
+    "CMR 2017",
+    "quantity of ventilating air"
+   ],
+   "officialKey": "6.00 to 7.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q35_MN_oxygen_air.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q36",
+   "year": 2023,
+   "paperQno": 36,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Shewhart control-chart rules: with 3σ = 15%, σ = 5%, so the 1σ band is 35–45% and the control limits are 25–55%.",
+   "steps": "**Limits.** The centre line is 40%. Since $3\\sigma = 15\\%$, $\\sigma = 5\\%$.\n- **Control limits:** $40\\pm15$, that is 25% to 55%.\n- **1σ band:** $40\\pm5$, that is 35% to 45%.\n\n**Rule 2 (a value outside the 3σ limits).** The 3rd value, 56%, is above 55%. The 4th value, 20%, is below 25%. Rule 2 is violated.\n\n**Rule 1 (4 of 5 successive values beyond 1σ on one side).**\n- Run 46, 48, 47, 49, 45: four values exceed 45% (45 itself is not *more than* 1σ away).\n- Run 49, 51, 56, 20, 46: again four values exceed 45%.\n\nRule 1 is violated too.\n\n**Answer: (A) out of control because of both rules 1 & 2**",
+   "optionAnalysis": {
+    "A": "Correct: 56 and 20 break rule 2, and runs such as 46, 48, 47, 49, 45 break rule 1.",
+    "B": "Wrong: 56 > 55 and 20 < 25, so rule 2 is also violated.",
+    "C": "Wrong: four of the five values 46, 48, 47, 49, 45 lie above 45%, so rule 1 is also violated.",
+    "D": "Wrong: both rules are violated."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "control chart",
+    "3-sigma limits",
+    "run rules",
+    "coal quality control"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q36_MN_control_chart.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q37",
+   "year": 2023,
+   "paperQno": 37,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Q-system support chart: plot Q against equivalent dimension De = span/ESR; the zone gives the shotcrete, and the right-hand scale gives the bolt length.",
+   "steps": "**Inputs.** $Q = 1.0$. The equivalent dimension is\n$$D_e = \\frac{\\text{span}}{ESR} = \\frac{8}{1.0} = 8\\ \\text{m}$$\n\n**Support zone.** The point $(Q = 1,\\ D_e = 8)$ lies just to the right of the line labelled 9 cm and to the left of the 5 cm line. That is zone 5: fibre-reinforced shotcrete 5–9 cm with systematic bolting. Zone 6 (9–12 cm) lies to the left of the 9 cm line.\n\n**Bolt length.** The right-hand scale (ESR = 1) reads 2.4 m at $D_e = 5$ and 3.0 m at $D_e = 10$. On the logarithmic axis:\n$$L = 2.4 + 0.6\\,\\frac{\\log(8/5)}{\\log 2} = 2.4 + 0.6(0.678) = 2.81\\ \\text{m}$$\nLinear interpolation gives 2.76 m. Both lie in the 2.7–2.8 m band.\n\n**Answer: (C) Shotcrete of thickness 5–9 cm, bolt length of 2.7–2.8 m**",
+   "optionAnalysis": {
+    "A": "Wrong: 9–12 cm is zone 6, to the left of the 9 cm line. The point (Q = 1, De = 8) is just to its right, in zone 5.",
+    "B": "Wrong: 9–12 cm is zone 6. The 3.0–3.2 m length comes from the formula $2 + 0.15B/ESR = 3.2$ m, not from the chart, which gives 3.0 m only at De = 10.",
+    "C": "Correct: zone 5 (5–9 cm fibre-reinforced shotcrete), and the chart's bolt scale gives about 2.8 m at De = 8.",
+    "D": "Wrong: the shotcrete is right, but 2.5–2.6 m on the chart's scale corresponds to De of about 6 m, not 8 m."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Q-system",
+    "equivalent dimension",
+    "excavation support ratio",
+    "fibre-reinforced shotcrete",
+    "rock bolt length"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q37_MN_q_chart.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q38",
+   "year": 2023,
+   "paperQno": 38,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Matching sensing devices to their uses: GPR images the subsurface, tactile sensors give robots touch, GNSS fixes positions, and inclinometers measure tilt.",
+   "steps": "- **P, Ground penetrating radar:** sends radar pulses into the ground and records echoes from buried interfaces, voids and old workings. Match: (4) locating subsurface features.\n- **Q, Tactile sensor:** senses contact force or pressure. It is fitted to the gripper of a robotic arm. Match: (3).\n- **R, Global Navigation Satellite System:** fixes the 3-D position of a receiver from satellite ranges. Match: (1) spatial positioning of a point.\n- **S, Digital inclinometer:** measures tilt. Run down a borehole, it gives the inclination at intervals, and hence the hole's deviation. Match: (2).\n\n**Answer: (B) P→4; Q→3; R→1; S→2**",
+   "optionAnalysis": {
+    "A": "Wrong: GPR does not position points, and GNSS is not a robotic-arm sensor.",
+    "B": "Correct: P→4, Q→3, R→1, S→2.",
+    "C": "Wrong: GPR is not a robot sensor, and GNSS cannot measure deviation down a borehole.",
+    "D": "Wrong: R and S are swapped. GNSS signals do not reach down a borehole, and an inclinometer measures tilt, not position."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "ground penetrating radar",
+    "GNSS",
+    "inclinometer",
+    "tactile sensor"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q39",
+   "year": 2023,
+   "paperQno": 39,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "When the numerator is a constant times the derivative of the denominator, $\\int f'(x)/f(x)\\,dx = \\ln f(x)$.",
+   "steps": "**Derivative of the denominator.**\n$$\\frac{d}{dx}\\left(e^x + x^e\\right) = e^x + e\\,x^{e-1}$$\n\n**Rewrite the numerator.**\n$$e^{x-1} + x^{e-1} = \\frac{1}{e}\\left(e^x + e\\,x^{e-1}\\right)$$\n\nSo the integrand is $\\dfrac{1}{e}\\,\\dfrac{f'(x)}{f(x)}$ with $f(x) = e^x + x^e$:\n$$I = \\frac{1}{e}\\ln\\left(e^x + x^e\\right) + C$$\n\n**Check:** differentiating each option numerically at $x = 0.5$, 1.7 and 4.0 reproduces the integrand only for option (C). At $x = 1.7$, both equal 0.463944.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Wrong: the factor 1/e is missing, so its derivative is e times the integrand.",
+    "B": "Wrong: $e^x - x^e$ has derivative $e^x - e\\,x^{e-1}$, which is not proportional to the numerator.",
+    "C": "Correct: $\\frac{d}{dx}\\left[\\frac1e\\ln(e^x+x^e)\\right]$ equals the integrand.",
+    "D": "Wrong: wrong sign inside the logarithm and no 1/e factor."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "integration",
+    "logarithmic integral",
+    "f'(x)/f(x) form"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q39_MN_integral.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q40",
+   "year": 2023,
+   "paperQno": 40,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "A sum of absolute-value functions is continuous everywhere, but it has a corner wherever an argument changes sign.",
+   "steps": "**Piecewise form.**\n$$f(x) = \\begin{cases}1-2x, & x<0\\\\ 1, & 0\\le x\\le 1\\\\ 2x-1, & x>1\\end{cases}$$\n\n**Continuity.** At $x = 0$ and at $x = 1$ the neighbouring pieces both give $f = 1$. There are no jumps, so $f$ is continuous everywhere.\n\n**Differentiability.**\n- At $x = 0$: left derivative $-2$, right derivative $0$. Not differentiable.\n- At $x = 1$: left derivative $0$, right derivative $2$. Not differentiable.\n- Everywhere else, each piece is a straight line, so $f$ is differentiable there.\n\n**Answer: (B) The function is continuous but not differentiable at two points.**",
+   "optionAnalysis": {
+    "A": "Wrong: there are two corners, at x = 0 and x = 1, not one.",
+    "B": "Correct: f is continuous, with corners at x = 0 and x = 1.",
+    "C": "Wrong: a sum of continuous functions is continuous.",
+    "D": "Wrong: the one-sided derivatives differ at x = 0 and at x = 1."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "continuity",
+    "differentiability",
+    "absolute value function"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q40_MN_abs_sum.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q41",
+   "year": 2023,
+   "paperQno": 41,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Linear Algebra"
+   },
+   "concept": "An over-determined linear system is consistent only if rank A = rank [A|b]; here, only if all three lines pass through one point.",
+   "steps": "**The equations** ($y = mx + c$):\n$$y = 2x+3,\\qquad y = 4x+5,\\qquad y = 6x+2$$\n\n**Lines 1 and 2.** $2x+3 = 4x+5$ gives $x = -1$ and $y = 1$.\n\n**Line 3 at $x = -1$:** $y = 6(-1)+2 = -4 \\ne 1$. No point lies on all three lines.\n\n**Rank check.**\n$$A = \\begin{bmatrix}-2&1\\\\-4&1\\\\-6&1\\end{bmatrix},\\quad b = \\begin{bmatrix}3\\\\5\\\\2\\end{bmatrix}$$\nrank $A = 2$, but rank $[A|b] = 3$. The system is inconsistent.\n\n**Answer: (D) No Solution.**",
+   "optionAnalysis": {
+    "A": "Wrong: a trivial solution arises only for homogeneous systems. These equations have non-zero constants, and (0, 0) satisfies none of them.",
+    "B": "Wrong: lines 1 and 2 meet at (−1, 1), but line 3 misses that point.",
+    "C": "Wrong: multiple solutions need coincident lines, but all three slopes differ.",
+    "D": "Correct: rank A = 2 < rank [A|b] = 3."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "system of linear equations",
+    "rank",
+    "consistency"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q41_MN_three_lines.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q42",
+   "year": 2023,
+   "paperQno": 42,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "t-test for a regression coefficient: t = estimate/standard error, compared with the two-tailed critical t for n − 2 degrees of freedom.",
+   "steps": "**Degrees of freedom.** Two parameters are estimated from 50 points, so DF $= 50-2 = 48$.\n\n**Critical value.** The test is $H_0$: parameter $= 0$ against $H_1$: parameter $\\ne 0$. This is two-tailed, so at 0.05 use the one-tail $P = 0.025$ column:\n- 2.042 at DF 30 and 2.000 at DF 60;\n- about 2.01 at DF 48.\n\n**Test statistics.**\n$$t_{int} = \\frac{29.6}{13.45} = 2.20 > 2.01 \\quad\\Rightarrow\\quad \\text{significant}$$\n$$t_{slope} = \\frac{2.5}{1.32} = 1.89 < 2.01 \\quad\\Rightarrow\\quad \\text{not significant}$$\nThe slope fails even against the DF 60 value of 2.000.\n\n**Answer: (B) Intercept is significant but slope is not significant.**",
+   "optionAnalysis": {
+    "A": "Wrong: this needs the one-tailed 0.05 value (about 1.68). A test of whether a coefficient differs from zero is two-tailed.",
+    "B": "Correct: t = 2.20 for the intercept exceeds 2.01, while t = 1.89 for the slope does not.",
+    "C": "Wrong: this reverses the two results.",
+    "D": "Wrong: the intercept's t of 2.20 exceeds the critical 2.01."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "linear regression",
+    "t-test",
+    "standard error",
+    "significance level"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q42_MN_regression_t.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q43",
+   "year": 2023,
+   "paperQno": 43,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "An evasee converts part of the fan's outlet velocity pressure into static pressure. The regain, $\\eta(VP_1-VP_2)$, adds to the useful static pressure of the fan, so for an exhausting fan the suction behind the fan deepens by the regain.",
+   "steps": "**Velocity at the fan outlet** (evasee inlet taken as the duct size, $d = 0.60$ m):\n$$A_1 = \\frac{\\pi(0.60)^2}{4} = 0.2827\\ \\text{m}^2,\\qquad v_1 = \\frac{4.0}{0.2827} = 14.15\\ \\text{m s}^{-1}$$\nThe outlet area is 4 times the inlet area, so $v_2 = v_1/4 = 3.54$ m s⁻¹.\n\n**Velocity pressures** (air at $\\rho = 1.18$ kg m⁻³; 1 mm w.g. = 9.81 Pa):\n$$VP_1 = \\frac{\\rho v_1^2}{2g} = \\frac{1.18\\,(14.15)^2}{2\\times9.81} = 12.04\\ \\text{mm w.g.},\\qquad VP_2 = \\frac{VP_1}{16} = 0.75\\ \\text{mm w.g.}$$\n\n**Static pressure regain in the evasee.**\n$$\\Delta p = \\eta\\,(VP_1-VP_2) = 0.6\\,(12.04-0.75) = 6.77\\ \\text{mm w.g.}$$\n\n**Effect on the fan.**\n- Without the evasee, the fan discharges straight to atmosphere. Its outlet static pressure is 0, and the whole of $VP_1$ is lost.\n- With the evasee, the air leaves the evasee outlet at atmospheric pressure. The static pressure at the fan outlet (the evasee inlet) is therefore $-6.77$ mm w.g.\n- The fan itself is unchanged, so its static rise stays $0-(-97.5) = 97.5$ mm. Every point on its suction side drops by the regain: the regain adds to the fan's useful static pressure.\n$$p_s = -97.5 - 6.77 = -104.27 \\approx -104.26\\ \\text{mm w.g.}$$\nWith $\\rho = 1.2$ kg m⁻³ the regain is 6.89 mm and the result is $-104.39$ mm; the nearest option is still (A).\n\n**Note.** If instead the airflow is held at 4.0 m³ s⁻¹, the mine still needs $-97.5$ mm at the fan inlet, and the fan alone then needs only $97.5-6.77 = 90.73$ mm. That is option (C). The question asks what the static pressure of the existing fan becomes once the evasee is fitted, so the regain is added to its suction.\n\n**Answer: (A) −104.26**",
+   "optionAnalysis": {
+    "A": "Correct: the regain of about 6.77 mm w.g. adds to the fan's suction, −97.5 − 6.77 = −104.27 ≈ −104.26.",
+    "B": "Wrong: it changes the suction by only 1.63 mm, which does not match the regain of about 6.8 mm.",
+    "C": "This subtracts the regain (−97.5 + 6.77). It is the pressure the fan alone would need if the flow were held at 4.0 m³/s, not the static pressure of the fan once the evasee's regain is added.",
+    "D": "Wrong: a change of 16.9 mm exceeds the whole outlet velocity pressure of about 12 mm, so no evasee could produce it."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "evasee",
+    "velocity pressure",
+    "static pressure regain",
+    "fan static pressure"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q43_MN_evasee_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q44",
+   "year": 2023,
+   "paperQno": 44,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Intersection by bearings: write the departure and latitude of O from both known points and solve the two equations.",
+   "steps": "For a line of length $L$ and whole-circle bearing $\\theta$: $\\Delta E = L\\sin\\theta$ and $\\Delta N = L\\cos\\theta$.\n\n**From A (0, 200) at 67°:** $E_O = a\\sin67^\\circ$ and $N_O = 200 + a\\cos67^\\circ$.\n\n**From B (300, 200) at 35°:** $E_O = 300 + b\\sin35^\\circ$ and $N_O = 200 + b\\cos35^\\circ$.\n\n**Equal northings.**\n$$a\\cos67^\\circ = b\\cos35^\\circ \\quad\\Rightarrow\\quad a = b\\,\\frac{\\cos35^\\circ}{\\cos67^\\circ}$$\n\n**Equal eastings.**\n$$b\\left(\\cos35^\\circ\\tan67^\\circ - \\sin35^\\circ\\right) = 300$$\n$$b = \\frac{300}{1.92978-0.57358} = 221.20\\ \\text{m},\\qquad a = 463.74\\ \\text{m}$$\n\n**Coordinates of O.**\n$$E_O = 300 + 221.20\\sin35^\\circ = 300 + 126.88 = 426.88\\ \\text{m}$$\n$N_O = 381.20$ m.\n\n**Check:** $463.74\\sin67^\\circ = 426.88$ m ✓\n\n**Answer: 426.88**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 426.8764,
+    "display": "426.88"
+   },
+   "commonMistakes": [
+    "Swapping the two bearings (35° at A, 67° at B) makes the rays diverge, with no intersection north of AB.",
+    "Reporting the northing of O (381.20 m) or the length AO (463.74 m) instead of the easting."
+   ],
+   "concepts": [
+    "intersection of bearings",
+    "whole-circle bearing",
+    "latitude and departure",
+    "coordinates"
+   ],
+   "officialKey": "426.00 to 427.64",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q44_MN_intersection.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q45",
+   "year": 2023,
+   "paperQno": 45,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Surface-miner output = in-situ volume cut per pass ÷ total time per pass (cutting + truck exchanges + turning).",
+   "steps": "**Volume per pass.** The drum is 3.0 m wide and cuts 0.20 m deep over 500 m:\n$$V = 3.0\\times0.20\\times500 = 300\\ \\text{m}^3$$\n\n**Time per pass.**\n- **Cutting:** $500/25 = 20$ min.\n- **Truck exchanges:** $300/15 = 20$ truckloads per pass, at 0.5 min each, gives 10 min. The miner stops while trucks change.\n- **Turning:** 2 min.\n- **Total:** $20 + 10 + 2 = 32$ min.\n\n**Production.**\n$$P = \\frac{300}{32}\\times60 = 562.5\\ \\text{m}^3\\ \\text{h}^{-1}$$\n\n**Answer: 562.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 562.5,
+    "display": "562.5"
+   },
+   "commonMistakes": [
+    "Ignoring the truck exchange time gives 818.2 m³/h.",
+    "Ignoring the turning time gives 600.0 m³/h.",
+    "Using the pure cutting rate, 3.0 × 0.2 × 25 × 60, gives 900.0 m³/h."
+   ],
+   "concepts": [
+    "surface miner",
+    "production rate",
+    "cycle time",
+    "truck exchange"
+   ],
+   "officialKey": "555 to 578",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q45_MN_surface_miner.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q46",
+   "year": 2023,
+   "paperQno": 46,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "With one shuttle car, the miner can produce only as fast as that car completes its haulage cycle.",
+   "steps": "**Output with one car.** Each cycle takes 4 min, so the car makes $60/4 = 15$ trips per hour:\n$$P_1 = 15\\times10 = 150\\ \\text{t h}^{-1}$$\n\n**Reduction relative to two cars.**\n$$\\frac{240-150}{240}\\times100 = 37.5\\%$$\n\n**Answer: 37.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 37.5,
+    "display": "37.5"
+   },
+   "commonMistakes": [
+    "Dividing by the one-car output instead of the two-car output gives 60.0%.",
+    "Assuming output simply halves gives 50.0%."
+   ],
+   "concepts": [
+    "continuous miner",
+    "shuttle car",
+    "haulage cycle time",
+    "production loss"
+   ],
+   "officialKey": "37.0 to 38.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q46_MN_shuttle_car.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q47",
+   "year": 2023,
+   "paperQno": 47,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Kirsch solution: the boundary tangential stress of a circular opening in a biaxial field is $\\sigma_\\theta = \\sigma_0[(1+k) + 2(1-k)\\cos2\\theta]$, with θ measured from the horizontal axis.",
+   "steps": "**Boundary stresses.** The vertical stress is $\\sigma_0$ and the horizontal stress is $k\\sigma_0$. With $\\theta$ measured from the horizontal (springline):\n$$\\sigma_\\theta = \\sigma_0\\left[(1+k) + 2(1-k)\\cos2\\theta\\right]$$\n- **Point A** (sidewall, $\\theta = 0$): $\\sigma_A = \\sigma_0(3-k)$.\n- **Point B** ($\\theta = 45^\\circ$, so $\\cos90^\\circ = 0$): $\\sigma_B = \\sigma_0(1+k)$.\n\n**Use the given ratio.**\n$$\\frac{3-k}{1+k} = 2 \\quad\\Rightarrow\\quad 3-k = 2+2k \\quad\\Rightarrow\\quad k = \\frac13 = 0.333$$\n\n**Check:** $\\sigma_A = 2.667\\sigma_0$ and $\\sigma_B = 1.333\\sigma_0$, a ratio of 2.0 ✓\n\n**Answer: 0.33**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.3333,
+    "display": "0.33"
+   },
+   "commonMistakes": [
+    "Taking A as the crown point, with $(3k-1)/(1+k) = 2$, gives k = 3.00."
+   ],
+   "concepts": [
+    "Kirsch equations",
+    "tangential stress",
+    "circular opening",
+    "in-situ stress ratio"
+   ],
+   "officialKey": "0.30 to 0.35",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q47_MN_kirsch.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q48",
+   "year": 2023,
+   "paperQno": 48,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Safety factor = pillar strength (from the given formula) ÷ pillar stress (tributary-area method). The constant S₁ and the cover pressure cancel in the ratio.",
+   "steps": "**Geometry from the figure.**\n- The original pillar is 30 m × 30 m.\n- A 5 m wide cut splits it into two pillars, each $(30-5)/2 = 12.5$ m wide and 30 m long.\n- The tributary area extends 2.5 m beyond the 30 m square on every side: $35\\times35 = 1225$ m².\n- Pillar height $h = 3$ m.\n\n**Strength factor** $S_p/S_1 = 0.64 + 0.54\\,w/h - 0.18\\,w^2/(lh)$:\n- Original ($w = l = 30$): $0.64 + 5.40 - 1.80 = 4.240$.\n- Half pillar ($w = 12.5$, $l = 30$): $0.64 + 2.25 - 0.3125 = 2.5775$.\n\n**Stress factor** $\\sigma_p/p$ = tributary area ÷ pillar area:\n- Original: $1225/900 = 1.3611$.\n- Half pillar: $612.5/375 = 1.6333$.\n\n**Safety factors** (in units of $S_1/p$):\n$$FS_0 = \\frac{4.240}{1.3611} = 3.1151,\\qquad FS_{1/2} = \\frac{2.5775}{1.6333} = 1.5781$$\n$$\\frac{FS_{1/2}}{FS_0} = \\frac{1.5781}{3.1151} = 0.507$$\n\n**Answer: 0.51**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.5066,
+    "display": "0.51"
+   },
+   "commonMistakes": [
+    "Comparing strengths only, without the change in pillar stress, gives 0.61.",
+    "Ignoring the 5 m cut and taking each half as 15 m × 30 m gives 0.68."
+   ],
+   "concepts": [
+    "pillar strength",
+    "tributary area method",
+    "factor of safety",
+    "width-to-height ratio"
+   ],
+   "officialKey": "0.49 to 0.52",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q48_MN_pillar_split.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q49",
+   "year": 2023,
+   "paperQno": 49,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Equilibrium of a sliding but non-rotating spool: the moment equation makes the friction at B equal to the kinetic friction at A, and $N_B$ follows from the force balance along the incline.",
+   "steps": "**Set-up** (axes along and normal to the 20° incline):\n- **Weight:** $W = 100\\times9.81 = 981$ N.\n- **Contact A (road):** normal force $N_A$; kinetic friction $F_A = 0.15N_A$ acting down the slope, because the spool slides up.\n- **Contact B (blade):** the blade touches the spool on the line through its centre parallel to the incline. So $N_B$ acts up the slope and the friction $F_B$ acts normal to the incline.\n\n**Moments about the centre.** Both normal forces pass through the centre. Only the two friction forces have moments, both with arm $r$. With no rotation, $F_B = F_A$. $F_A$ tends to roll the spool forward, so $F_B$ must act towards the road.\n\n**Normal to the incline.**\n$$N_A = W\\cos20^\\circ + F_B = 921.84 + 0.15N_A \\quad\\Rightarrow\\quad N_A = \\frac{921.84}{0.85} = 1084.52\\ \\text{N}$$\n$$F_A = F_B = 162.68\\ \\text{N}$$\n\n**Along the incline** (constant velocity):\n$$N_B = W\\sin20^\\circ + F_A = 335.52 + 162.68 = 498.20\\ \\text{N}$$\n\n**Check at B:** the friction needed is $162.68/498.20 = 0.33 < 0.45$, so B does not slip and the spool slides without rolling ✓\n\n**Answer: 498.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 498.2,
+    "display": "498.2"
+   },
+   "commonMistakes": [
+    "Ignoring the friction at B gives $W\\sin20^\\circ + 0.15W\\cos20^\\circ = 473.8$ N.",
+    "Setting $F_B = 0.45N_B$ without the moment equation gives 508.1 N.",
+    "Ignoring friction altogether gives 335.5 N."
+   ],
+   "concepts": [
+    "friction",
+    "equilibrium of rigid bodies",
+    "sliding versus rolling",
+    "inclined plane"
+   ],
+   "officialKey": "495 to 510",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q49_MN_spool_friction.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q50",
+   "year": 2023,
+   "paperQno": 50,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "In a cylindrical (bar) specimen the longitudinal wave travels at $\\sqrt{E/\\rho}$ and the shear wave at $\\sqrt{G/\\rho}$, so $E/G = (V_L/V_S)^2$ and $\\nu = E/2G - 1$.",
+   "steps": "**Wave velocities** (path length 100 mm):\n$$V_L = \\frac{0.100}{0.025\\times10^{-3}} = 4000\\ \\text{m s}^{-1},\\qquad V_S = \\frac{0.100}{0.04\\times10^{-3}} = 2500\\ \\text{m s}^{-1}$$\n\n**Elastic moduli.** The specimen is a cylinder excited along its axis, so it is treated as a bar:\n- longitudinal (bar) wave: $V_L = \\sqrt{E/\\rho}$, so $E = \\rho V_L^2$;\n- shear wave: $V_S = \\sqrt{G/\\rho}$, so $G = \\rho V_S^2$.\n\nThe density cancels in the ratio:\n$$\\frac{E}{G} = \\left(\\frac{V_L}{V_S}\\right)^2 = \\left(\\frac{4000}{2500}\\right)^2 = 2.56$$\n\n**Poisson's ratio.** For an isotropic elastic solid, $E = 2G(1+\\nu)$:\n$$\\nu = \\frac{E}{2G}-1 = \\frac{2.56}{2}-1 = 0.28$$\n\n**Note.** If 4000 m s⁻¹ is instead taken as the dilatational (P-wave) velocity of an unbounded medium, $V_P^2 = (\\lambda+2G)/\\rho$, the relation $\\nu = (V_P^2-2V_S^2)/[2(V_P^2-V_S^2)]$ gives 0.18. That relation suits a specimen that is wide compared with the wavelength. The key's range, 0.27 to 0.29, matches the bar relation.\n\n**Answer: 0.28**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.28,
+    "display": "0.28"
+   },
+   "commonMistakes": [
+    "Using the unbounded-medium P-wave relation, $\\nu = (V_P^2-2V_S^2)/[2(V_P^2-V_S^2)]$, gives 0.18, outside the key's range.",
+    "Dropping the factor 2, $\\nu = E/G - 1$, gives 1.56, above the upper limit of 0.5.",
+    "Inverting the velocity ratio, $(V_S/V_L)^2/2 - 1$, gives an impossible −0.80."
+   ],
+   "concepts": [
+    "ultrasonic pulse velocity",
+    "bar wave velocity",
+    "dynamic elastic constants",
+    "Poisson's ratio"
+   ],
+   "officialKey": "0.27 to 0.29",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q50_MN_poisson_waves_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q51",
+   "year": 2023,
+   "paperQno": 51,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Rock and joint act in series: the total displacement is the rock's elastic shortening plus the joint closure, σ/k_n.",
+   "steps": "**Rock shortening** over the 100 mm length:\n$$\\delta_r = \\frac{\\sigma L}{E} = \\frac{20\\times10^6\\times0.100}{10\\times10^9} = 0.2\\times10^{-3}\\ \\text{m} = 0.2\\ \\text{mm}$$\n\n**Joint closure.**\n$$\\delta_j = \\frac{\\sigma}{k_n} = \\frac{20\\times10^6}{5\\times10^9} = 4.0\\times10^{-3}\\ \\text{m} = 4.0\\ \\text{mm}$$\n\n**Total displacement of AB.**\n$$\\delta = 0.2 + 4.0 = 4.2\\ \\text{mm}$$\n\n**Answer: 4.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 4.2,
+    "display": "4.2"
+   },
+   "commonMistakes": [
+    "Ignoring the joint gives 0.2 mm.",
+    "Ignoring the rock gives 4.0 mm."
+   ],
+   "concepts": [
+    "joint normal stiffness",
+    "deformation of jointed rock",
+    "springs in series"
+   ],
+   "officialKey": "4.0 to 4.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q51_MN_joint_closure.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q52",
+   "year": 2023,
+   "paperQno": 52,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "At uniform velocity, lifting power = total weight × velocity.",
+   "steps": "**Total mass lifted:** $2 + 1.2 = 3.2$ kg.\n\n**Velocity:** $100/10 = 10$ m s⁻¹, uniform, so the thrust equals the weight.\n\n**Power.**\n$$P = mgv = 3.2\\times9.81\\times10 = 313.9\\ \\text{W} = 0.314\\ \\text{kW}$$\n\n**Answer: 0.31**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.3139,
+    "display": "0.31"
+   },
+   "commonMistakes": [
+    "Lifting the payload alone gives 0.20 kW."
+   ],
+   "concepts": [
+    "power",
+    "work-energy",
+    "uniform motion"
+   ],
+   "officialKey": "0.30 to 0.32",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q52_MN_uav_power.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q53",
+   "year": 2023,
+   "paperQno": 53,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Archimedes' principle: the displaced brine fixes the specimen volume, and mass/volume × g gives the unit weight.",
+   "steps": "**Volume of the sample** (equal to the volume of brine displaced):\n$$V = \\frac{27\\ \\text{g}}{1.05\\ \\text{g cm}^{-3}} = 25.714\\ \\text{cm}^3$$\n\n**Density.**\n$$\\rho = \\frac{60}{25.714} = 2.3333\\ \\text{g cm}^{-3} = 2333.3\\ \\text{kg m}^{-3}$$\n\n**Unit weight.**\n$$\\gamma = \\rho g = 2333.3\\times9.81 = 22.89\\times10^3\\ \\text{N m}^{-3} = 22.89\\ \\text{kN m}^{-3}$$\n\n**Answer: 22.89**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 22.89,
+    "display": "22.89"
+   },
+   "commonMistakes": [
+    "Ignoring the brine's specific gravity (V = 27 cm³) gives 21.80 kN/m³.",
+    "Reporting the density (2.33 g/cm³) instead of the unit weight."
+   ],
+   "concepts": [
+    "unit weight",
+    "buoyancy method",
+    "Archimedes' principle"
+   ],
+   "officialKey": "22.59 to 23.19",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q53_MN_unit_weight.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q54",
+   "year": 2023,
+   "paperQno": 54,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Weibull reliability with a warranty period: a pump that survives the warranty has conditional reliability $R(t\\mid T_0) = R(T_0+t)/R(T_0)$.",
+   "steps": "**Reliability at the end of the warranty** ($T_0 = 0.5$ yr):\n$$R(0.5) = \\exp\\left[-\\left(\\frac{0.5}{1000}\\right)^{0.5}\\right] = \\exp(-0.022361) = 0.977887$$\n\n**Conditional reliability.** A pump in service after the warranty is one that has survived it. Set its conditional reliability to 0.9:\n$$\\frac{R(0.5+t)}{R(0.5)} = 0.9 \\quad\\Rightarrow\\quad R(0.5+t) = 0.9\\times0.977887 = 0.880099$$\n$$\\left(\\frac{0.5+t}{1000}\\right)^{0.5} = -\\ln 0.880099 = 0.127721$$\n$$0.5+t = 1000\\,(0.127721)^2 = 16.313\\ \\text{yr}$$\n\n**Two ways to count the years**\n- Counted from the end of the warranty: $t = 16.313-0.5 =$ **15.81 years**.\n- Counted from new (the pump's age at that point): **16.31 years**.\n\nThe shape factor 0.5 gives a decreasing failure rate, so surviving the warranty raises the later reliability. Ignoring the warranty, $R(t) = 0.9$ would be reached after only $1000(-\\ln0.9)^2 = 11.10$ years.\n\n**Answer: 15.81 (years after the warranty), or 16.31 (age from new)**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "alternatives",
+    "items": [
+     {
+      "kind": "number",
+      "value": 15.8127,
+      "display": "15.81",
+      "reading": "Years after the six-month warranty for a pump that survived it: R(0.5 + t)/R(0.5) = 0.9."
+     },
+     {
+      "kind": "number",
+      "value": 16.3127,
+      "display": "16.31",
+      "reading": "The pump's age from new when its reliability, given survival of the warranty, falls to 0.9."
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the warranty and solving R(t) = 0.9 gives 11.10 years.",
+    "Subtracting the warranty from that unconditional life gives 10.60 years."
+   ],
+   "concepts": [
+    "Weibull distribution",
+    "conditional reliability",
+    "design life",
+    "decreasing failure rate"
+   ],
+   "officialKey": "14.50 to 17.00",
+   "keyCheck": "ambiguous-key-accepts-both",
+   "keyNote": "Both ways of counting the years for a pump that has survived the six-month warranty lie inside the range 14.50 to 17.00: 15.81 years after the warranty ends, or an age of 16.31 years from new. Ignoring the warranty gives 11.10 years, which lies outside the range.",
+   "verification": {
+    "numericScript": true,
+    "script": "q54_MN_weibull_warranty_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q55",
+   "year": 2023,
+   "paperQno": 55,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Hardness as CaCO₃ = ion concentration × (equivalent weight of CaCO₃ / equivalent weight of the ion).",
+   "steps": "**Equivalent weights.**\n- Ca²⁺: $40/2 = 20$.\n- CaCO₃: $100/2 = 50$.\n\n**Calcium hardness.**\n$$H = 200\\times\\frac{50}{20} = 500.0\\ \\text{mg L}^{-1}\\ \\text{as CaCO}_3$$\n\nWith exact molar masses ($100.09/40.08 = 2.497$), the result is 499.5 mg/L.\n\n**Answer: 500.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 500.0,
+    "display": "500.0"
+   },
+   "commonMistakes": [
+    "Inverting the ratio (200 × 20/50) gives 80.0 mg/L."
+   ],
+   "concepts": [
+    "water hardness",
+    "equivalent weight",
+    "calcium carbonate equivalent"
+   ],
+   "officialKey": "490 to 510",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q55_MN_hardness.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q56",
+   "year": 2023,
+   "paperQno": 56,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Electrical output = heat input × thermal efficiency × electrical efficiency, with 860 kcal = 1 kWh.",
+   "steps": "**Heat supplied per day.**\n$$Q = 7000\\times10^3\\ \\text{kg}\\times4000\\ \\text{kcal kg}^{-1} = 2.8\\times10^{10}\\ \\text{kcal}$$\n\n**Convert to energy.**\n$$\\frac{2.8\\times10^{10}}{860} = 3.2558\\times10^{7}\\ \\text{kWh} = 32\\,558.1\\ \\text{MWh (heat)}$$\n\n**Apply both efficiencies.**\n$$E = 32\\,558.1\\times0.40\\times0.85 = 11\\,069.8\\ \\text{MWh per day}$$\n\n**Answer: 11069.8**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 11069.7674,
+    "display": "11069.8"
+   },
+   "commonMistakes": [
+    "Applying only the thermal efficiency gives 13 023.3 MWh.",
+    "Leaving the tonnes unconverted to kg gives an answer 1000 times too small (11.1 MWh)."
+   ],
+   "concepts": [
+    "thermal efficiency",
+    "calorific value",
+    "energy conversion"
+   ],
+   "officialKey": "11060.0 to 11080.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q56_MN_power_station.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q57",
+   "year": 2023,
+   "paperQno": 57,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Vogel's approximation method: at each step, allocate to the cheapest cell of the row or column with the largest penalty (difference between its two smallest costs).",
+   "steps": "**Balance check.** Supply is $700+900+1800 = 3400$ and demand is $500+800+700+1400 = 3400$, so the problem is balanced.\n\n**Allocation steps** (penalty in brackets):\n1. Row penalties M1 9, M2 10, M3 12; column penalties W1 21, W2 **22**, W3 10, W4 10. Column W2 is cheapest at M3 (8): **M3–W2 = 800**.\n2. Column W1 has the largest penalty, **21**. Its cheapest cell is M1 (19): **M1–W1 = 500**.\n3. Row M3 has the largest penalty, **50** (20 vs 70). Its cheapest cell is W4 (20): **M3–W4 = 1000**. M3 is exhausted.\n4. Column W4 has the largest penalty, **50** (10 vs 60). Its cheapest cell is M1 (10): **M1–W4 = 200**. M1 is exhausted.\n5. Only M2 remains: **M2–W3 = 700** and **M2–W4 = 200**.\n\n**Cost of the initial solution.**\n$$800(8) + 500(19) + 1000(20) + 200(10) + 700(40) + 200(60)$$\n$$= 6400 + 9500 + 20\\,000 + 2000 + 28\\,000 + 12\\,000 = 77\\,900$$\nThere are $3+4-1 = 6$ basic cells, so the solution is non-degenerate.\n\n**Answer: 77900.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 77900.0,
+    "display": "77900.0"
+   },
+   "commonMistakes": [
+    "The north-west corner rule gives 101 500.",
+    "The least-cost method gives 81 400.",
+    "Going on to optimise with MODI gives a lower cost, but the question asks for the initial VAM solution only."
+   ],
+   "concepts": [
+    "transportation problem",
+    "Vogel's approximation method",
+    "initial basic feasible solution"
+   ],
+   "officialKey": "77900 to 77900",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q57_MN_vam.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q58",
+   "year": 2023,
+   "paperQno": 58,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Hungarian method for the assignment problem: reduce rows and columns, cover the zeros with the fewest lines, adjust until an independent set of n zeros exists.",
+   "steps": "**Row reduction** (subtract 10, 70, 40 and 50):\n\n| | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| M1 | 0 | 30 | 50 | 20 |\n| M2 | 20 | 0 | 30 | 20 |\n| M3 | 0 | 10 | 70 | 30 |\n| M4 | 30 | 20 | 30 | 0 |\n\n**Column reduction.** Only T3 has no zero; subtract 30 from it, giving T3 = 20, 0, 40, 0.\n\n**Cover the zeros.** Column T1, row M2 and row M4 cover every zero: 3 lines, fewer than 4. The smallest uncovered value is 10 (M3–T2). Subtract it from every uncovered cell and add it where the lines cross:\n\n| | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| M1 | 0 | 20 | 10 | 10 |\n| M2 | 30 | 0 | 0 | 20 |\n| M3 | 0 | 0 | 30 | 20 |\n| M4 | 40 | 20 | 0 | 0 |\n\n**Assign.** M1's only zero is T1, so M1→T1. Then M3→T2, M2→T3 and M4→T4.\n\n**Total cost.**\n$$10 + 100 + 50 + 50 = 210$$\nChecking all 24 permutations confirms that 210 is the minimum. The next best is 220.\n\n**Answer: 210.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 210.0,
+    "display": "210.0"
+   },
+   "commonMistakes": [
+    "Picking the cheapest free cell row by row (M1–T1, M2–T2, M3–T4, M4–T3) gives 230.",
+    "Fixing M3–T1 early (M1–T3, M2–T2, M3–T1, M4–T4) gives 220."
+   ],
+   "concepts": [
+    "assignment problem",
+    "Hungarian method",
+    "optimal assignment"
+   ],
+   "officialKey": "210 to 210",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q58_MN_assignment.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q59",
+   "year": 2023,
+   "paperQno": 59,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "For exponential inter-arrival times with mean θ, the probability of no event in time t is $e^{-t/\\theta}$.",
+   "steps": "**Mean time between accidents.** There are 15 intervals summing to 240 days:\n$$\\bar t = \\frac{240}{15} = 16\\ \\text{days},\\qquad \\lambda = \\frac{1}{16} = 0.0625\\ \\text{per day}$$\n\n**Probability of no accident in 10 days.**\n$$P(T>10) = e^{-\\lambda t} = e^{-10/16} = e^{-0.625} = 0.535$$\n\n**Answer: 0.54**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.5353,
+    "display": "0.54"
+   },
+   "commonMistakes": [
+    "Reporting the probability of at least one accident gives 0.46.",
+    "Using the median interval (15 days) as the mean gives 0.51."
+   ],
+   "concepts": [
+    "exponential distribution",
+    "mean time between events",
+    "Poisson process"
+   ],
+   "officialKey": "0.52 to 0.56",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q59_MN_exponential.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q60",
+   "year": 2023,
+   "paperQno": 60,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Charge per hole = rock volume per hole ÷ powder factor (m³/kg); charge length = charge ÷ linear charge density.",
+   "steps": "**Bench height.** The drill length includes 10% subgrade, so $1.1H = 8.8$ and $H = 8.0$ m.\n\n**Rock broken per hole.**\n$$V = S\\times B\\times H = 4\\times3\\times8 = 96\\ \\text{m}^3$$\n\n**Explosive per hole.**\n$$Q = \\frac{96}{2.5} = 38.4\\ \\text{kg}$$\n\n**Linear charge density.**\n$$q = \\rho\\frac{\\pi d^2}{4} = 900\\times\\frac{\\pi(0.110)^2}{4} = 8.553\\ \\text{kg m}^{-1}$$\n\n**Charge length.**\n$$l_c = \\frac{38.4}{8.553} = 4.49\\ \\text{m}$$\n\n**Answer: 4.49**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 4.4897,
+    "display": "4.49"
+   },
+   "commonMistakes": [
+    "Taking the whole drill length as the bench height (V = 105.6 m³) gives 4.94 m.",
+    "Taking the subgrade as 10% of the drill length (H = 7.92 m) gives 4.44 m."
+   ],
+   "concepts": [
+    "powder factor",
+    "linear charge density",
+    "charge length",
+    "subgrade drilling"
+   ],
+   "officialKey": "4.44 to 4.55",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q60_MN_charge_length.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q61",
+   "year": 2023,
+   "paperQno": 61,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "NPV with a gestation period: the production cash flows start after g years, so the k-th is discounted by $1.1^{g+k}$. Solve for the g that gives the stated NPV.",
+   "steps": "**Net cash per tonne of ore.**\n$$2000 - 500 - 1.5\\times500 = 750\\ \\text{Rs t}^{-1}$$\n\n**Annual cash flows.** For 1.0, 2.0 and 1.0 Mt: 75, 150 and 75 crore. These come in years $g+1$, $g+2$ and $g+3$.\n\n**Present value with no gestation.**\n$$PV_0 = \\frac{75}{1.1} + \\frac{150}{1.1^2} + \\frac{75}{1.1^3} = 68.18 + 123.97 + 56.35 = 248.50\\ \\text{crore}$$\n\n**Gestation of g years.** $NPV = PV_0/1.1^{g} - 200 = 5.367$, so\n$$1.1^{g} = \\frac{248.497}{205.367} = 1.2100 \\quad\\Rightarrow\\quad g = \\frac{\\ln1.21}{\\ln1.1} = 2.00$$\n\n| g (years) | PV (crore) | NPV (crore) |\n|---|---|---|\n| 1 | 225.91 | 25.91 |\n| 2 | 205.37 | **5.37** |\n| 3 | 186.70 | −13.30 |\n\n**Answer: 2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2,
+    "display": "2"
+   },
+   "commonMistakes": [
+    "Leaving out the waste-mining cost (net 1500 Rs/t) gives g = 9.27, so 9 years.",
+    "Discounting the first production year by $1.1^{g}$ instead of $1.1^{g+1}$ gives g = 3."
+   ],
+   "concepts": [
+    "net present value",
+    "gestation period",
+    "discounted cash flow",
+    "stripping ratio"
+   ],
+   "officialKey": "2 to 2",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q61_MN_gestation_npv.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q62",
+   "year": 2023,
+   "paperQno": 62,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Plane failure, no tension crack, dry slope: FS = (cA + W cos ψp tan φ)/(W sin ψp).",
+   "steps": "**Geometry.** The slope is 20 m high with a 45° face. The joint dips at 30°, daylights at the toe and runs to the upper surface.\n\n**Area of the sliding block** (per metre run):\n$$\\text{Area} = \\frac{H^2}{2}\\left(\\cot30^\\circ - \\cot45^\\circ\\right) = 200(1.7321-1) = 146.41\\ \\text{m}^2$$\n$$W = 20\\times146.41 = 2928.2\\ \\text{kN m}^{-1}$$\n\n**Length of the joint.**\n$$A = \\frac{H}{\\sin30^\\circ} = 40\\ \\text{m}$$\n\n**Forces.**\n- **Cohesion:** $cA = 30\\times40 = 1200$ kN.\n- **Friction:** $W\\cos30^\\circ\\tan22^\\circ = 2928.2\\times0.8660\\times0.4040 = 1024.6$ kN.\n- **Driving force:** $W\\sin30^\\circ = 1464.1$ kN.\n\n**Factor of safety.**\n$$FS = \\frac{1200 + 1024.6}{1464.1} = 1.519$$\n\n**Answer: 1.52**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 1.5194,
+    "display": "1.52"
+   },
+   "commonMistakes": [
+    "Ignoring cohesion gives $\\tan22^\\circ/\\tan30^\\circ = 0.70$.",
+    "Taking the whole triangle below the joint as the block (area $\\tfrac12H^2\\cot30^\\circ$, W = 6928 kN/m) gives 1.05.",
+    "Using the face angle of 45° instead of the joint dip in the force terms gives 0.98."
+   ],
+   "concepts": [
+    "plane failure",
+    "limit equilibrium",
+    "rock slope stability",
+    "Mohr–Coulomb joint strength"
+   ],
+   "officialKey": "1.50 to 1.54",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q62_MN_plane_failure.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q63",
+   "year": 2023,
+   "paperQno": 63,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Mix design of paste fill: the volume of solids plus retained water per tonne of tailings sets how much mix fills the void; cement is 0.1 of the tailings mass.",
+   "steps": "**Void volume.**\n$$V = 20\\times50\\times30 = 30\\,000\\ \\text{m}^3$$\n\n**Volume of placed fill per tonne of tailings** (mix 1.0 : 0.1 : 0.2 by weight):\n- **Tailings:** $1.0/2.8 = 0.35714$ m³.\n- **Cement:** $0.1/2.4 = 0.04167$ m³.\n- **Retained water:** $0.2\\times0.2 = 0.04$ t, which is 0.04 m³.\n- **Total:** 0.43881 m³.\n\n**Masses for the void.**\n$$\\text{Tailings} = \\frac{30\\,000}{0.43881} = 68\\,367\\ \\text{t}$$\n$$\\text{Cement} = 0.1\\times68\\,367 = 6836.7\\ \\text{t}$$\n\n**Answer: 6837**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 6836.68,
+    "display": "6837"
+   },
+   "commonMistakes": [
+    "Keeping all the mix water in the fill gives 5010 t.",
+    "Ignoring the water altogether gives 7522 t."
+   ],
+   "concepts": [
+    "cemented paste backfill",
+    "mix proportions",
+    "specific gravity",
+    "mine filling"
+   ],
+   "officialKey": "6800 to 6850",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q63_MN_paste_fill.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q64",
+   "year": 2023,
+   "paperQno": 64,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Booster fan in a parallel split, with the main fan pressure fixed: solve the new flows from the square law, then the booster supplies the extra pressure that branch B needs.",
+   "steps": "**Original state.**\n- **Parallel splits A and B:** $1/\\sqrt{R_p} = 1/\\sqrt2 + 1/\\sqrt4 = 1.2071$, so $R_p = 0.6863$ Ns²m⁻⁸.\n- **Common airways:** $R_{T1}+R_{T2} = 0.4$ Ns²m⁻⁸.\n- **Main fan pressure:** $p = (0.4+0.6863)\\times30^2 = 977.66$ Pa.\n- **Split:** $Q_A = 17.574$ m³/s and $Q_B = 12.426$ m³/s.\n\n**New state.** The target is $Q_B' = 1.2\\times12.426 = 14.912$ m³/s.\n\n**Path through A** (no booster), with the main fan pressure unchanged:\n$$977.66 = 0.4\\,(Q_A'+14.912)^2 + 2.0\\,Q_A'^2$$\n$$2.4\\,Q_A'^2 + 11.929\\,Q_A' - 888.72 = 0 \\quad\\Rightarrow\\quad Q_A' = 16.918\\ \\text{m}^3\\text{s}^{-1}$$\nThe total flow rises to 31.829 m³/s.\n\n**Path through B** (with the booster). Since both paths share the trunk airways, the booster supplies the difference between the two split pressure drops:\n$$p_b = R_BQ_B'^2 - R_AQ_A'^2 = 4(14.912)^2 - 2(16.918)^2 = 889.43 - 572.42 = 317.02\\ \\text{Pa}$$\n\n**Answer: 317.02**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 317.0158,
+    "display": "317.02"
+   },
+   "commonMistakes": [
+    "Ignoring the redistribution of flow, $R_B(Q_B'^2-Q_B^2)$, gives 271.77 Pa.",
+    "Holding the total quantity at 30 m³/s instead of the main fan pressure gives 434.12 Pa."
+   ],
+   "concepts": [
+    "booster fan",
+    "parallel airways",
+    "square law",
+    "ventilation network"
+   ],
+   "officialKey": "305 to 325",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q64_MN_booster_fan.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2023-MN-Q65",
+   "year": 2023,
+   "paperQno": 65,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Centrifugal (turbine) pump stage head from Euler's equation, $H = \\eta_m u_2V_{w2}/g$; number of stages = total lift ÷ head per stage, rounded up.",
+   "steps": "**Blade tip speed.**\n$$u_2 = \\frac{\\pi DN}{60} = \\frac{\\pi\\times0.35\\times1200}{60} = 21.991\\ \\text{m s}^{-1}$$\n\n**Whirl velocity at outlet.** The backward blade angle is 30° from the tangent, and the flow (radial) velocity is 2 m s⁻¹:\n$$V_{w2} = u_2 - \\frac{V_{f2}}{\\tan30^\\circ} = 21.991 - 3.464 = 18.527\\ \\text{m s}^{-1}$$\n\n**Head per stage.**\n$$H_e = \\frac{u_2V_{w2}}{g} = \\frac{21.991\\times18.527}{9.81} = 41.53\\ \\text{m}$$\n$$H_m = 0.8\\times41.53 = 33.23\\ \\text{m}$$\n\n**Number of stages.**\n$$n = \\frac{300}{33.23} = 9.03 \\quad\\Rightarrow\\quad 10$$\n\n**Answer: 10**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 10,
+    "display": "10"
+   },
+   "commonMistakes": [
+    "Measuring the blade angle from the radial direction ($V_{w2} = u_2 - V_{f2}\\tan30^\\circ$) gives 8.03, so 9 stages.",
+    "Leaving out the manometric efficiency gives 7.22, so 8 stages.",
+    "Taking $V_{w2} = u_2$ (radial blades) gives 7.61, so 8 stages."
+   ],
+   "concepts": [
+    "multistage centrifugal pump",
+    "Euler head",
+    "manometric efficiency",
+    "backward-curved vanes"
+   ],
+   "officialKey": "10 to 10",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q65_MN_turbine_pump.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  }
+ ]
+}

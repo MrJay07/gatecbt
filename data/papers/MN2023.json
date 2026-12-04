@@ -1,0 +1,4495 @@
+{
+ "year": 2023,
+ "code": "MN",
+ "ruleSetId": "MN2023",
+ "questions": [
+  {
+   "id": "MN2023-GA-Q1",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 1,
+     "bbox": [
+      73.5,
+      117.76,
+      524.0,
+      354.84
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 659,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        133.21,
+        95.33,
+        146.49
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The line ran _______ the page, right through the centre, and divided the page into\ntwo.\n(A) across\n(B) of\n(C) between\n(D) about",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The line ran _______ the page, right through"
+  },
+  {
+   "id": "MN2023-GA-Q2",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 1,
+     "bbox": [
+      73.5,
+      445.15,
+      524.0,
+      694.25
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 693,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        460.62,
+        95.33,
+        473.9
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Kind : ________ : : Often : Seldom\n(By word meaning)\n(A) Cruel\n(B) Variety\n(C) Type\n(D) Kindred",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Kind : ________ : : Often : Seldom"
+  },
+  {
+   "id": "MN2023-GA-Q3",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 2,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      429.24
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1000,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.33,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In how many ways can cells in a 3 × 3 grid be shaded, such that each row and each\ncolumn have exactly one shaded cell? An example of one valid shading is shown.\n..\n(A) 2\n(B) 9\n(C) 3\n(D) 6",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In how many ways can cells in a 3 × 3"
+  },
+  {
+   "id": "MN2023-GA-Q4",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 3,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      346.68
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 771,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "There are 4 red, 5 green, and 6 blue balls inside a box. If 𝑁 number of balls are\npicked simultaneously, what is the smallest value of 𝑁 that guarantees there will be\nat least two balls of the same colour?\nOne cannot see the colour of the balls until they are picked.\n(A) 4\n(B) 15\n(C) 5\n(D) 2",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "There are 4 red, 5 green, and 6 blue"
+  },
+  {
+   "id": "MN2023-GA-Q5",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 4,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      753.04
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1899,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Consider a circle with its centre at the origin (O), as shown. Two operations are\nallowed on the circle.\nOperation 1: Scale independently along the x and y axes.\nOperation 2: Rotation in any direction about the origin.\nWhich figure among the options can be achieved through a combination of these\ntwo operations on the given circle?\n(A)\n(B)\n(C)\n(D)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Consider a circle with its centre at the origin"
+  },
+  {
+   "id": "MN2023-GA-Q6",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 5,
+     "bbox": [
+      73.5,
+      92.44,
+      524.0,
+      527.54
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1210,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        107.89,
+        95.33,
+        121.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Elvesland is a country that has peculiar beliefs and practices. They express almost\nall their emotions by gifting flowers. For instance, if anyone gifts a white flower to\nsomeone, then it is always taken to be a declaration of one’s love for that person. In\na similar manner, the gifting of a yellow flower to someone often means that one is\nangry with that person.\nBased only on the information provided above, which one of the following sets of\nstatement(s) can be logically inferred with certainty?\n(i) In Elvesland, one always declares one’s love by gifting a white flower.\n(ii) In Elvesland, all emotions are declared by gifting flowers.\n(iii) In Elvesland, sometimes one expresses one’s anger by gifting a flower that is\nnot yellow.\n(iv) In Elvesland, sometimes one expresses one’s love by gifting a white flower.\n(A) only (ii)\n(B) (i), (ii) and (iii)\n(C) (i), (iii) and (iv)\n(D) only (iv)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Elvesland is a country that has peculiar beliefs"
+  },
+  {
+   "id": "MN2023-GA-Q7",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 6,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      334.2
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 736,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.33,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Three husband-wife pairs are to be seated at a circular table that has six identical\nchairs. Seating arrangements are defined only by the relative position of the people.\nHow many seating arrangements are possible such that every husband sits next to\nhis wife?\n(A) 16\n(B) 4\n(C) 120\n(D) 720",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Three husband-wife pairs are to be seated at"
+  },
+  {
+   "id": "MN2023-GA-Q8",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 7,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      521.42
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1256,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Based only on the following passage, which one of the options can be inferred with\ncertainty?\nWhen the congregation sang together, Apenyo would also join, though her\nlittle screams were not quite audible because of the group singing. But\nwhenever there was a special number, trouble would begin; Apenyo would\ntry singing along, much to the embarrassment of her mother. After two or\nthree such mortifying Sunday evenings, the mother stopped going to church\naltogether until Apenyo became older and learnt to behave.\nAt home too, Apenyo never kept quiet; she hummed or made up silly songs\nto sing by herself, which annoyed her mother at times but most often made\nher become pensive. She was by now convinced that her daughter had\ninherited her love of singing from her father who had died unexpectedly\naway from home.\n[Excerpt from These Hills Called Home by Temsula Ao]\n(A) The mother was embarrassed about her daughter’s singing at home.\n(B) The mother’s feelings about her daughter’s singing at home were only of\nannoyance.\n(C) The mother was not sure if Apenyo had inherited her love of singing from her father.\n(D) When Apenyo hummed at home, her mother tended to become thoughtful.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Based only on the following passage, which one"
+  },
+  {
+   "id": "MN2023-GA-Q9",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 8,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      328.75
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 721,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        95.33,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "x =\nIf 𝑥 satisfies the equation 8\n4 256 , then 𝑥 is equal to ______.\n(A) 1\n2\n(B) log16 8\n(C) 2\n3\n(D) log4 8",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If x satisfies the equation 4^(8^x) = 256, then x"
+  },
+  {
+   "id": "MN2023-GA-Q10",
+   "year": 2023,
+   "section": "GA",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-GA-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 8,
+     "bbox": [
+      73.5,
+      394.63,
+      524.0,
+      704.07
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 860,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        410.08,
+        101.3,
+        423.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Consider a spherical globe rotating about an axis passing through its poles. There\nare three points 𝑃, 𝑄, and 𝑅 situated respectively on the equator, the north pole,\nand midway between the equator and the north pole in the northern hemisphere. Let\n𝑃, 𝑄, and 𝑅 move with speeds 𝑣𝑃, 𝑣𝑄, and 𝑣𝑅, respectively.\nWhich one of the following options is CORRECT?\n(A) 𝑣𝑃< 𝑣𝑅< 𝑣𝑄\n(B) 𝑣𝑃< 𝑣𝑄< 𝑣𝑅\n(C) 𝑣𝑃> 𝑣𝑅> 𝑣𝑄\n(D) 𝑣𝑃= 𝑣𝑅 ≠𝑣𝑄",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Consider a spherical globe rotating about an axis passing"
+  },
+  {
+   "id": "MN2023-MN-Q11",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 9,
+     "bbox": [
+      73.5,
+      92.44,
+      524.0,
+      417.36
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 904,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        107.89,
+        101.3,
+        121.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The fault pattern shown in the figure is a case of ______\n(A) Normal fault.\n(B) Reverse fault.\n(C) Strike slip fault.\n(D) Oblique slip fault.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mining Geology",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The fault pattern shown in the figure is a"
+  },
+  {
+   "id": "MN2023-MN-Q12",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 10,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      459.48
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1084,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The blast pattern of a coal face shown in the figure represents____\n(A) burn cut.\n(B) pyramid cut.\n(C) wedge cut.\n(D) drag cut.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The blast pattern of a coal face shown in"
+  },
+  {
+   "id": "MN2023-MN-Q13",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 11,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      460.03
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1085,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        92.17,
+        101.3,
+        105.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A shear stress 𝜏 acts tangentially to the upper surface of a block and causes a small\ndeformation ∆𝑤 as shown. The shear strain is calculated by\n∆𝑤\n(A) 𝑤\n∆𝑤\n(B) ℎ\n2∆𝑤\n(C) 𝑤\n2∆𝑤\n(D) ℎ",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A shear stress τ acts tangentially to the upper"
+  },
+  {
+   "id": "MN2023-MN-Q14",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 11,
+     "bbox": [
+      73.5,
+      502.17,
+      524.0,
+      735.89
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 651,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        517.74,
+        101.3,
+        531.02
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Given two vectors 𝑨⃗⃗ = 3𝒊̂ + 2𝒋̂ and 𝑩⃗⃗ = 𝒊̂ + 𝒋̂, the magnitude of projection of 𝑨⃗⃗\nalong 𝑩⃗⃗ is\n5\n(A)\n√2\n5\n(B)\n√13\n5\n(C)\n√26\n(D) 5",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given two vectors A⃗ = 3î + 2ĵ and B⃗"
+  },
+  {
+   "id": "MN2023-MN-Q15",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 12,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      471.93
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1118,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        98.77,
+        101.3,
+        112.05
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Axial stress versus axial strain curves for two test results of a porous rock from\ntriaxial undrained compression tests are shown in the figure. The pore water\npressure for the curve B can be the best explained by\n(A) 𝑈< 0\n(B) 𝑈= 0\n(C) 𝑈> 10\n(D) 0 < 𝑈< 10",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Axial stress versus axial strain curves for two test"
+  },
+  {
+   "id": "MN2023-MN-Q16",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 12,
+     "bbox": [
+      73.5,
+      516.69,
+      524.0,
+      701.88
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        532.14,
+        101.3,
+        545.42
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Given two random variables X and Y, the expected value E(3X−5Y) is\n(A) 3E(X) −5E(Y)\n(B) 3E(X)+5E(Y)\n(C) 3E(X) −5E(Y) −15E(XY)\n(D) E(X) −E(Y) −E(XY)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given two random variables X and Y, the expected"
+  },
+  {
+   "id": "MN2023-MN-Q17",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 13,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      254.72
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The reaction products of calcium hydroxide with acidic ferruginous mine water\nare\nFeO, Ca+ and H+ (A)\n(B) FeO, CaO and H2O\nFeH3, Ca3+ and OH− (C)\nFe(OH)3, Ca2+ and H2O (D)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The reaction products of calcium hydroxide with acidic ferruginous"
+  },
+  {
+   "id": "MN2023-MN-Q18",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 13,
+     "bbox": [
+      73.5,
+      299.35,
+      524.0,
+      501.74
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 563,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        323.56,
+        101.3,
+        336.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An underground coal mine experienced 5 serious injuries, 15 reportable injuries,\nand 25 minor injuries during 2020. If the average employment in the mine is 1200,\nthen the total injury rate per 1000 persons employed is\n(A) 54.0\n(B) 20.83\n(C) 37.5\n(D) 60.0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An underground coal mine experienced 5 serious injuries, 15"
+  },
+  {
+   "id": "MN2023-MN-Q19",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 14,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      375.53
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 851,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        121.81,
+        101.3,
+        135.09
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A linear programming problem is given as:\nMaximize 𝑍= 4𝑥1 + 2𝑥2\nSubject to:\n2𝑥1 −2𝑥2 ≤20\n4𝑥1 ≤80\n𝑥1 ≥0, 𝑥2 ≥0\nThe problem has\n(A) Unbounded solution.\n(B) Infeasible solution.\n(C) Multiple optimal solutions.\n(D) Unique optimal solution.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A linear programming problem is given as: Maximize"
+  },
+  {
+   "id": "MN2023-MN-Q20",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 14,
+     "bbox": [
+      73.5,
+      376.03,
+      524.0,
+      575.42
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 555,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        397.24,
+        101.3,
+        410.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A tabular, near-flat (dip < 30o), and less than 2 m thick copper orebody having\nerratically located grade is to be mined underground. Wall rock and orebody are\ncompetent. The most suitable mining method is\n(A) Cut and fill stoping.\n(B) Sub-level stoping.\n(C) Underhand open stoping.\n(D) Breast stoping.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A tabular, near-flat (dip < 30°), and less than"
+  },
+  {
+   "id": "MN2023-MN-Q21",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 15,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      300.19
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 641,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        107.77,
+        101.3,
+        121.05
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "x and y are functions of independent variables 𝑟 and 𝜃 as given below\n𝑥= 𝑟 cos 𝜃, 𝑦= 𝑟sin 𝜃\nThe Jacobian of x, y is\n(A) tan 𝜃\n𝑟2sin 𝜃cos 𝜃 (B)\n𝑟2 (C)\n(D) 𝑟",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "x and y are functions of independent variables r"
+  },
+  {
+   "id": "MN2023-MN-Q22",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 15,
+     "bbox": [
+      73.5,
+      344.83,
+      524.0,
+      529.82
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        360.4,
+        101.3,
+        373.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In project scheduling techniques, the CORRECT statement is\n(A) Both CPM and PERT are deterministic.\n(B) Both CPM and PERT are probabilistic.\n(C) CPM is deterministic and PERT is probabilistic.\nCPM is probabilistic and PERT is deterministic.\n(D)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In project scheduling techniques, the CORRECT statement is"
+  },
+  {
+   "id": "MN2023-MN-Q23",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 15,
+     "bbox": [
+      73.5,
+      574.65,
+      524.0,
+      759.65
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        590.1,
+        101.3,
+        603.38
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "As per DGMS guidelines, the risk score in Safety Management Plan for a hazard\nis computed as\n(A) Consequence × Exposure\n(B) Consequence × Exposure × Probability\n(C) Exposure × Probability\n(D) Consequence × Probability",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "As per DGMS guidelines, the risk score in Safety"
+  },
+  {
+   "id": "MN2023-MN-Q24",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 16,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      302.04
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 647,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        108.73,
+        101.3,
+        122.01
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following items with their respective contours\nItem Contour\n(P) Isopachs (1) slope\n(Q) Isotherms (2) thickness\n(R) Isocline (3) temperature\n(A) P→1, Q→3, R→2\n(B) P→3, Q→1, R→2\n(C) P→2, Q→3, R→1\n(D) P→2; Q→1; R→3",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the following items with their respective contours"
+  },
+  {
+   "id": "MN2023-MN-Q25",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 16,
+     "bbox": [
+      73.5,
+      346.87,
+      524.0,
+      531.86
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        362.32,
+        101.3,
+        375.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In an astronomical survey at a given station, the pole star is located at an angle of\n27° from the horizon. The latitude of the survey station in degrees is\n(A) 27° N\n(B) 63° N\n(C) 27° S\n(D) 63° S",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an astronomical survey at a given station, the"
+  },
+  {
+   "id": "MN2023-MN-Q26",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 17,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      254.49
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 514,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The position tracking of a point by GPS is based on the technique of\n(A) Graphical resection.\n(B) Analytical resection.\n(C) Triangulation.\n(D) Trilateration.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The position tracking of a point by GPS is"
+  },
+  {
+   "id": "MN2023-MN-Q27",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 17,
+     "bbox": [
+      73.5,
+      299.35,
+      524.0,
+      484.34
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 515,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        314.8,
+        101.3,
+        328.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Matrix A is negative definite. Which one of the following is NOT the correct\nstatement about the matrix?\n(A) It is symmetric.\n(B) Determinant of A is always less than zero.\n(C) All the eigen values are less than zero.\n(D) Trace of A is always less than zero.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Matrix A is negative definite. Which one of the"
+  },
+  {
+   "id": "MN2023-MN-Q28",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 17,
+     "bbox": [
+      73.5,
+      529.17,
+      524.0,
+      590.3
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 171,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        560.22,
+        101.3,
+        573.5
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The average ore grade of a copper deposit is 0.9%. The recovery of the metal after\nprocessing, smelting and refining is 85%. If the selling price of refined copper is Rs\n640/kg, the sale value in Rs. from mining one tonne of ore is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4895.0,
+      "hi": 4897.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The average ore grade of a copper deposit is"
+  },
+  {
+   "id": "MN2023-MN-Q29",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 17,
+     "bbox": [
+      73.5,
+      636.93,
+      524.0,
+      698.45
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 172,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        652.41,
+        101.3,
+        665.69
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A slope stability radar shows that the position of a point P in a mine dump shifts\nfrom (200, 700, −60) m to (200.05, 700.1, −60.75) m over a time ∆𝑡. The net\ndisplacement in cm of the point P is_____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 75.0,
+      "hi": 76.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A slope stability radar shows that the position of"
+  },
+  {
+   "id": "MN2023-MN-Q30",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 18,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      183.09
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 316,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        125.89,
+        101.3,
+        139.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A Mohr-Coulomb failure envelop of a sandstone rock is given as\n𝜎1 = 30 + 3.5𝜎3\nwhere 𝜎1 and 𝜎3, measured in MPa, are the major and minor principal stresses\nrespectively. The angle of the failure plane with the 𝜎3 axis in degree is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 60.0,
+      "hi": 63.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A Mohr-Coulomb failure envelop of a sandstone rock is"
+  },
+  {
+   "id": "MN2023-MN-Q31",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 18,
+     "bbox": [
+      73.5,
+      227.92,
+      524.0,
+      485.69
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 717,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        271.0,
+        101.3,
+        284.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A punch hole of diameter 10 mm is to be made in a 5 mm thick rock plate as shown.\nIf the yield strength of rock plate is 25 MPa, the punch force P required in kN is\n_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 3.5,
+      "hi": 4.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A punch hole of diameter 10 mm is to be"
+  },
+  {
+   "id": "MN2023-MN-Q32",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 18,
+     "bbox": [
+      73.5,
+      531.21,
+      524.0,
+      630.26
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 276,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        580.38,
+        101.3,
+        593.66
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "‘Critical subsidence’ has occurred on the surface due to mining of a flat longwall\npanel at a depth of 200 m. The width of the panel is 150 m. The maximum width of\nthe panel in m that can be mined at a depth of 300 m, to reach critical subsidence\nis_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 225.0,
+      "hi": 225.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "‘Critical subsidence’ has occurred on the surface due to"
+  },
+  {
+   "id": "MN2023-MN-Q33",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 18,
+     "bbox": [
+      73.5,
+      675.12,
+      524.0,
+      746.81
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 200,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        711.45,
+        101.3,
+        724.73
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "To increase the resistance of a mine roadway by 1.5 Ns2m−8 , the size in m2 of the\nregulator to be installed is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.95,
+      "hi": 1.07
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "To increase the resistance of a mine roadway by"
+  },
+  {
+   "id": "MN2023-MN-Q34",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 19,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      154.65
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 237,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        111.73,
+        101.3,
+        125.01
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A coal seam of 3.0 m height is mined with a double-ended ranging drum shearer\n(DERDS) for a web depth of 0.5 m. The coal density is 1.4 tonne/m3. If the panel\nwidth is 150 m, the production per cycle in tonne is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 315.0,
+      "hi": 315.0
+     },
+     {
+      "lo": 630.0,
+      "hi": 630.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "A coal seam of 3.0 m height is mined"
+  },
+  {
+   "id": "MN2023-MN-Q35",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 19,
+     "bbox": [
+      73.5,
+      199.48,
+      524.0,
+      298.92
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 277,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        248.77,
+        101.3,
+        262.05
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In a panel with 50 workers, a miner typically consumes 2.5 × 10−3 m3/min of\noxygen. The percentage of oxygen in the intake air is 20.95%. To ensure minimum\npermissible oxygen in the return air as per CMR 2017 the quantity of ventilating air\nin m3/min to be supplied to the panel is_____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 6.0,
+      "hi": 7.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a panel with 50 workers, a miner typically"
+  },
+  {
+   "id": "MN2023-MN-Q36",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 20,
+     "bbox": [
+      73.5,
+      92.44,
+      524.0,
+      391.68
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 833,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        165.01,
+        101.3,
+        178.29
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In a quality control process of coal supplied to a thermal plant, the 3-sigma control\nlimits for fixed carbon (FC) are defined by 40% ± 15%. The process is termed\n“out of control” if:\nRule 1: 4 out of 5 successive values of FC are situated at the same side of the mean\nand at a distance more than 1 standard deviation.\nRule 2: Any one value crosses any of the 3-sigma control limits.\nFor the following continuous data of FC (%) : 49, 51, 56, 20, 46, 48, 47, 49, 45,\n41, 42, 40, the process is\n(A) out of control because of both rules 1 & 2.\n(B) out of control because of rule 1 only.\n(C) out of control because of rule 2 only.\n(D) not out of control.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a quality control process of coal supplied to"
+  },
+  {
+   "id": "MN2023-MN-Q37",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 21,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      543.98
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1319,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A tunnel of diameter 8 m is to be driven in a rock mass having quality index, Q of\n1.0. Assume the excavation support ratio (ESR) of the tunnel is 1.0. The support\nrequirement of the tunnel wall using fibre reinforced shotcrete (based on the chart\nprepared by Grimstad and Barton, 1993) is\n(A) Shotcrete of thickness 9-12 cm, bolt length of 2.7-2.8 m\n(B) Shotcrete of thickness 9-12 cm, bolt length of 3.0-3.2 m\n(C) Shotcrete of thickness 5-9 cm, bolt length of 2.7-2.8 m\n(D) Shotcrete of thickness 5-9 cm, bolt length of 2.5-2.6 m",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A tunnel of diameter 8 m is to be driven"
+  },
+  {
+   "id": "MN2023-MN-Q38",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 22,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      355.68
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 796,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following devices with their intended applications.\nDevice Application\n(P) Ground Penetrating Radar (1) Spatial positioning of a point\n(Q) Tactile Sensor (2) Measurement of a borehole\ndeviation\n(R) Global Navigation Satellite (3) Robotic Arm\nSystem\n(S) Digital Inclinometer (4) Locating subsurface features\n(A) P→1; Q→2; R→3; S→4\n(B) P→4; Q→3; R→1; S→2\n(C) P→3; Q→4; R→2; S→1\n(D) P→4; Q→3; R→2; S→1",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the following devices with their intended applications."
+  },
+  {
+   "id": "MN2023-MN-Q39",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 22,
+     "bbox": [
+      73.5,
+      400.51,
+      524.0,
+      638.01
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 661,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        415.96,
+        101.3,
+        429.24
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The evaluation of the integral\n𝑒𝑥−1+𝑥𝑒−1\n𝐼= ∫ 𝑑𝑥 yields\n𝑒𝑥+𝑥𝑒\nln(𝑒𝑥+ 𝑥𝑒) (A)\n(B) 1\n𝑒ln(𝑒𝑥−𝑥𝑒)\n(C) 1\n𝑒ln(𝑒𝑥+ 𝑥𝑒)\nln(𝑒𝑥−𝑥𝑒) (D)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The evaluation of the integral I = ∫ (eˣ⁻¹ + xᵉ⁻¹)/(eˣ + xᵉ) dx"
+  },
+  {
+   "id": "MN2023-MN-Q40",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 23,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      272.13
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 563,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Given the function\n𝑓(𝑥) = |𝑥| + |𝑥−1|,\nFor all the real values of x, which one of the following statements is CORRECT ?\n(A) The function is continuous and not differentiable at one point.\n(B) The function is continuous but not differentiable at two points.\n(C) The function is discontinuous.\n(D) The function is continuous and differentiable.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given the function f(x) = |x| + |x − 1|,"
+  },
+  {
+   "id": "MN2023-MN-Q41",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 23,
+     "bbox": [
+      73.5,
+      316.99,
+      524.0,
+      635.78
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 887,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        332.44,
+        101.3,
+        345.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The slope and intercept values of three linear equations are\nEquation no. Slope Intercept\n1 2.0 3.0\n2 4.0 5.0\n3 6.0 2.0\nThe above system of equations has\n(A) Trivial solution.\n(B) A single solution.\n(C) Multiple solutions.\n(D) No Solution.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The slope and intercept values of three linear equations"
+  },
+  {
+   "id": "MN2023-MN-Q42",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 24,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      479.54
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 1140,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A regression line is constructed between shovel production rate and shovel swing\nangle for 50 observations as shown below.\nEstimated parameter Standard error\nIntercept 29.6 13.45\nSlope 2.5 1.32\nt-values corresponding to level of significance (P) and degree of freedom (DF)\nIf residuals are normally distributed and significance tests of the parameters are\nconducted at 0.05 significance level, the true statement is ____\n(A) Both intercept and slope are significant.\n(B) Intercept is significant but slope is not significant.\n(C) Intercept is not significant but slope is significant.\n(D) Both intercept and slope are not significant.",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A regression line is constructed between shovel production rate"
+  },
+  {
+   "id": "MN2023-MN-Q43",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 24,
+     "bbox": [
+      73.5,
+      524.29,
+      524.0,
+      741.6
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 605,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        539.82,
+        101.3,
+        553.1
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A duct of diameter 0.60 m with an exhausting fan has −97.5 mm wg static pressure\nbehind the fan when the air flow rate is 4.0 m3/s. If an evasee with inlet to outlet\narea ratio of 1:4 and efficiency 60% is attached to the outlet of the fan, the static\npressure of the fan in mm of wg becomes\n(A) −104.26\n(B) − 99.13\n(C) −90.73\n(D) −80.6",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A duct of diameter 0.60 m with an exhausting"
+  },
+  {
+   "id": "MN2023-MN-Q44",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 25,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      154.65
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 237,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Coordinate of two points A and B are (E 0 m, N 200 m) and (E 300 m, N 200 m),\nrespectively. The bearing of two lines AO and BO are 67° and 35°, respectively.\nThe easting of point O, in m, is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 426.0,
+      "hi": 427.64
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Coordinate of two points A and B are (E"
+  },
+  {
+   "id": "MN2023-MN-Q45",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 25,
+     "bbox": [
+      73.5,
+      201.28,
+      524.0,
+      383.04
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 506,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        216.73,
+        101.3,
+        230.01
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Data related to a surface miner operation are given below -\nDrum width (m) = 3.0\nAverage cutting depth (cm) = 20\nAverage cutting speed (m/min) = 25\nLength of pit (m) = 500\nTurning time (min) = 2\nTruck exchange time (s) = 30\nTruck capacity (m3) = 15\nConsidering in situ volume, the production rate of the surface miner in m3/hr, is\n_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 555.0,
+      "hi": 578.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Data related to a surface miner operation are given"
+  },
+  {
+   "id": "MN2023-MN-Q46",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 25,
+     "bbox": [
+      73.5,
+      429.67,
+      524.0,
+      528.74
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 276,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        445.24,
+        101.3,
+        458.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A continuous miner served by two shuttle cars produces 240 tonne/hr. The capacity\nof each shuttle car is 10 tonne. When a single shuttle car operates, the cycle time\nbecomes 4 min. In case one of the shuttle cars is under break-down, the reduction\nin hourly production from that of two cars in percent is _____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 37.0,
+      "hi": 38.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A continuous miner served by two shuttle cars produces"
+  },
+  {
+   "id": "MN2023-MN-Q47",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 26,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      387.5
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 884,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A circular tunnel is developed in a biaxial in situ stress field as shown in the figure.\nIf the ratio between tangential stress at the boundary point A and that at the\nboundary point B is 2.0, the value of k is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.3,
+      "hi": 0.35
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A circular tunnel is developed in a biaxial in"
+  },
+  {
+   "id": "MN2023-MN-Q48",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 27,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      399.51
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 917,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Strength of a rectangular coal pillar in MPa is given by\nℎ−0.18 𝑤2 𝑆𝑝= 𝑆1 (0.64 + 0.54 𝑤\n𝑙ℎ)\nwhere 𝑤, 𝑙(≥𝑤) and ℎ are width, length and height of the pillar, respectively. The\nparameter 𝑆1 is constant.\nA 30 m square pillar is split into two halves as shown in the figure. The height of\nthe pillar is 3 m. The ratio of safety factors between one half-pillar and the original\nsquare pillar is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.49,
+      "hi": 0.52
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Strength of a rectangular coal pillar in MPa is"
+  },
+  {
+   "id": "MN2023-MN-Q49",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 27,
+     "bbox": [
+      73.5,
+      432.31,
+      524.0,
+      743.03
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 864,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        447.88,
+        101.3,
+        461.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A dozer pushes up a 100 kg spool of cable along a 20° incline road at a constant\nvelocity as shown in the figure. The coefficient of static friction between the dozer\nbucket and the spool (Point B) is 0.45, and coefficient of kinetic friction between\nroad and the spool (Point A) is 0.15.\nConsider the spool only slides up the incline. The maximum normal force in N\nacting at Point B, is _____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 495.0,
+      "hi": 510.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A dozer pushes up a 100 kg spool of"
+  },
+  {
+   "id": "MN2023-MN-Q50",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 28,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      370.44
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 836,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Stress waves are sent from the transmitter A to the receiver B through an isotropic\nand elastic cylindrical rock specimen as shown in the figure.\nThe length of the specimen is 100 mm. The travel time of longitudinal and shear\nwaves are 0.025 ms and 0.04 ms, respectively. The Poisson’s ratio of the rock\nspecimen is_____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.27,
+      "hi": 0.29
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Stress waves are sent from the transmitter A to"
+  },
+  {
+   "id": "MN2023-MN-Q51",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 29,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      360.99
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 810,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A jointed rock sample is subjected to 20 MPa vertical stress as shown in the figure.\nThe modulus of elasticity of the rock is 10 GPa and the normal stiffness of the joint\nsurface is 5 GPa/m. Assuming one-dimensional elastic behaviour of rock and joint,\nthe displacement in mm of the loading surface AB is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.0,
+      "hi": 4.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A jointed rock sample is subjected to 20 MPa"
+  },
+  {
+   "id": "MN2023-MN-Q52",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 29,
+     "bbox": [
+      73.5,
+      405.79,
+      524.0,
+      491.06
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 238,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        421.36,
+        101.3,
+        434.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An unmanned aerial vehicle (UAV) with payload of 2 kg reaches vertically\n100 m in 10 s at uniform velocity. The self-weight of the UAV is 1.2 kg. The power\nrequired in lifting in kW is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.3,
+      "hi": 0.32
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An unmanned aerial vehicle (UAV) with payload of 2"
+  },
+  {
+   "id": "MN2023-MN-Q53",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 29,
+     "bbox": [
+      73.5,
+      537.69,
+      524.0,
+      622.82
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 238,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        553.14,
+        101.3,
+        566.42
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An irregular shaped rock sample of mass 60 g displaces 27 g of brine when\nsubmerged in a filled jar. The specific gravity of brine is 1.05. The unit weight of\nthe rock sample in kN/m3 is_____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 22.59,
+      "hi": 23.19
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An irregular shaped rock sample of mass 60 g"
+  },
+  {
+   "id": "MN2023-MN-Q54",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 29,
+     "bbox": [
+      73.5,
+      669.48,
+      524.0,
+      767.33
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 273,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        684.93,
+        101.3,
+        698.21
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "0.5\n𝑡\nThe reliability function of a pump is given as 𝑅(𝑡) = exp [−( ], where t 1000)\nstands for time in years. If the pump comes with a six-month warranty, the number\nof years for the pump to attain a reliability of 0.9 is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 14.5,
+      "hi": 17.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The reliability function of a pump is given as"
+  },
+  {
+   "id": "MN2023-MN-Q55",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      140.85
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 199,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In a sample of groundwater, the concentration of Ca2+ is 200 mg/l. The\ncorresponding calcium carbonate hardness in mg/l is _____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 490.0,
+      "hi": 510.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a sample of groundwater, the concentration of Ca²⁺"
+  },
+  {
+   "id": "MN2023-MN-Q56",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 56,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      187.48,
+      524.0,
+      276.21
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 248,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        202.93,
+        101.3,
+        216.21
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A thermal power station receives coal of calorific value 4000 kcal/kg and uses\n7000 tonnes of coal every day. Assuming 860 kcal is the heat equivalent of\n1.0 kWh, for a thermal efficiency of 40% and electrical efficiency of 85% the\npower generation per day in MWh is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 11060.0,
+      "hi": 11080.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A thermal power station receives coal of calorific value"
+  },
+  {
+   "id": "MN2023-MN-Q57",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 57,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 30,
+     "bbox": [
+      73.5,
+      322.99,
+      524.0,
+      549.62
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 630,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        338.44,
+        101.3,
+        351.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A coal company has three mines which transport coal to four washeries. The daily\nproduction from each mine, the demand at each washery and unit transportation\ncost from each mine to each washery are given in table\nWashery\nMine W1 W2 W3 W4 Supply (tonnes/day)\nM1 19 30 50 10 700\nM2 70 30 40 60 900\nM3 40 8 70 20 1800\nDemand (tonnes/day) 500 800 700 1400\nThe cost of initial basic feasible solution using Vogel’s approximation method is\n_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 77900.0,
+      "hi": 77900.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A coal company has three mines which transport coal"
+  },
+  {
+   "id": "MN2023-MN-Q58",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 58,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 31,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      282.36
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 592,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A workshop has four tasks and equal number of machines to perform the tasks.\nEach of the machines can perform only one of the four tasks. The estimated cost at\neach of the machines to complete each task is given in table\nTASK\nT1 T2 T3 T4\nM1 10 40 60 30\nMACHINE\nM2 90 70 100 90\nM3 40 50 110 70\nM4 80 70 80 50\nThe total cost of optimal assignment is_____.\n[rounded off to 1 decimal place]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 210.0,
+      "hi": 210.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A workshop has four tasks and equal number of"
+  },
+  {
+   "id": "MN2023-MN-Q59",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 59,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 31,
+     "bbox": [
+      73.5,
+      328.99,
+      524.0,
+      455.52
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 353,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        344.56,
+        101.3,
+        357.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The time between consecutive accidents in days in an underground coal mine in a\nyear are as follows\n10, 15, 6, 18, 12, 14, 16, 9, 21, 15, 26, 18, 22, 25, 13\nAssuming exponential distribution, the probability that there will be no accident\nover a 10-day period is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.52,
+      "hi": 0.56
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The time between consecutive accidents in days in an"
+  },
+  {
+   "id": "MN2023-MN-Q60",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 60,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 31,
+     "bbox": [
+      73.5,
+      502.29,
+      524.0,
+      613.22
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 309,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        517.74,
+        101.3,
+        531.02
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A surface mine blast pattern has spacing 4 m and burden 3 m. The diameter of the\ndrill hole is 110 mm. The drilling length is 8.8 m including subgrade of 10%. The\nbulk explosive density is 900 kg/m3.\nIf the powder factor is 2.5 m3/kg, the charge length in m is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 4.44,
+      "hi": 4.55
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A surface mine blast pattern has spacing 4 m"
+  },
+  {
+   "id": "MN2023-MN-Q61",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 61,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 32,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      361.68
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 812,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A mining company makes an initial investment of Rs 200 crore on a project.\nThe following data are available:\nProduction life : 3 years\nYear wise production\nafter gestation period (Mtonne) : 1.0, 2.0, and 1.0\n: 1.5 m3/tonne Stripping ratio\nSelling price of ore : Rs. 2000 per tonne\nOre mining cost : Rs. 500 per tonne\n: Rs. 500 per m3 Waste mining cost\nDiscount rate : 10%\nBy ignoring any other cash-flows, if the NPV of the project becomes\nRs. 5.367 crore, the gestation period of the project, in years, is _____.\n[rounded off to the nearest integer]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 2.0,
+      "hi": 2.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mining company makes an initial investment of Rs"
+  },
+  {
+   "id": "MN2023-MN-Q62",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 62,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 32,
+     "bbox": [
+      73.5,
+      408.31,
+      524.0,
+      700.85
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 813,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        423.76,
+        101.3,
+        437.04
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A rock slope is intercepted by a joint plane at an angle 30° as shown in figure.\nThe following data are available\n: 20 kN/m3 Unit weight of the rock\nCohesion of joint : 30 kPa\nFriction angle of joint : 22°\nThe factor of safety of the rock slope to slide along the joint plane is _____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.5,
+      "hi": 1.54
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A rock slope is intercepted by a joint plane"
+  },
+  {
+   "id": "MN2023-MN-Q63",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 63,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 33,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      196.05
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 352,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A mine void of width 20 m, length 50 m and height 30 m is to be filled with mill\ntailings based cemented paste backfill (CPB). The CPB contains\ntailings:cement:water as 1.0:0.1:0.2 by weight. The specific gravity of tailings and\ncement are 2.8 and 2.4 respectively. Assuming 20% of the original volume of water\nis retained in the final backfill, the amount of cement in tonne required so as to fill\nthe void completely is_____.\n[rounded off to nearest integer]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 6800.0,
+      "hi": 6850.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mine void of width 20 m, length 50"
+  },
+  {
+   "id": "MN2023-MN-Q64",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 64,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 33,
+     "bbox": [
+      73.5,
+      242.68,
+      524.0,
+      519.56
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 770,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        258.13,
+        101.3,
+        271.41
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A fan installed in a mine ventilation system circulates 30 m3/s of air to two districts\nA and B as shown in Figure below. It is desired to increase the quantity of air by\n20% in the district B using a booster fan in it. Assuming that the main fan pressure\nis unchanged, the pressure of the booster fan, in Pa, is_____.\n[rounded off to 2 decimal places]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 305.0,
+      "hi": 325.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A fan installed in a mine ventilation system circulates"
+  },
+  {
+   "id": "MN2023-MN-Q65",
+   "year": 2023,
+   "section": "MN",
+   "paperQno": 65,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2023/MN2023-MN-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2023.pdf",
+     "page": 34,
+     "bbox": [
+      73.5,
+      69.5,
+      524.0,
+      285.84
+     ],
+     "dpi": 200,
+     "sha256": "edff8c42425ced7a54bca923a175667554405e7aad74c464644fc24853580f36",
+     "width": 1252,
+     "height": 602,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        77.66,
+        84.97,
+        101.3,
+        98.25
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Data related to a water turbine pump with backward bladed impellers are given\nbelow:\nImpeller diameter : 35 cm\nRPM : 1200\nAngle of curvature of blade : 30°\nRadial velocity of discharge : 2 m/s\nManometric efficiency : 0.8\nThe number of impellers required in the pump to lift water by a height 300 m is\n_____.\n[rounded off to higher integer]",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 10.0,
+      "hi": 10.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2023ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Data related to a water turbine pump with backward"
+  }
+ ]
+}

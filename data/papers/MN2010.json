@@ -1,0 +1,4159 @@
+{
+ "year": 2010,
+ "code": "MN",
+ "ruleSetId": "MN2010",
+ "questions": [
+  {
+   "id": "MN2010-MN-Q1",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      87.32,
+      575.0,
+      236.84
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 416,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        67.68,
+        92.88,
+        84.96,
+        107.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Ascensionally ventilated coal mine inclines ideally should have higher"
+  },
+  {
+   "id": "MN2010-MN-Q2",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      238.52,
+      575.0,
+      338.36
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 278,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        244.08,
+        85.68,
+        259.2
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A coolant is a desirable component in the design"
+  },
+  {
+   "id": "MN2010-MN-Q3",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      339.32,
+      575.0,
+      514.04
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 486,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        344.88,
+        85.68,
+        360.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Determine the correctness or otherwise of the following Assertion [a]"
+  },
+  {
+   "id": "MN2010-MN-Q4",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      515.72,
+      575.0,
+      570.62
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 154,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        521.28,
+        84.96,
+        548.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a Cartesian coordinate system the vertices of a"
+  },
+  {
+   "id": "MN2010-MN-Q5",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      567.86,
+      575.0,
+      621.74
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 151,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        571.68,
+        84.24,
+        596.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An air quality parameter required to be monitored under"
+  },
+  {
+   "id": "MN2010-MN-Q6",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 2,
+     "bbox": [
+      30.0,
+      618.26,
+      575.0,
+      729.32
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 309,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        622.8,
+        84.96,
+        646.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an underground coal mine, a freshly exposed roof"
+  },
+  {
+   "id": "MN2010-MN-Q7",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      64.24,
+      575.0,
+      127.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 176,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        54.72,
+        64.8,
+        73.44,
+        79.2
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "At a surface mine office the independent Sound Pressure"
+  },
+  {
+   "id": "MN2010-MN-Q8",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      124.04,
+      575.0,
+      179.96
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 156,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        54.72,
+        129.6,
+        73.44,
+        144.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The backsight reading on a bench mark of RL"
+  },
+  {
+   "id": "MN2010-MN-Q9",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      177.32,
+      575.0,
+      265.64
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 246,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        182.88,
+        74.16,
+        198.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "For a mine of production t per year, the"
+  },
+  {
+   "id": "MN2010-MN-Q10",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      263.72,
+      575.0,
+      343.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 222,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        269.28,
+        79.92,
+        303.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of the lim x→1 [(1 − x^(−1/3))/(1 − x^(−2/3))] is"
+  },
+  {
+   "id": "MN2010-MN-Q11",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      339.32,
+      575.0,
+      383.0
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 122,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        344.88,
+        78.48,
+        359.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Two determinants of order n are multiplied. The order"
+  },
+  {
+   "id": "MN2010-MN-Q12",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      379.64,
+      575.0,
+      491.72
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 312,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        385.2,
+        79.92,
+        414.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Differential Equations",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The partial differential equation, r ∂θ/∂r = constant, is"
+  },
+  {
+   "id": "MN2010-MN-Q13",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      489.08,
+      575.0,
+      596.54
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 300,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        494.64,
+        79.92,
+        509.04
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In Mohr-Coulomb failure criterion, the ratio of the uniaxial"
+  },
+  {
+   "id": "MN2010-MN-Q14",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      592.34,
+      575.0,
+      651.26
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 165,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.16,
+        597.6,
+        80.64,
+        615.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The average Young's modulus and Poisson's ratio values of"
+  },
+  {
+   "id": "MN2010-MN-Q15",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 3,
+     "bbox": [
+      30.0,
+      647.06,
+      575.0,
+      727.16
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 223,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.16,
+        652.32,
+        80.64,
+        666.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The angle of draw in a trough subsidence helps"
+  },
+  {
+   "id": "MN2010-MN-Q16",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      64.24,
+      575.0,
+      139.64
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 210,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        64.8,
+        95.76,
+        78.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Recapping a winding rope is done to"
+  },
+  {
+   "id": "MN2010-MN-Q17",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      137.72,
+      575.0,
+      271.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 372,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        143.28,
+        95.76,
+        156.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following for standard diamond drill rods."
+  },
+  {
+   "id": "MN2010-MN-Q18",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      270.92,
+      575.0,
+      351.32
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 224,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        276.48,
+        95.76,
+        290.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Payback period is time required"
+  },
+  {
+   "id": "MN2010-MN-Q19",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      349.4,
+      575.0,
+      429.8
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 224,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        354.96,
+        95.76,
+        368.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "For electric signaling systems in underground coal mines, the"
+  },
+  {
+   "id": "MN2010-MN-Q20",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      427.88,
+      575.0,
+      622.04
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 540,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        433.44,
+        95.76,
+        447.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A ladder of weight 50 N rests against a"
+  },
+  {
+   "id": "MN2010-MN-Q21",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      620.12,
+      575.0,
+      677.9
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 162,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        625.68,
+        94.32,
+        653.04
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The mean and the standard deviation of the grade"
+  },
+  {
+   "id": "MN2010-MN-Q22",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 4,
+     "bbox": [
+      30.0,
+      678.4,
+      575.0,
+      730.76
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 146,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        678.96,
+        95.04,
+        694.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The variance of failure time (time to failures) of"
+  },
+  {
+   "id": "MN2010-MN-Q23",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 5,
+     "bbox": [
+      30.0,
+      65.65,
+      575.0,
+      208.04
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 396,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        67.68,
+        79.2,
+        81.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following"
+  },
+  {
+   "id": "MN2010-MN-Q24",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 5,
+     "bbox": [
+      30.0,
+      209.0,
+      575.0,
+      264.92
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 156,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        214.56,
+        79.92,
+        228.24
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A cage weighing 12000 kg is raised by four"
+  },
+  {
+   "id": "MN2010-MN-Q25",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 5,
+     "bbox": [
+      30.0,
+      263.72,
+      575.0,
+      609.8
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 962,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        269.28,
+        79.2,
+        283.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The relationship between the drawbar pull and the speed"
+  },
+  {
+   "id": "MN2010-MN-Q26",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 5,
+     "bbox": [
+      30.0,
+      634.52,
+      575.0,
+      690.44
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 156,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.88,
+        640.08,
+        81.36,
+        653.76
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A flammable mixture has 70% CH4 and 30% CO."
+  },
+  {
+   "id": "MN2010-MN-Q27",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 5,
+     "bbox": [
+      30.0,
+      689.96,
+      575.0,
+      732.2
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 118,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.88,
+        695.52,
+        81.36,
+        708.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The volume of tetrahedron with vertices at (0,0,0), (1,0,0),"
+  },
+  {
+   "id": "MN2010-MN-Q28",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      64.96,
+      575.0,
+      114.86
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 140,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        65.52,
+        95.04,
+        93.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A balanced winder raises 3000 tonnes per day from"
+  },
+  {
+   "id": "MN2010-MN-Q29",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      112.82,
+      575.0,
+      281.48
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 469,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        115.92,
+        95.04,
+        130.32
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A truss is loaded as shown in the figure."
+  },
+  {
+   "id": "MN2010-MN-Q30",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      281.0,
+      575.0,
+      449.0
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 468,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        69.84,
+        286.56,
+        94.32,
+        300.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In the frictionless pulley system shown in the figure,"
+  },
+  {
+   "id": "MN2010-MN-Q31",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      451.0,
+      575.0,
+      520.94
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 196,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        69.12,
+        455.04,
+        92.16,
+        469.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A force of 50i − 50j N is moved from"
+  },
+  {
+   "id": "MN2010-MN-Q32",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      517.46,
+      575.0,
+      595.82
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 219,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        68.4,
+        522.0,
+        92.88,
+        546.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The queue of trucks at a crusher plant hopper"
+  },
+  {
+   "id": "MN2010-MN-Q33",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      593.78,
+      575.0,
+      646.94
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 149,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        68.4,
+        596.88,
+        92.16,
+        624.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Pull from an underground tunnel blasting is normally distributed"
+  },
+  {
+   "id": "MN2010-MN-Q34",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 6,
+     "bbox": [
+      30.0,
+      644.9,
+      575.0,
+      733.94
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 248,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        68.4,
+        648.0,
+        92.16,
+        674.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The feasibility region of an LP problem in variables"
+  },
+  {
+   "id": "MN2010-MN-Q35",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 7,
+     "bbox": [
+      30.0,
+      65.65,
+      575.0,
+      218.84
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 426,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        57.6,
+        66.96,
+        81.36,
+        81.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The unit cost matrix of a balanced transportation problem"
+  },
+  {
+   "id": "MN2010-MN-Q36",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 7,
+     "bbox": [
+      30.0,
+      224.12,
+      575.0,
+      307.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 232,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        58.32,
+        229.68,
+        82.8,
+        284.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A high volume air sampler is operated for 8"
+  },
+  {
+   "id": "MN2010-MN-Q37",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 7,
+     "bbox": [
+      30.0,
+      310.52,
+      575.0,
+      532.76
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 618,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        316.08,
+        82.8,
+        357.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an opencast mine shown in the figure below"
+  },
+  {
+   "id": "MN2010-MN-Q38",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 7,
+     "bbox": [
+      30.0,
+      538.04,
+      575.0,
+      622.76
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 236,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        543.6,
+        83.52,
+        596.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A developed panel for a coal seam having incubation"
+  },
+  {
+   "id": "MN2010-MN-Q39",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 7,
+     "bbox": [
+      30.0,
+      628.76,
+      575.0,
+      685.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 158,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        634.32,
+        84.24,
+        649.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A closed traverse ABCDE of perimeter 425 m has"
+  },
+  {
+   "id": "MN2010-MN-Q40",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      65.65,
+      575.0,
+      176.36
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 308,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        66.24,
+        91.44,
+        80.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "mismatch",
+    "raw": "π/20",
+    "note": "Key gives a value (π/20), not an option letter; the string π/20 does not match any of the four printed options [(A) sinπ/8 /10, (B) π/10, (C) sinπ/5 /10, (D) 3π/10]. Official treatment (e.g. marks to all) not stated in key."
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of the given integral is"
+  },
+  {
+   "id": "MN2010-MN-Q41",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      178.76,
+      575.0,
+      235.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 158,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        184.32,
+        90.0,
+        211.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The probabilities of hitting a target by A and"
+  },
+  {
+   "id": "MN2010-MN-Q42",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      236.36,
+      575.0,
+      282.92
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 130,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        241.92,
+        90.72,
+        257.04
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of k for which the points (5,5),(k,1),(10,7)"
+  },
+  {
+   "id": "MN2010-MN-Q43",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      284.6,
+      575.0,
+      457.16
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 480,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        290.16,
+        90.0,
+        316.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A project network comprises five activities as shown below."
+  },
+  {
+   "id": "MN2010-MN-Q44",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      458.12,
+      575.0,
+      532.76
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 208,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        463.68,
+        90.0,
+        478.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A steel wire rope of 25 mm diameter weighing"
+  },
+  {
+   "id": "MN2010-MN-Q45",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 8,
+     "bbox": [
+      30.0,
+      533.0,
+      575.0,
+      714.2
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 504,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        538.56,
+        89.28,
+        553.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In block caving operation the draw points are placed"
+  },
+  {
+   "id": "MN2010-MN-Q46",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      64.96,
+      575.0,
+      129.56
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 180,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        62.64,
+        65.52,
+        87.12,
+        93.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The stroke length and pitch of the rifle bar"
+  },
+  {
+   "id": "MN2010-MN-Q47",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      130.52,
+      575.0,
+      452.12
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 894,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        63.36,
+        136.08,
+        87.12,
+        164.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The main fan operating point of a ventilation system"
+  },
+  {
+   "id": "MN2010-MN-Q48",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q48-49",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      463.0,
+      575.0,
+      629.96
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 464,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q48-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      643.16,
+      575.0,
+      678.2
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 98,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        648.72,
+        90.0,
+        661.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The void ratio is"
+  },
+  {
+   "id": "MN2010-MN-Q49",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q48-49",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      463.0,
+      575.0,
+      629.96
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 464,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q49-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 9,
+     "bbox": [
+      30.0,
+      678.44,
+      575.0,
+      723.56
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 126,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        684.0,
+        90.0,
+        699.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The dry density in kN/m3 is"
+  },
+  {
+   "id": "MN2010-MN-Q50",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q50-51",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      65.65,
+      575.0,
+      254.84
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 526,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q50-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      255.08,
+      575.0,
+      292.28
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 104,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.2,
+        260.64,
+        85.68,
+        274.32
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The tangent length in m is"
+  },
+  {
+   "id": "MN2010-MN-Q51",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q50-51",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      65.65,
+      575.0,
+      254.84
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 526,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q51-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      292.52,
+      575.0,
+      337.64
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 126,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.2,
+        298.08,
+        84.24,
+        312.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The length of the long chord in m is"
+  },
+  {
+   "id": "MN2010-MN-Q52",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q52-53",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      346.36,
+      575.0,
+      445.34
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 276,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q52-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      441.14,
+      575.0,
+      477.74
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 103,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        446.4,
+        84.24,
+        460.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The daily production from the panel in tonnes is"
+  },
+  {
+   "id": "MN2010-MN-Q53",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q52-53",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      346.36,
+      575.0,
+      445.34
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 276,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q53-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      473.54,
+      575.0,
+      517.64
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 123,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        478.8,
+        84.24,
+        492.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The panel OMS in tonnes is"
+  },
+  {
+   "id": "MN2010-MN-Q54",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q54-55",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      515.56,
+      575.0,
+      575.66
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 168,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q54-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      571.46,
+      575.0,
+      608.36
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 103,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        576.72,
+        83.52,
+        590.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The velocity pressure value in the duct in Pa"
+  },
+  {
+   "id": "MN2010-MN-Q55",
+   "year": 2010,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q54-55",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      515.56,
+      575.0,
+      575.66
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 168,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2010/MN2010-MN-Q55-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 10,
+     "bbox": [
+      30.0,
+      605.72,
+      575.0,
+      675.32
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 194,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        611.28,
+        83.52,
+        626.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The air flow encounters a symmetric expansion such that"
+  },
+  {
+   "id": "MN2010-GA-Q56",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 56,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      106.76,
+      575.0,
+      200.54
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 262,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        112.32,
+        90.0,
+        126.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which of the following options is the closest in"
+  },
+  {
+   "id": "MN2010-GA-Q57",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 57,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      196.34,
+      575.0,
+      303.5
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 299,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        201.6,
+        90.0,
+        229.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The question below consists of a pair of related"
+  },
+  {
+   "id": "MN2010-GA-Q58",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 58,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      299.3,
+      575.0,
+      405.74
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 297,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        304.56,
+        90.72,
+        319.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the most appropriate word from the options given"
+  },
+  {
+   "id": "MN2010-GA-Q59",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 59,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      401.54,
+      575.0,
+      520.22
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 331,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        406.8,
+        91.44,
+        421.92
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the most appropriate word from the options given"
+  },
+  {
+   "id": "MN2010-GA-Q60",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 60,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      516.74,
+      575.0,
+      585.32
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 191,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.96,
+        521.28,
+        92.16,
+        548.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A person invests Rs.1000 at 10% annual compound interest"
+  },
+  {
+   "id": "MN2010-GA-Q61",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 61,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 11,
+     "bbox": [
+      30.0,
+      608.18,
+      575.0,
+      734.4
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 351,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        68.4,
+        613.44,
+        90.72,
+        639.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The ban on smoking in designated public places can"
+  },
+  {
+   "id": "MN2010-GA-Q62",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 62,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 12,
+     "bbox": [
+      30.0,
+      64.96,
+      575.0,
+      117.32
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 146,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        60.48,
+        65.52,
+        84.96,
+        92.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given the sequence A, B, B, C, C, C,"
+  },
+  {
+   "id": "MN2010-GA-Q63",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 63,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 12,
+     "bbox": [
+      30.0,
+      117.56,
+      575.0,
+      174.92
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 160,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        60.48,
+        123.12,
+        84.24,
+        146.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Consider the set of integers {1, 2, 3, ...,"
+  },
+  {
+   "id": "MN2010-GA-Q64",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 64,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 12,
+     "bbox": [
+      30.0,
+      175.16,
+      575.0,
+      244.76
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 194,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        180.72,
+        84.24,
+        207.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A positive integer m in base 10 when represented"
+  },
+  {
+   "id": "MN2010-GA-Q65",
+   "year": 2010,
+   "section": "GA",
+   "paperQno": 65,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2010/MN2010-GA-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2010.pdf",
+     "page": 12,
+     "bbox": [
+      30.0,
+      244.28,
+      575.0,
+      305.0
+     ],
+     "dpi": 200,
+     "sha256": "b2f2bc2afc5ce79ab8d8430b66122375c846520c1b6fe0a9319cf6c217c5b6f1",
+     "width": 1515,
+     "height": 170,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        59.76,
+        249.84,
+        83.52,
+        280.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2010ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Given the following four functions f1(n) = n^100, f2(n)"
+  }
+ ]
+}

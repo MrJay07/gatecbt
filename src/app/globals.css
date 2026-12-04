@@ -6,3 +6,40 @@ body {
   color: #222222;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Worked solutions: Markdown rendered at build time (Tailwind's reset removes list and table styling) */
+.sol-md p,
+.sol-md ul,
+.sol-md ol,
+.sol-md table {
+  margin: 0.5em 0;
+}
+.sol-md ul,
+.sol-list {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.sol-md ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.sol-md table {
+  border-collapse: collapse;
+  display: block;
+  overflow-x: auto;
+}
+.sol-md th,
+.sol-md td {
+  border: 1px solid #d4d4d4;
+  padding: 2px 8px;
+  text-align: left;
+}
+.sol-md th {
+  background: #f5f5f5;
+}
+.sol-md .katex-display {
+  margin: 0.6em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 2px 0;
+}

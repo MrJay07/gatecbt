@@ -1,0 +1,29 @@
+{
+  "year": 2024,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2024.pdf",
+  "keyPdf": "sources/pdf/keys/MN2024ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 2,
+    "sectionCol": 3,
+    "keyCol": 4,
+    "keyEnd": -1
+  },
+  "dpi": 200,
+  "pages": [
+    1,
+    32
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      74,
+      100
+    ]
+  },
+  "cropX": [
+    73.5,
+    524
+  ],
+  "pad": 3
+}

@@ -9,6 +9,11 @@ import { resolveRules } from "./rules";
 import { mulberry32, shuffle } from "./rng";
 import type { Marks, Paper, Question, RuleSet, SectionCode } from "./schema";
 
+/** The fields the builder reads. Full questions and the light catalog entries (index.json) both satisfy it. */
+export type BuildableQuestion = Pick<Question, "id" | "year" | "section" | "paperQno" | "type" | "marks" | "group" | "tags"> & {
+  key: { kind: Question["key"]["kind"] };
+};
+
 export type TestMode = "year" | "topic" | "year-topic" | "pattern";
 export type ScoringBasis = "own-year" | "reference-2027";
 
@@ -25,12 +30,19 @@ export interface TestDefinition {
   complete: boolean;
   warnings: string[];
   seed?: number;
+  /** What a custom test was drawn from, for the results page and "retake". */
+  filters?: { years: number[]; areas: string[]; includeOutOfSyllabus: boolean };
 }
 
 const SECTION_NAMES: Record<SectionCode, string> = { GA: "General Aptitude", MN: "Mining Engineering" };
 
-const isUnscorable = (q: Question) => q.key.kind === "missing" || q.key.kind === "mismatch";
-const primaryArea = (q: Question) => q.tags[0];
+/**
+ * Custom and pattern tests use only questions whose official key can be scored normally.
+ * Blank or mismatched keys cannot be scored at all, and a marks-to-all question gives everyone full marks,
+ * so none of them says anything about the learner's practice.
+ */
+export const hasUsableKey = (q: BuildableQuestion) => q.key.kind !== "missing" && q.key.kind !== "mismatch" && q.key.kind !== "mta";
+const primaryArea = (q: BuildableQuestion) => q.tags[0];
 
 export function buildYearTest(paper: Paper, yearRules: RuleSet, reference: RuleSet, opts: { allowEarlySubmit?: boolean } = {}): TestDefinition {
   const eff = resolveRules(yearRules, reference);
@@ -77,9 +89,9 @@ export function buildYearTest(paper: Paper, yearRules: RuleSet, reference: RuleS
 }
 
 /** Questions that must travel together (linked or common-data groups). */
-function toUnits(questions: Question[], all: Question[]): Question[][] {
+function toUnits<Q extends BuildableQuestion>(questions: Q[], all: Q[]): Q[][] {
   const seen = new Set<string>();
-  const units: Question[][] = [];
+  const units: Q[][] = [];
   for (const q of questions) {
     if (seen.has(q.id)) continue;
     if (q.group) {
@@ -94,7 +106,7 @@ function toUnits(questions: Question[], all: Question[]): Question[][] {
   return units;
 }
 
-function orderUnits(units: Question[][]): AttemptSection[] {
+function orderUnits(units: BuildableQuestion[][]): AttemptSection[] {
   const sorted = [...units].sort((a, b) => {
     const [x, y] = [a[0], b[0]];
     const secA = x.section === "GA" ? 0 : 1;
@@ -111,29 +123,50 @@ function orderUnits(units: Question[][]): AttemptSection[] {
 
 export interface CustomTestOptions {
   mode: "topic" | "year-topic";
+  /** Empty or missing = every year. */
   years?: number[];
-  /** Syllabus area names (e.g. "Mine Ventilation"), or "GA" / "OUT". Empty = all. */
+  /** Syllabus area names (e.g. "Mine Ventilation"), or the bucket ids "GA" / "OUT". Empty = all. */
   areas?: string[];
   count: number;
   seed: number;
   scoring: ScoringBasis;
   durationMinutes?: number;
   includeOutOfSyllabus?: boolean;
+  /** Years whose own source leaves some marking rules unstated (scored with the GATE 2027 reference values for those). */
+  yearsWithFallbackRules?: number[];
 }
 
-export function buildCustomTest(bank: Question[], o: CustomTestOptions): TestDefinition {
-  const warnings: string[] = [];
+/**
+ * What a custom test can draw from: single questions, or whole Common Data / Linked Answer sets.
+ * A set is offered only if every member has a usable key, so a set is never split or half-scored.
+ */
+export function customTestPool<Q extends BuildableQuestion>(bank: Q[], o: Pick<CustomTestOptions, "years" | "areas" | "includeOutOfSyllabus">): Q[][] {
   const wantAreas = new Set(o.areas ?? []);
-  const matches = bank.filter((q) => {
-    if (isUnscorable(q)) return false;
-    if (o.years?.length && !o.years.includes(q.year)) return false;
-    const tag = primaryArea(q);
-    if (!o.includeOutOfSyllabus && tag.section === "OUT") return false;
-    if (wantAreas.size && !wantAreas.has(tag.area) && !wantAreas.has(tag.section)) return false;
-    return true;
-  });
-  const units = shuffle(toUnits(matches, bank), mulberry32(o.seed));
-  const picked: Question[][] = [];
+  const outAllowed = Boolean(o.includeOutOfSyllabus) || wantAreas.has("OUT");
+  const inScope = (q: Q) => (!o.years?.length || o.years.includes(q.year)) && (outAllowed || primaryArea(q).section !== "OUT");
+  const onTopic = (q: Q) => !wantAreas.size || wantAreas.has(primaryArea(q).area) || wantAreas.has(primaryArea(q).section);
+  return toUnits(
+    bank.filter((q) => inScope(q) && onTopic(q)),
+    bank,
+  ).filter((u) => u.every((q) => hasUsableKey(q) && inScope(q)));
+}
+
+/** 2007, 2008, 2009, 2011 → "2007–2009, 2011" (years must be sorted). */
+export function formatYearList(years: number[]): string {
+  const parts: string[] = [];
+  for (let i = 0; i < years.length; i++) {
+    let j = i;
+    while (j + 1 < years.length && years[j + 1] === years[j] + 1) j++;
+    parts.push(j > i + 1 ? `${years[i]}–${years[j]}` : j === i + 1 ? `${years[i]}, ${years[j]}` : String(years[i]));
+    i = j;
+  }
+  return parts.join(", ");
+}
+
+export function buildCustomTest<Q extends BuildableQuestion>(bank: Q[], o: CustomTestOptions): TestDefinition {
+  const warnings: string[] = [];
+  const units = shuffle(customTestPool(bank, o), mulberry32(o.seed));
+  const picked: Q[][] = [];
   let n = 0;
   for (const u of units) {
     if (n >= o.count) break;
@@ -142,7 +175,18 @@ export function buildCustomTest(bank: Question[], o: CustomTestOptions): TestDef
     n += u.length;
   }
   if (n < o.count) warnings.push(`Only ${n} matching question(s) were available (asked for ${o.count}).`);
-  const totalMarks = picked.flat().reduce((t, q) => t + q.marks, 0);
+  const questions = picked.flat();
+  const years = [...new Set(questions.map((q) => q.year))].sort((a, b) => a - b);
+  if (o.scoring === "own-year") {
+    const fb = years.filter((y) => o.yearsWithFallbackRules?.includes(y));
+    if (fb.length)
+      warnings.push(
+        `The GATE ${formatYearList(fb)} paper${fb.length > 1 ? "s do" : " does"} not state some marking rules; for ${fb.length > 1 ? "those years" : "that year"} the GATE 2027 reference values are used (unverified).`,
+      );
+  }
+  if (questions.some((q) => q.tags.some((t) => t.status === "auto")))
+    warnings.push("Questions were chosen by their topic tags, which were assigned automatically and have not yet been reviewed by a person.");
+  const totalMarks = questions.reduce((t, q) => t + q.marks, 0);
   const durationMinutes = o.durationMinutes ?? Math.max(1, Math.round((180 * totalMarks) / 100));
   return {
     id: `${o.mode}-${o.seed}`,
@@ -156,21 +200,21 @@ export function buildCustomTest(bank: Question[], o: CustomTestOptions): TestDef
     complete: false,
     warnings,
     seed: o.seed,
+    filters: { years: o.years ?? [], areas: o.areas ?? [], includeOutOfSyllabus: Boolean(o.includeOutOfSyllabus) },
   };
 }
 
 /** 65-question paper in the GATE 2027 reference pattern, sampled from the whole bank. */
-export function buildPatternTest(bank: Question[], reference: RuleSet, seed: number, opts: { allowEarlySubmit?: boolean } = {}): TestDefinition {
+export function buildPatternTest<Q extends BuildableQuestion>(bank: Q[], reference: RuleSet, seed: number, opts: { allowEarlySubmit?: boolean } = {}): TestDefinition {
   const rand = mulberry32(seed);
   const warnings: string[] = [];
   const eligible = bank.filter(
     (q) =>
-      q.key.kind !== "mta" &&
-      !isUnscorable(q) &&
+      hasUsableKey(q) &&
       primaryArea(q).section !== "OUT" &&
-      q.group?.kind !== "linked", // linked pairs depend on their own year's rules; excluded from the 2027 pattern
+      q.group?.kind !== "linked", // the GATE 2027 pattern has no Linked Answer questions; Common Data sets are kept whole
   );
-  const picked: Question[][] = [];
+  const picked: Q[][] = [];
   for (const sec of reference.sections) {
     const pattern = sec.pattern ?? {};
     for (const marksText of Object.keys(pattern)) {

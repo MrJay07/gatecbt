@@ -1,15 +1,15 @@
 {
   "year": 2026,
-  "layout": "digital-table",
+  "layout": "text",
   "paperPdf": "sources/pdf/papers/MN2026.pdf",
   "keyPdf": "sources/pdf/keys/MN2026ANSKEY.pdf",
+  "keyTable": { "typeCol": 2, "sectionCol": 3, "keyCol": 4, "keyEnd": -1 },
   "dpi": 200,
-  "numColMin": 100,
-  "numColMax": 120,
-  "numColDefault": 107,
-  "rightDefault": 523,
-  "leftDefault": 72,
-  "contentTop": 91,
-  "footerTop": 790,
-  "padBottom": 6
+  "pages": [1, 47],
+  "label": { "pattern": "Q.n", "x": [74, 106] },
+  "rowRules": true,
+  "contentTop": 80,
+  "contentBottom": 790,
+  "cropX": [73.5, 521.4],
+  "pad": 2
 }

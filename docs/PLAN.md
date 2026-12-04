@@ -1,16 +1,21 @@
 # GATE Mining Engineering (MN) CBT — Build Plan
 
-Status: **approved 2026-12-03**, with recommended decisions D1–D4. **Phase 1 complete 2026-12-04.**
+Status: **approved 2026-12-03**, with recommended decisions D1–D4. **Phases 1–5b complete 2026-12-04**: all 20 papers are playable as full-year tests, plus topic, year + topic and full-pattern practice tests, a results dashboard and a results history; every question has a worked solution checked against its key; the question bank is browsable and searchable; an expert-review tool records corrections.
 
 ## Progress
 | Phase | State | Notes |
 |---|---|---|
 | P1 Foundation | ✅ done | Schemas, 20 year rule sets + 2027 reference (with source quotes), scoring, NAT handling, timer, attempt state machine, test builder, calculator engine, validator. 157 unit tests; typecheck, lint and build pass. |
 | P2 Exam UI | ✅ done | Login, instructions (two pages; paper-specific page generated from the rule set), exam screen, palette and legend, section tabs with summaries, NAT keypad, calculator, Question Paper and Instructions pop-ups, summary → confirm → completed, basic result. Autosave on every action, resume after refresh with an absolute deadline, Back-button and reload guard. GATE 2026 imported: 65 exact snapshots and key read by position and cross-checked. Clicked through end to end in the browser. |
-| P5 Solutions | 🟡 running | 2026: 65/65 written (63 agree with the key, 1 MTA explained, 1 key accepting two readings). Q36–65 were written after the key had been seen, so they are flagged `keySeenBeforeSolving`. |
+| P3 Question bank | ✅ done | All 20 papers imported: 1,335 questions in 1,411 exact snapshots (47 MB), with keys and topic tags. One general importer (`pipeline/import_paper.py`) handles four layouts, configured per year: text-layer "Q.n" columns, "Question Number" header lines (2015, 2017), scanned pages without OCR, and 2021's one-table-per-question scan. Common Data / Linked Answer paragraphs (2007–2013) are attached to every group member. Every crop was reviewed by eye against the source pages in two rounds. The first round found real defects, all fixed in the importer rather than by hand: watermarks pulling crops into the next question (2014, 2024), stem images dropped (2015) or sorted into the previous question (2020), misplaced label masks (2021), split Common Data paragraphs and a shifted page (2007–2010), and cut table borders, captions and answer blanks. The second round found no blockers; its few remaining edge cuts on skewed scans (2008 Q2, Q74; 2010 Q31) and some cosmetic extras were corrected with 17 reviewed per-question edge settings (`adjust` in the year's config), each checked against the source page. `npm test` now checks every year for crops that show another question's label or overlap a neighbouring question. |
+| P4 Modes and results | ✅ done | Setup panel for topic, year + topic and full-pattern tests, with live counts of matching questions per topic (from a light catalog in `index.json`). Practice tests show each question's source paper and number, and their instructions list the marking of every year involved. Results dashboard: marks, score, accuracy and time; notes on non-evaluated, linked and marks-to-all questions; section-, topic- and year-wise tables; strongest and weakest topics (3+ evaluated questions); a filterable question review with the snapshot, your answer, the official key and its source. History page with a score-over-time chart, export and import of results as JSON (checked against a schema). 19 new unit tests, including checks on the real bank. Clicked through in the browser at desktop and phone width. |
+| P5 Solutions | ✅ done | All 1,335 questions. 2007–2025 were solved by agents working from the snapshots alone, with no access to the key (`pipeline/solve/BRIEF.md`). Every number was re-computed by a script (`pipeline/solution-checks/`), and every answer was compared with the key by script. A second pass (`REVIEW.md`) covered every disagreement, marks-to-all, missing key, two-reading or low-confidence answer, plus a 10% sample of agreements; reviewers also checked the scanned keys against the key PDFs and found no transcription errors. Result: 1,271 agree, 28 disagree, 10 two readings, 13 marks to all, 13 no usable key (`docs/key-checks.md`). Two statutory figures were checked by the maintainer: CMR 2017 reg. 143(2) for 2019 Q11, confirmed. The other, 2024 Q15, could not be checked and is attributed to the key. Solution view in the results review and on the new `/bank` page (Markdown + KaTeX rendered at build time). |
+| P5b Review and text | ✅ done | Text versions from the PDF text layer for the born-digital papers (699 questions, unverified; scanned papers still need transcription). Search in `/bank`. `/review` tool for a subject expert (topics, solutions, text, notes) with export, and `npm run review:apply` to apply decisions to the data with a review log. No expert review has been done yet. |
 | D1 brochures | ✅ applied 2026-12-04 (your approval) | 2015–2017 and 2019–2026 are now `brochure-confirmed`: 180 min, ⅓/⅔ for MCQ, 0 for NAT and MSQ, no MSQ partial credit. Each rule cites the brochure URL, archive copy, page and verbatim quote; `pipeline/apply_brochure_rules.py` reproduces it. **2017:** the brochure's ⅓/⅔ replace the printed −0.33/−0.66, which are kept in a note. **2018:** brochure lost, so it stays on the labelled 2027-reference fallback. Not stated in any brochure, so still the reference fallback for every year: whether answered-and-marked questions are evaluated, and the submit lock. |
 
-**Bank size:** 2026 snapshots take 6.0 MB as lossless WebP. Twenty years would be roughly 100–120 MB in git. That is acceptable for GitHub and Vercel, but Phase 3 will confirm the total before committing all years.
+**Bank size:** all 20 years take 47 MB of snapshots.
+- **Encoding:** born-digital papers are lossless WebP. Scanned or raster papers (2007–2010, 2015, 2017, 2019–2021) are WebP at quality 92, because their pixels are already JPEG-compressed in the source PDF.
+- **Hosting:** this size is fine for GitHub and Vercel. The snapshots are static files, so no image processing happens at request time.
 
 **Navigation behaviours still to confirm on the reference (Phase 2).** They are configurable in `NavConfig` and currently set to the defaults below:
 1. Does Clear Response remove the saved answer immediately? (default: yes)
@@ -124,7 +129,7 @@ data/                         ← the question bank (reviewed via git)
 public/bank/MN<year>/         question snapshots + figure crops (WebP)
 src/
   domain/                     pure TypeScript, no React: scoring, rules, test builder, attempt state machine, timer, calculator engine
-  app/                        Next.js routes: / (setup) · /exam/[id] · /result/[id] · /bank · /review
+  app/                        Next.js routes: / (setup) · /exam?id= · /result?id= · /history · later /bank · /review
   components/cbt/             faithful clone of the reference screens
   components/results/         dashboard
 scripts/validate.ts           all data checks (also run in CI and before each build)
@@ -216,10 +221,12 @@ Every question has an **exact snapshot** cropped from its official PDF: stem, op
 3. **Year + topic:** both filters together.
 4. **Full pattern test:** 65 questions in the reference's **GATE 2027 pattern** (GA 5+5, MN 25+30, 180 min, 2027 marking), sampled from the whole bank. It is labelled "**Pattern-based practice paper — not an official paper**".
    - Excluded: questions with marks to all, missing keys or mismatched keys.
-   - Linked and common-data pairs are kept together.
+   - Common Data sets are kept together. Linked Answer pairs are left out, because the GATE 2027 pattern has none.
    - Questions out of the 2027 syllabus are excluded by default.
 
 **Duration for modes 2–3:** there is no official rule for custom tests. The default is pro-rata, 180 min × marks ÷ 100, and it is clearly labelled as custom. You can change it.
+
+**What topic tests draw from (modes 2–3):** only questions with a usable official key. Blank or mismatched keys cannot be scored, and a marks-to-all question gives full marks to everyone, so all three are left out. Common Data and Linked Answer sets always come whole, and a set is left out if any member has an unusable key. Out-of-syllabus questions appear only if you choose that bucket.
 
 **Scoring for modes 2–4:** each question can be scored by **its own year's rules** or by the **2027 reference rules**. The results page shows which was used.
 

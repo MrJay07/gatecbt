@@ -1,0 +1,10 @@
+# GATE 2021 MN Q23 - BEES: EIU = PIU x EQ
+PIU = 52
+eq_before, eq_after = 0.8, 0.6
+eiu_before = PIU * eq_before
+eiu_after = PIU * eq_after
+print("EIU before =", round(eiu_before, 4))
+print("EIU after  =", round(eiu_after, 4))
+print("difference (before - after) = %.2f" % (eiu_before - eiu_after))
+print("signed change (after - before) = %.2f" % (eiu_after - eiu_before))
+print("mistake: EQ change only = %.2f" % (eq_before - eq_after))

@@ -1,0 +1,30 @@
+{
+  "year": 2023,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2023.pdf",
+  "keyPdf": "sources/pdf/keys/MN2023ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 2,
+    "sectionCol": 3,
+    "keyCol": 4,
+    "keyEnd": -1
+  },
+  "dpi": 200,
+  "pages": [
+    1,
+    34
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      74,
+      106
+    ]
+  },
+  "cropX": [
+    73.5,
+    524
+  ],
+  "pad": 3,
+  "rowRules": true
+}

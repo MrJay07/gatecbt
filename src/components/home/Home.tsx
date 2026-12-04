@@ -4,36 +4,20 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { use, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { browser } from "react-dom";
-import { createAttempt } from "@/domain/attempt";
-import { buildYearTest } from "@/domain/testBuilder";
-import {
-  attemptsSnapshot,
-  deleteAttempt,
-  getCandidateName,
-  newAttemptId,
-  parseAttempts,
-  saveAttempt,
-  setCandidateName,
-  subscribeAttempts,
-} from "@/lib/attemptStore";
+import type { QuestionType } from "@/domain/schema";
+import { buildYearTest, type TestDefinition } from "@/domain/testBuilder";
+import { attemptsSnapshot, deleteAttempt, getCandidateName, parseAttempts, setCandidateName, storeNewAttempt, subscribeAttempts } from "@/lib/attemptStore";
 import { type BankIndex, loadIndex, loadYear } from "@/lib/bank";
+import { PracticeSetup } from "./PracticeSetup";
 
 /** Build a full-paper test for one year and store a fresh attempt for it. Returns the attempt id. */
 async function createYearAttempt(year: number, allowEarlySubmit: boolean): Promise<string> {
   const b = await loadYear(year);
   const test = buildYearTest(b.paper, b.rules, b.reference, { allowEarlySubmit });
-  const id = newAttemptId();
-  const state = createAttempt({
-    id,
-    testId: test.id,
-    sections: test.sections,
-    types: Object.fromEntries(b.paper.questions.map((q) => [q.id, q.type])),
-    durationMinutes: test.durationMinutes,
-    submitLocked: test.submitLocked,
-  });
-  saveAttempt({ version: 1, id, createdAt: Date.now(), candidateName: getCandidateName(), years: [year], test, uiPhase: "login", state });
-  return id;
+  return storeNewAttempt(test, Object.fromEntries(b.paper.questions.map((q) => [q.id, q.type])));
 }
+
+const RECENT = 5;
 
 export default function Home() {
   use(browser("Attempts and your name are stored in this browser."));
@@ -43,7 +27,7 @@ export default function Home() {
   const attemptsRaw = useSyncExternalStore(subscribeAttempts, attemptsSnapshot, () => "[]");
   const attempts = useMemo(() => parseAttempts(attemptsRaw), [attemptsRaw]);
   const [earlySubmit, setEarlySubmit] = useState(false);
-  const [busy, setBusy] = useState<number | null>(null);
+  const [busy, setBusy] = useState<number | "practice" | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
@@ -67,11 +51,24 @@ export default function Home() {
     }
   }
 
+  function startPractice(test: TestDefinition, types: Record<string, QuestionType>) {
+    setBusy("practice");
+    setError(null);
+    try {
+      setCandidateName(name);
+      const id = storeNewAttempt(test, types);
+      router.push(`/exam?id=${encodeURIComponent(id)}`);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : String(e));
+    }
+    setBusy(null);
+  }
+
   const inProgress = attempts.filter((a) => a.phase !== "submitted");
   const done = attempts.filter((a) => a.phase === "submitted");
 
   return (
-    <main className="mx-auto max-w-4xl px-5 py-8 text-[14px] text-gray-900">
+    <main className="mx-auto w-full max-w-4xl px-5 py-8 text-[14px] text-gray-900">
       <h1 className="text-2xl font-bold text-[#8c1d18]">GATE Mining Engineering (MN) — Practice CBT</h1>
       <p className="mt-1 text-gray-600">
         Unofficial practice tests in the GATE computer-based-test format, built from the official question papers and answer keys (2007–2026).
@@ -91,7 +88,8 @@ export default function Home() {
         <label className="mt-3 flex items-start gap-2 text-[13px]">
           <input type="checkbox" className="mt-1" checked={earlySubmit} onChange={(e) => setEarlySubmit(e.target.checked)} />
           <span>
-            Allow submitting before the time ends. <span className="text-gray-500">Off by default: like the official CBT, Submit stays locked until the timer reaches zero.</span>
+            Allow submitting full papers and full pattern tests before the time ends.{" "}
+            <span className="text-gray-500">Off by default: like the official CBT, Submit stays locked until the timer reaches zero. Topic tests can always be submitted early.</span>
           </span>
         </label>
       </section>
@@ -131,7 +129,8 @@ export default function Home() {
         {!index ? (
           <p className="mt-2 text-gray-500">Loading the list of papers…</p>
         ) : (
-          <table className="mt-2 w-full border-collapse text-[13px]">
+          <div className="mt-2 overflow-x-auto">
+          <table className="w-full border-collapse text-[13px]">
             <thead>
               <tr className="bg-gray-100 text-left">
                 <th className="border px-2 py-1">Year</th>
@@ -171,15 +170,39 @@ export default function Home() {
               ))}
             </tbody>
           </table>
+          </div>
         )}
-        <p className="mt-2 text-[12px] text-gray-500">Topic-wise, year + topic and full-pattern practice tests arrive in Phase 4.</p>
       </section>
 
-      {done.length ? (
-        <section className="mt-6">
+      <section className="mt-8">
+        <h2 className="text-lg font-bold">Practice tests (topic-wise, year + topic, full pattern)</h2>
+        {index ? (
+          <PracticeSetup index={index} allowEarlySubmit={earlySubmit} busy={busy === "practice"} onStart={startPractice} />
+        ) : (
+          <p className="mt-2 text-gray-500">Loading the question bank…</p>
+        )}
+      </section>
+
+      <section className="mt-8 rounded border border-gray-200 px-4 py-3">
+        <h2 className="text-lg font-bold">Question bank</h2>
+        <p className="text-gray-600">
+          Read any past question with its official key and worked solution, by year or by topic, with no timer.{" "}
+          <Link className="font-semibold text-[#147eb3] hover:underline" href="/bank">
+            Browse the question bank →
+          </Link>
+        </p>
+      </section>
+
+      <section className="mt-8">
+        <div className="flex flex-wrap items-baseline justify-between gap-2">
           <h2 className="text-lg font-bold">Your results (stored on this device)</h2>
+          <Link className="font-semibold text-[#147eb3] hover:underline" href="/history">
+            All results, progress chart, export and import →
+          </Link>
+        </div>
+        {done.length ? (
           <ul className="mt-2 divide-y rounded border border-gray-200">
-            {done.map((a) => (
+            {done.slice(0, RECENT).map((a) => (
               <li key={a.id} className="flex items-center justify-between px-4 py-2">
                 <span>
                   {a.title} <span className="text-gray-500">· {new Date(a.createdAt).toLocaleString()}</span>
@@ -190,8 +213,18 @@ export default function Home() {
               </li>
             ))}
           </ul>
-        </section>
-      ) : null}
+        ) : (
+          <p className="mt-2 text-gray-500">No finished tests yet.</p>
+        )}
+      </section>
+
+      <p className="mt-10 border-t border-gray-200 pt-3 text-[12px] text-gray-500">
+        Worked solutions are unofficial (AI-prepared) and the official keys decide every score.{" "}
+        <Link className="text-[#147eb3] hover:underline" href="/review">
+          Subject experts: review topics, solutions and question text
+        </Link>
+        .
+      </p>
     </main>
   );
 }

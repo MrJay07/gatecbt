@@ -1,0 +1,15 @@
+# GATE 2008 MN Q77: factor of safety of the planar slide (uses W and driving force from Q76)
+import math
+H, psi_f, psi_p, gamma, c, phi = 25.0, 45.0, 35.0, 24.5, 20.0, 30.0  # c in kPa
+cot = lambda d: 1 / math.tan(math.radians(d))
+W = 0.5 * gamma * H**2 * (cot(psi_p) - cot(psi_f))
+A = H / math.sin(math.radians(psi_p))
+D = W * math.sin(math.radians(psi_p))
+N = W * math.cos(math.radians(psi_p))
+R = c * A + N * math.tan(math.radians(phi))
+print(f"W = {W:.1f} kN/m; plane length A = {A:.3f} m")
+print(f"cA = {c*A:.1f} kN; N tan30 = {N*math.tan(math.radians(phi)):.1f} kN; resisting = {R:.1f} kN")
+print(f"driving = {D:.1f} kN; FoS = {R/D:.3f}")
+print(f"(with driving taken as 1870 kN: FoS = {R/1870:.3f})")
+print(f"(ignoring cohesion: FoS = {N*math.tan(math.radians(phi))/D:.3f})")
+print(f"(c taken as 0.02 kPa by unit slip: FoS = {(0.02*A + N*math.tan(math.radians(phi)))/D:.3f})")

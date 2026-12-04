@@ -94,6 +94,8 @@ export const Img = z.object({
   sha256: z.string().regex(/^[0-9a-f]{64}$/),
   width: z.number().int().positive().optional(),
   height: z.number().int().positive().optional(),
+  /** "webp-lossless" for born-digital pages; "webp-q92" where the source page is itself a compressed raster/scan. */
+  encoding: z.string().optional(),
   /** Areas painted white in the snapshot (only the paper's own "Q.n" label), recorded for transparency. */
   masked: z.array(z.object({ bbox: z.tuple([z.number(), z.number(), z.number(), z.number()]), reason: z.string() })).optional(),
 });

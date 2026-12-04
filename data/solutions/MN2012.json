@@ -1,0 +1,2662 @@
+{
+ "year": 2012,
+ "paper": "MN",
+ "label": "Worked solution — unofficial (AI-prepared)",
+ "solutions": [
+  {
+   "questionId": "MN2012-MN-Q1",
+   "year": 2012,
+   "paperQno": 1,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Pull (tension) correction: a tape pulled harder than its standard tension stretches by $(P-P_0)L/(AE)$.",
+   "steps": "**Pull correction**\n$$C_p = \\frac{(P-P_0)\\,L}{A\\,E}$$\n\n**Data:** measured length $L = 81.15$ m, standard pull $P_0 = 5.45$ N, applied pull $P = 9.09$ N, $A = 5\\times10^{-6}$ m², $E = 200$ GPa.\n\n**Working**\n- Axial stiffness: $AE = 5\\times10^{-6}\\times200\\times10^{9} = 1.0\\times10^{6}$ N.\n- Excess pull: $P-P_0 = 9.09-5.45 = 3.64$ N.\n- Correction: $C_p = \\dfrac{3.64\\times81.15}{1.0\\times10^{6}} = 2.954\\times10^{-4}\\ \\text{m} = 0.295\\ \\text{mm}$.\n\n**Check:** the 30 m tape length does not change the result. Per tape length the correction is $3.64\\times30/10^6 = 0.1092$ mm, and $81.15/30 = 2.705$ tape lengths give $0.1092\\times2.705 = 0.295$ mm.\n\n**Sign:** the tape was over-pulled, so it stretched and read short. The correction is added to the measured length.\n\n**Units:** the error is $2.95\\times10^{-4}$ m, that is 0.295 mm. The printed options carry the digits 0.295 without the factor $10^{-3}$, so the unit \"m\" in the stem should read \"mm\". Option (B) is the intended answer.\n\n**Answer: (B) 0.295** (the error is 0.295 mm, i.e. $2.95\\times10^{-4}$ m)",
+   "optionAnalysis": {
+    "A": "0.148 is half the correct value; the pull correction has no factor of 1/2.",
+    "B": "Correct digits: $(P-P_0)L/(AE) = 2.95\\times10^{-4}$ m = 0.295 mm.",
+    "C": "1.82 is $(P-P_0)/2$ in newtons, not a length.",
+    "D": "3.64 is the excess pull $P-P_0$ in newtons, not a length."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Tape corrections",
+    "Pull correction",
+    "Axial elastic extension"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q1_MN_pull_correction.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q2",
+   "year": 2012,
+   "paperQno": 2,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "The coefficient of variation is the standard deviation divided by the mean: a dimensionless measure of relative spread.",
+   "steps": "**Definition**\n$$CV = \\frac{\\sigma}{\\mu}\\qquad(\\text{often quoted as a percentage, } 100\\,\\sigma/\\mu)$$\n\n**Why this ratio.** The standard deviation and the mean have the same unit, so their ratio has no unit. That lets us compare the spread of datasets with different means or units, for example the variability of grades in two ore bodies.\n\nVariance has the square of the data unit, so a ratio of mean and variance is not dimensionless and is not used as the coefficient of variation.\n\n**Answer: (C) standard deviation / mean**",
+   "optionAnalysis": {
+    "A": "Mean / standard deviation is the reciprocal of CV (a signal-to-noise ratio).",
+    "B": "Mean / variance has units of 1/(data unit) and is not a standard measure of relative spread.",
+    "C": "Correct: $CV = \\sigma/\\mu$.",
+    "D": "Variance / mean is the index of dispersion, not the coefficient of variation."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Coefficient of variation",
+    "Descriptive statistics"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q3",
+   "year": 2012,
+   "paperQno": 3,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "For $0\\le x\\le\\pi$, $\\sin^{-1}(\\cos x)=\\pi/2-x$, which turns the integrand into a straight line.",
+   "steps": "**Simplify the integrand.** Since $\\cos x = \\sin(\\pi/2 - x)$, and for $0\\le x\\le1$ the angle $\\pi/2-x$ lies between 0.571 and 1.571 rad, which is inside the principal range $[-\\pi/2,\\ \\pi/2]$ of $\\sin^{-1}$:\n$$\\sin^{-1}(\\cos x) = \\frac{\\pi}{2} - x$$\n\n**Integrate**\n$$\\int_0^1\\left(\\frac{\\pi}{2}-x\\right)dx = \\frac{\\pi}{2} - \\frac12 = \\frac{\\pi-1}{2} = 1.0708$$\n\n**Check:** a midpoint-rule integration with 200 000 strips gives 1.070796. Also, the integrand never exceeds $\\pi/2$ on $[0,1]$, so the integral must be below 1.571. Only (A) satisfies this.\n\n**Answer: (A) $(\\pi-1)/2$**",
+   "optionAnalysis": {
+    "A": "Correct: $\\pi/2 - 1/2 = 1.0708$.",
+    "B": "$(\\pi+1)/2 = 2.07$ adds $\\int_0^1 x\\,dx$ instead of subtracting it; it also exceeds the bound $\\pi/2$.",
+    "C": "$(2\\pi+1)/2 = 3.64$ is more than twice the largest possible value ($\\pi/2$ times a unit interval).",
+    "D": "$(2\\pi-1)/2 = 2.64$ follows from wrongly taking $\\sin^{-1}(\\cos x) = \\pi - x$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Inverse trigonometric functions",
+    "Definite integrals"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q3_MN_integral_asin_cos.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q4",
+   "year": 2012,
+   "paperQno": 4,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Numerical Methods"
+   },
+   "concept": "Linear Lagrange interpolation through two points is the straight line joining them.",
+   "steps": "**Lagrange linear polynomial**\n$$P_1(x) = f(x_0)\\,\\frac{x-x_1}{x_0-x_1} + f(x_1)\\,\\frac{x-x_0}{x_1-x_0}$$\nwith $x_0 = 1$, $f(x_0) = 0.841$, $x_1 = 3$, $f(x_1) = 0.141$.\n\n**Working**\n$$P_1(x) = 0.841\\,\\frac{x-3}{-2} + 0.141\\,\\frac{x-1}{2} = (-0.4205x + 1.2615) + (0.0705x - 0.0705)$$\n$$P_1(x) = -0.35x + 1.191$$\n\n**Check:** $P_1(1) = 0.841$ and $P_1(3) = 0.141$, so the line passes through both end points.\n\n**Answer: (A) $-0.35x + 1.19$**",
+   "optionAnalysis": {
+    "A": "Correct: slope $(0.141-0.841)/2 = -0.35$, intercept $0.841+0.35 = 1.191$.",
+    "B": "Gives 8.87 at $x=1$ and 2.77 at $x=3$; it passes through neither end point.",
+    "C": "Gives 84.1 and 14.1: the correct values multiplied by 100 (decimal point misplaced).",
+    "D": "Gives 178.69 and 97.69; it passes through neither end point."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Lagrange interpolation",
+    "Linear interpolation"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q4_MN_lagrange_linear.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q5",
+   "year": 2012,
+   "paperQno": 5,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "For an isotropic elastic rock, $E = 2G(1+\\nu) = 3K(1-2\\nu)$, so Poisson's ratio fixes the ratios of E, G and K.",
+   "steps": "**Relations between the elastic constants**\n$$G = \\frac{E}{2(1+\\nu)},\\qquad K = \\frac{E}{3(1-2\\nu)}$$\n\n**With $\\nu = 0.25$**\n- $G = \\dfrac{E}{2\\times1.25} = 0.4\\,E$\n- $K = \\dfrac{E}{3\\times0.5} = 0.667\\,E$\n\nSo $E : K : G = 1 : 0.667 : 0.4$, that is $E > K > G$.\n\n**General rule:** $K > G$ whenever $\\nu > 0.125$, and $K = E$ only when $\\nu = 1/3$. For $\\nu = 0.25$ both conditions put K between E and G.\n\n**Answer: (D) E > K > G**",
+   "optionAnalysis": {
+    "A": "All three equal is impossible: $E = K$ needs $\\nu = 1/3$, and $E = G$ needs $\\nu = -0.5$.",
+    "B": "G exceeds K only when $\\nu < 0.125$; here $G = 0.4E < K = 0.667E$.",
+    "C": "$E = G$ would need $\\nu = -0.5$; here $G = 0.4E$.",
+    "D": "Correct: $E = 1$, $K = 0.667$, $G = 0.4$ (in units of E)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Elastic constants",
+    "Poisson's ratio",
+    "Bulk and shear modulus"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q5_MN_elastic_constants.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q6",
+   "year": 2012,
+   "paperQno": 6,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Differential Equations"
+   },
+   "concept": "Form the differential equation by differentiating the solution twice and eliminating the two arbitrary constants.",
+   "steps": "**Differentiate**\n- $y = \\dfrac{A}{x} + B$\n- $y' = -\\dfrac{A}{x^2}$, so $A = -x^2 y'$\n- $y'' = \\dfrac{2A}{x^3}$\n\n**Eliminate A**\n$$y'' = \\frac{2(-x^2y')}{x^3} = -\\frac{2}{x}\\,y'\\quad\\Rightarrow\\quad \\frac{d^2y}{dx^2} + \\frac{2}{x}\\frac{dy}{dx} = 0$$\nB vanished on the first differentiation, so both constants are gone.\n\n**Check:** with $A = 3.7$ and $B = -1.2$, finite differences give $y'' + 2y'/x \\approx 10^{-7}$ (zero to rounding) at $x = 0.5,\\ 1,\\ 2.5$.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "$d^2y/(dy\\,dx)$ is not a valid derivative; the first term has no meaning.",
+    "B": "Correct: $y'' = 2A/x^3$ and $2y'/x = -2A/x^3$ cancel.",
+    "C": "Squaring $y''$ makes the equation second degree, and it is not satisfied (it gives 47.36 at $x = 1$ with $A = 3.7$).",
+    "D": "Contains the meaningless term $d^2y/(dy\\,dx)$, and $y'' + y'$ alone is not zero for $y = A/x + B$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Formation of differential equations",
+    "Elimination of arbitrary constants"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q6_MN_ode_check.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q7",
+   "year": 2012,
+   "paperQno": 7,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Stresses on an inclined plane under uniaxial load: $\\sigma_n = \\sigma_1\\cos^2\\theta$, $\\tau = \\sigma_1\\sin\\theta\\cos\\theta$, where θ is the angle between the plane's normal and the load axis.",
+   "steps": "**Geometry.** The fracture plane makes 45° with the axial direction, so its normal also makes $\\theta = 45^\\circ$ with the load axis.\n\n**Stresses on the plane** ($\\sigma_1 = 50$ MPa, $\\sigma_3 = 0$)\n$$\\sigma_n = \\sigma_1\\cos^2\\theta = 50\\times0.5 = 25\\ \\text{MPa}$$\n$$\\tau = \\sigma_1\\sin\\theta\\cos\\theta = 50\\times0.5 = 25\\ \\text{MPa}$$\n\n**Check with Mohr's circle:** centre 25 MPa, radius 25 MPa. A plane at $\\theta = 45^\\circ$ is at $2\\theta = 90^\\circ$ on the circle, the top point (25, 25). This is also the plane of maximum shear stress, $\\sigma_1/2$.\n\n**Answer: (D) 25, 25**",
+   "optionAnalysis": {
+    "A": "The full 50 MPa acts only as normal stress on the plane perpendicular to the axis, where the shear is zero.",
+    "B": "The normal stress is zero only on a plane parallel to the axis, and the shear stress can never exceed $\\sigma_1/2 = 25$ MPa.",
+    "C": "(50, 0) is the plane perpendicular to the load axis ($\\theta = 0$), not the 45° plane.",
+    "D": "Correct: $\\sigma_n = \\tau = \\sigma_1/2 = 25$ MPa."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Stress transformation",
+    "Mohr's circle",
+    "Uniaxial compression"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q7_MN_stresses_45deg_plane.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q8",
+   "year": 2012,
+   "paperQno": 8,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "A cantilever under a uniformly distributed load deflects most at the free end: $\\delta_{max} = wL^4/(8EI)$.",
+   "steps": "**Data:** $w = 20$ kN/m, $L = 15$ m, $E = 1.0$ GPa, square section $b = h = 2$ m, fixed at A, free at B.\n\n**Second moment of area**\n$$I = \\frac{bh^3}{12} = \\frac{2\\times2^3}{12} = 1.333\\ \\text{m}^4$$\n\n**Tip deflection**\n$$\\delta_B = \\frac{wL^4}{8EI} = \\frac{20\\times10^3\\times15^4}{8\\times1.0\\times10^9\\times1.333} = \\frac{1.0125\\times10^9}{1.0667\\times10^{10}} = 0.0949\\ \\text{m}$$\n\nThis value is not among the options.\n\n**What the options are built on.** Take $I = h^3/12 = 0.667$ m⁴ (that is, b taken as 1 m). Then the standard formulas give three of the printed values exactly:\n- cantilever, $wL^4/(8EI) = 0.190$ m, option (D);\n- simply supported, $5wL^4/(384EI) = 0.020$ m, option (B);\n- fixed at both ends, $wL^4/(384EI) = 0.004$ m, option (A).\n\nSo the paper used half the true I. On the paper's own basis the cantilever answer is (D). Option (C), 0.071 m, matches no standard case.\n\n**Answer: (D) 0.190** (for the stated 2 m × 2 m section the tip deflection is 0.095 m)",
+   "optionAnalysis": {
+    "A": "0.004 m is $wL^4/(384EI)$, the fixed-fixed beam formula (with I = 0.667 m⁴); wrong support condition.",
+    "B": "0.020 m is $5wL^4/(384EI)$, the simply supported beam formula (with I = 0.667 m⁴); wrong support condition.",
+    "C": "0.071 m matches no standard case; the correct value for the stated section is 0.095 m.",
+    "D": "Intended answer: the cantilever formula $wL^4/(8EI)$ with I = 0.667 m⁴. With $I = bh^3/12 = 1.333$ m⁴ it would be 0.095 m."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Cantilever deflection",
+    "Uniformly distributed load",
+    "Second moment of area"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "For the stated 2 m × 2 m section, $I = bh^3/12 = 1.333$ m⁴ and the tip deflection is $wL^4/(8EI) = 0.095$ m, which no option gives. Options (A), (B) and (D) are exactly the fixed–fixed, simply supported and cantilever deflections for $I = 0.667$ m⁴, half the true value, so the options appear to have been computed with the wrong second moment of area. On that basis (D) 0.190 m is the intended cantilever answer.",
+   "verification": {
+    "numericScript": true,
+    "script": "q8_MN_cantilever_udl.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q9",
+   "year": 2012,
+   "paperQno": 9,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Sound pressure level $L_p = 20\\log_{10}(p/p_0)$, so a 20 dB difference means a sound pressure ratio of 10.",
+   "steps": "**Sound pressure level**\n$$L_p = 20\\log_{10}\\frac{p}{p_0}\\quad\\Rightarrow\\quad L_1 - L_2 = 20\\log_{10}\\frac{p_1}{p_2}$$\n\n**Working**\n$$\\frac{p_{dozer}}{p_{drill}} = 10^{(80-60)/20} = 10^{1} = 10$$\n\n**Do not confuse with intensity.** Sound intensity (power) is proportional to $p^2$, so its ratio is $10^{20/10} = 100$. The question asks about sound pressure.\n\n**Answer: (A) 10**",
+   "optionAnalysis": {
+    "A": "Correct: $10^{20/20} = 10$.",
+    "B": "20 is the difference in decibels, not a ratio of pressures.",
+    "C": "100 is the ratio of sound intensities (or powers), which vary as $p^2$.",
+    "D": "200 has no basis in the decibel scale."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sound pressure level",
+    "Decibel scale",
+    "Noise"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q9_MN_spl_ratio.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q10",
+   "year": 2012,
+   "paperQno": 10,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "The Indian Electricity Rules 1956 (chapter on mines) limit the length of flexible trailing cables; for an electric shovel the limit is 300 m.",
+   "steps": "**Rule.** The Indian Electricity Rules 1956 contain additional precautions for mines and oil-fields, including rules on flexible cables. A flexible (trailing) cable is the part of the supply most exposed to damage, so its length is limited. Electric shovels in opencast mines move over a large working area, and the Rules allow them a trailing cable of up to **300 m**.\n\nThese provisions now sit in the CEA (Measures relating to Safety and Electric Supply) Regulations, which replaced the 1956 Rules.\n\n**Answer: (C) 300**",
+   "optionAnalysis": {
+    "A": "100 m is too short for a shovel; the Rules allow shovels a longer trailing cable.",
+    "B": "200 m is not the prescribed limit.",
+    "C": "Correct: a flexible cable used with an electric shovel may be up to 300 m long.",
+    "D": "500 m exceeds the prescribed limit."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Indian Electricity Rules 1956",
+    "Flexible trailing cables",
+    "Electric rope shovel"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q11",
+   "year": 2012,
+   "paperQno": 11,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Metal-mine (hard rock) development headings are driven by drilling and blasting; a dint header is a coal-mine machine for floor dinting, not a drivage machine.",
+   "steps": "**What each machine does**\n- **Drill jumbo:** a multi-boom hydraulic drilling rig. It is the standard machine for drill-and-blast development headings in metal mines.\n- **Jack hammer:** a hand-held pneumatic rock drill, used for small headings, raises and winzes in hard rock.\n- **Road header:** a boom-type cutting machine. It is mainly used in coal and in soft to medium-strength rock, but heavy road headers are used for development in some metal mines.\n- **Dint header:** a light boom cutter used to remove floor heave (dinting) and to maintain roadways in coal mines. It is not a drivage machine and has no role in metal-mine development.\n\n\"Hard rock mining\" is the usual name for metal (non-coal) mining. The machine that is not used for drivage there is the dint header.\n\n**Answer: (D) dint header**",
+   "optionAnalysis": {
+    "A": "Road headers are used for development in coal and soft rock and, in heavy versions, in some metal mines.",
+    "B": "The drill jumbo is the standard machine for drill-and-blast drivage in metal mines.",
+    "C": "Jack hammers are used for small drill-and-blast headings, raises and winzes in hard rock.",
+    "D": "Correct: a dint header is a coal-mine floor-dinting and road-maintenance machine, not a drivage machine for metal mines."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Underground drivage",
+    "Drill jumbo",
+    "Road header",
+    "Floor dinting"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q12",
+   "year": 2012,
+   "paperQno": 12,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "A point-anchored bolt grips the rock only at the far end of the hole and is tensioned against a face plate; the mechanical expansion-shell bolt is the classic example.",
+   "steps": "**Types of anchorage**\n- **Point (end) anchorage:** the bolt grips the rock only at the top of the hole. It is then tensioned against a bearing plate, which clamps the strata together. The **expansion shell bolt** works this way: turning the bolt pulls a wedge (cone) into a split shell, which expands against the hole wall.\n- **Full-column anchorage:** cement or resin grout bonds the bolt to the rock along its whole length.\n- **Friction anchorage:** split set and Swellex bolts press against the hole wall along their full length, by spring action (split set) or by inflating a folded tube with high-pressure water (Swellex).\n\n**Answer: (A) expansion shell bolt**",
+   "optionAnalysis": {
+    "A": "Correct: the expansion shell anchors only at the top of the hole.",
+    "B": "A full-column grouted bolt is bonded along its entire length.",
+    "C": "A split set is a friction bolt that grips along its full length.",
+    "D": "A Swellex bolt is an inflatable friction bolt that grips along its full length."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Roof bolting",
+    "Point anchorage",
+    "Rock bolt types"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q13",
+   "year": 2012,
+   "paperQno": 13,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Placers are loose alluvial deposits of heavy minerals; the valuable mineral is recovered by gravity in sluices fitted with riffles.",
+   "steps": "**Placer deposits** are loose sands and gravels that contain heavy minerals such as gold, cassiterite, ilmenite and monazite. They are dug by hand, by hydraulic monitors or by dredges. No drilling and blasting is needed.\n\n**Recovery.** The gravel is washed through a sluice or **riffle box**: a trough with cross-bars (riffles) on the floor. Water carries the light sand away, and the heavy mineral settles behind the riffles.\n\n**Answer: (D) riffle box**",
+   "optionAnalysis": {
+    "A": "An auger is used for auger (highwall) mining of coal and for shallow soil sampling, not for mining placers.",
+    "B": "A wagon drill drills blast holes in hard rock benches; placers are loose and need no blasting.",
+    "C": "A rope (wire) saw cuts blocks of dimension stone such as marble and granite.",
+    "D": "Correct: the riffle box (sluice) recovers heavy minerals from placer gravels by gravity."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Placer mining",
+    "Gravity concentration",
+    "Sluice box"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q14",
+   "year": 2012,
+   "paperQno": 14,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Rim pull is the tractive force at the wheel rims: power delivered to the wheels divided by the travel speed.",
+   "steps": "**Rim pull**\n$$RP = \\frac{\\eta\\,P}{v}$$\n\n**Working**\n- Power at the wheels: $\\eta P = 0.85\\times350 = 297.5$ kW.\n- Speed: $v = 35/3.6 = 9.722$ m/s.\n- Rim pull: $RP = \\dfrac{297.5\\times10^3}{9.722} = 30\\,600\\ \\text{N} = 30.6\\ \\text{kN}$.\n\n**Check (shortcut):** $RP\\ (\\text{kN}) = \\dfrac{3.6\\,\\eta\\,P\\ (\\text{kW})}{v\\ (\\text{km/h})} = \\dfrac{3.6\\times0.85\\times350}{35} = 30.6$ kN.\n\n**Answer: (B) 31**",
+   "optionAnalysis": {
+    "A": "21 kN would need a speed of 51 km/h at the same wheel power.",
+    "B": "Correct: $0.85\\times350\\times10^3/9.722 = 30.6$ kN.",
+    "C": "41 kN is close to 42.4 kN, which comes from dividing by the efficiency; the wheels receive less power than the engine, not more.",
+    "D": "51 kN would need a speed of only 21 km/h at the same wheel power."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Rim pull",
+    "Transmission efficiency",
+    "Haul truck performance"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q14_MN_rimpull.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q15",
+   "year": 2012,
+   "paperQno": 15,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Miner's nystagmus is an occupational eye disease: involuntary oscillation of the eyeballs caused by long work in poor light.",
+   "steps": "**Miner's nystagmus** is an involuntary, rapid oscillation of the eyeballs. The miner sees objects dance, has headaches and giddiness, and finds it hard to fix the eyes. It was common among coal miners who worked for years in the dim light of flame safety lamps.\n\n**Cause and prevention:** poor illumination. Good mine lighting (cap lamps, face lighting) largely eliminated it.\n\n**Answer: (C) eye**",
+   "optionAnalysis": {
+    "A": "The liver (printed 'lever') is not affected by nystagmus.",
+    "B": "Lung diseases of miners are the pneumoconioses, such as coal workers' pneumoconiosis and silicosis.",
+    "C": "Correct: nystagmus is an oscillation of the eyeballs.",
+    "D": "Nystagmus has nothing to do with the stomach."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Miner's nystagmus",
+    "Occupational diseases",
+    "Mine illumination"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q16",
+   "year": 2012,
+   "paperQno": 16,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Longwall needs a flat or gently dipping, thin, uniform, bedded deposit whose roof can be caved; outside coal it has been applied to such bedded deposits.",
+   "steps": "**Where longwall works.** The method needs a tabular deposit that is flat or gently dipping, thin, of uniform thickness and laterally continuous, with a roof that can be caved behind the face supports. Coal seams fit this best.\n\n**Non-coal applications.** Bedded deposits of this kind have also been worked by longwall: potash, trona, thin gold reefs and copper shale abroad. The option pairs pyrite with phosphate, which points to Indian practice: the flat, bedded pyrite deposit at Amjhore (Bihar) and the bedded rock phosphate of the Mussoorie belt, both worked by Pyrites, Phosphates and Chemicals Ltd. Bedded deposits of this kind suit longwall working.\n\n**Other options.** Lead-zinc deposits are usually steep or massive and are mined by open, filled or caving stopes. Indian manganese ore bodies are mostly steep lenses and veins mined by stoping.\n\n**Answer: (D) pyrite and phosphate**",
+   "optionAnalysis": {
+    "A": "Copper ore bodies are usually steep or massive and are worked by stoping or caving; the flat Kupferschiefer copper shale of Germany is the main exception.",
+    "B": "Lead-zinc ore bodies are usually steep or massive and are mined by stoping methods.",
+    "C": "Manganese ore bodies (in India) are mostly steep lenses and veins mined by stoping.",
+    "D": "Intended answer: flat, bedded pyrite and rock-phosphate deposits are the non-coal deposits named here that suit longwall."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Longwall mining",
+    "Bedded deposits",
+    "Non-coal longwall"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q17",
+   "year": 2012,
+   "paperQno": 17,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "GPS has three segments: the space segment (satellites), the control segment (ground stations) and the user segment (receivers).",
+   "steps": "**The three GPS segments**\n- **Space segment:** the constellation of about 24 or more satellites in six orbital planes at about 20 200 km altitude. Each satellite broadcasts its orbit data and precise time signals.\n- **Control segment:** the master control station and monitor stations. They track the satellites, compute their orbits and clock errors, and upload corrections.\n- **User segment:** the receivers. They decode the signals and compute position from the ranges to four or more satellites.\n\n**Answer: (A) space, control and user**",
+   "optionAnalysis": {
+    "A": "Correct: space, control and user segments.",
+    "B": "The signal is what the space segment transmits; it is not a segment.",
+    "C": "Geo-registration (georeferencing) is a mapping and GIS step, not a GPS segment.",
+    "D": "Neither 'signal' nor 'geo-registration' is a GPS segment."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "GPS",
+    "GPS segments"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q18",
+   "year": 2012,
+   "paperQno": 18,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "On a double-ended ranging drum shearer the leading drum is raised to cut the upper coal and the trailing drum is lowered to cut the floor coal; the two drums rotate in opposite senses.",
+   "steps": "**Drum positions.** As the shearer travels along the face:\n- the **leading (front) drum** is ranged up and cuts the upper part of the seam;\n- the **trailing (rear) drum** is ranged down and cuts the bottom coal, leaves a clean floor and loads the coal onto the armoured face conveyor.\n\nAt the end of the run the drums swap positions, so that the new leading drum is up.\n\n**Drum rotation.** The machine must cut and load equally well in both directions, so its two ends are mirror images. The drums carry vanes of opposite hand and rotate in opposite senses. Each drum then throws its coal back onto the conveyor.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "The drums do not rotate in the same sense; the two ends are mirror images, with opposite-hand vanes and opposite rotation.",
+    "B": "Correct: opposite rotation, leading drum up, trailing drum down.",
+    "C": "With the leading drum down, the top coal would be left overhanging and the trailing drum would cut it after it had already been undercut; standard practice is the reverse.",
+    "D": "Both the rotation and the drum positions are wrong."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Double-ended ranging drum shearer",
+    "Longwall face machinery"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q19",
+   "year": 2012,
+   "paperQno": 19,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Traditional mine-gas names: fire damp is methane, white damp is carbon monoxide, black damp is carbon dioxide-rich air, stink damp is hydrogen sulphide.",
+   "steps": "**Mine gases**\n- **P, stink damp:** hydrogen sulphide, $\\text{H}_2\\text{S}$, named for its rotten-egg smell → 2.\n- **Q, white damp:** carbon monoxide, CO, the poisonous gas from fires and explosions → 1.\n- **R, black damp:** air depleted of oxygen and rich in carbon dioxide; principal constituent $\\text{CO}_2$ → 4.\n- **S, fire damp:** methane, $\\text{CH}_4$, the flammable gas from coal seams → 3.\n\n**Answer: (C) P-2, Q-1, R-4, S-3**",
+   "optionAnalysis": {
+    "A": "Matches stink damp with CO, white damp with $\\text{H}_2\\text{S}$, black damp with $\\text{CH}_4$ and fire damp with $\\text{CO}_2$; all four are wrong.",
+    "B": "Every pair is wrong; for example, fire damp is methane, not $\\text{H}_2\\text{S}$.",
+    "C": "Correct: P-2, Q-1, R-4, S-3.",
+    "D": "Swaps black damp ($\\text{CO}_2$) and fire damp ($\\text{CH}_4$)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Mine gases",
+    "Damps"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q20",
+   "year": 2012,
+   "paperQno": 20,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Continuous miners with shuttle cars suit bord-and-pillar development and pillar extraction; longwall extraction uses a shearer or plough with an armoured face conveyor.",
+   "steps": "**Where a continuous miner (CM) and shuttle cars (SC) are used**\n- **Room and pillar (bord and pillar):** development of rooms and pillars. This is the classic CM–SC application.\n- **Rib pillar extraction:** pillars are split and extracted in ribs by a CM, and coal is hauled by shuttle cars.\n- **Wongawilli system:** a pillar extraction system developed in Australia in which a CM cuts fenders, with shuttle cars hauling.\n\n**Longwall.** The coal is cut by a shearer or plough along a long face, loaded onto an armoured face conveyor and protected by powered supports. A CM may drive the gate roads, but it does not work the longwall face.\n\n**Answer: (D) longwall method**",
+   "optionAnalysis": {
+    "A": "Rib pillar extraction is commonly done with a CM and shuttle cars.",
+    "B": "The Wongawilli system was designed around continuous miners and shuttle cars.",
+    "C": "Room and pillar is the main application of the CM and shuttle car.",
+    "D": "Correct: longwall extraction uses a shearer or plough and an armoured face conveyor, not a CM and shuttle cars."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Continuous miner",
+    "Shuttle car",
+    "Wongawilli system",
+    "Longwall mining"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q21",
+   "year": 2012,
+   "paperQno": 21,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Contours are lines of equal elevation; they close on themselves, cross the line of steepest slope at right angles, and their shape shows valleys and ridges.",
+   "steps": "**Properties of contours**\n- A contour joins points of equal **elevation**.\n- Every contour closes on itself, either within the map or beyond its edge.\n- Contours cross the direction of maximum slope at right angles.\n- Their shape shows the relief: V-shapes pointing uphill (upstream) mark a valley, and V- or U-shapes pointing downhill mark a ridge.\n\nOnly statement (C) is true.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Contours do close on themselves, within the map or beyond it.",
+    "B": "Contours are perpendicular to the direction of maximum slope.",
+    "C": "Correct: the shape of the contours shows valleys and ridges.",
+    "D": "Contours join points of equal elevation; declination is a magnetic angle and has nothing to do with contours."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Contours",
+    "Characteristics of contours"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q22",
+   "year": 2012,
+   "paperQno": 22,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "A canister gas mask removes only the gases its chemical layers are built for; nitrous fumes (mainly nitric oxide) pass through it, so breathing apparatus is needed against them.",
+   "steps": "**What the canister holds.** A Dräger-type canister gas mask (printed \"Dragger\") cleans mine air in layers:\n- a dust and smoke filter;\n- a drying agent (fused calcium chloride or silica gel) that absorbs **water vapour**. It protects the hopcalite, which moisture poisons;\n- **hopcalite**, a manganese dioxide and copper oxide catalyst that oxidises **carbon monoxide** to $\\text{CO}_2$;\n- an alkali layer (soda lime or caustic soda) that absorbs **carbon dioxide**, including the $\\text{CO}_2$ formed from CO, and other acid gases.\n\n**What it does not stop.** Freshly formed blasting fumes are mostly nitric oxide (NO), which turns into $\\text{NO}_2$ only slowly in air. NO is not an acid gas, it is poorly adsorbed, and hopcalite does not remove it, so it passes through the canister. Canister masks are therefore not used against nitrous fumes. A self-contained breathing apparatus is needed, as it is in oxygen-deficient air, because a gas mask supplies no oxygen.\n\n**Why not (D).** A filter self-rescuer has only the drying agent and the hopcalite, so it lets $\\text{CO}_2$ through. The question names a gas mask, whose canister also carries the alkali layer that absorbs $\\text{CO}_2$.\n\n**Answer: (B) nitrous fumes**",
+   "optionAnalysis": {
+    "A": "Water vapour is removed by the drying agent, which protects the hopcalite from moisture.",
+    "B": "Correct: nitrous fumes, chiefly nitric oxide, are not retained by the canister; breathing apparatus is needed against them.",
+    "C": "Carbon monoxide is removed by oxidising it to $\\text{CO}_2$ on hopcalite.",
+    "D": "Carbon dioxide is absorbed by the alkali (soda-lime) layer of the gas-mask canister; only a filter self-rescuer, which has no such layer, lets it pass."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Gas mask canister",
+    "Hopcalite",
+    "Nitrous fumes",
+    "Rescue apparatus"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q23",
+   "year": 2012,
+   "paperQno": 23,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "A parallel system fails only if every element fails: $R_s = 1 - \\prod(1-R_i)$.",
+   "steps": "**Parallel reliability**\n$$R_s = 1 - (1-R_A)(1-R_B)(1-R_C)(1-R_D)$$\n\n**Working**\n$$R_s = 1 - (0.20)(0.18)(0.15)(0.10) = 1 - 0.00054 = 0.99946 \\approx 0.999$$\n\n**Check:** a parallel system is always more reliable than its best element (0.90 here). Only (D) exceeds 0.90.\n\n**Answer: (D) 0.999**",
+   "optionAnalysis": {
+    "A": "0.498 is close to the series reliability $0.80\\times0.82\\times0.85\\times0.90 = 0.502$; that is the wrong configuration.",
+    "B": "0.602 is below the best element's 0.90; a parallel system cannot be less reliable than its best element.",
+    "C": "0.750 is also below 0.90, so it cannot be a parallel system's reliability.",
+    "D": "Correct: $1 - 0.00054 = 0.99946$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reliability",
+    "Parallel systems"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q23_MN_parallel_reliability.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q24",
+   "year": 2012,
+   "paperQno": 24,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Cast blasting uses explosive energy to throw a large part of the overburden directly into the spoil area in a controlled way.",
+   "steps": "**Cast blasting** (throw blasting) is used in strip mines. Extra explosive energy, with a suitable delay sequence and burden, throws a large part of the overburden straight into the mined-out pit. This reduces the material the dragline or shovel must rehandle.\n\n**Other terms**\n- **Coyote blasting:** large charges placed in small tunnels (coyote holes) driven into a quarry face, for mass blasting.\n- **Plaster shooting (mudcapping):** a charge laid on the surface of a boulder and covered with mud, for secondary breaking.\n- **Pop shooting (block holing):** a small charge in a short hole drilled into a boulder, also for secondary breaking.\n\n**Answer: (A) cast blasting**",
+   "optionAnalysis": {
+    "A": "Correct: cast blasting throws overburden into the spoil in a controlled way.",
+    "B": "Coyote blasting places large charges in tunnels for mass breakage, not controlled throw.",
+    "C": "Plaster shooting (mudcapping) is secondary breaking of boulders with a surface charge.",
+    "D": "Pop shooting is secondary breaking of boulders with a charge in a short drilled hole."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Cast blasting",
+    "Secondary blasting",
+    "Overburden removal"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q25",
+   "year": 2012,
+   "paperQno": 25,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "In shrinkage stoping the broken ore is left in the stope as a working floor and temporary wall support, and only the swell is drawn off after each blast.",
+   "steps": "**Shrinkage stoping**\n- The ore is mined in horizontal slices from the bottom of the stope upwards (overhand).\n- Broken ore swells by roughly 30–50 %. Only this excess, about a third of each blast, is drawn from the draw points.\n- The rest stays in the stope. It gives the miners a floor to stand on while drilling the back, and it helps hold up the walls.\n- When the stope reaches the top, the stored ore is drawn off.\n\n**Answer: (A) shrinkage stoping**",
+   "optionAnalysis": {
+    "A": "Correct: broken ore is kept in the stope as a platform and wall support.",
+    "B": "Cut and fill uses waste or tailings fill, not broken ore, as the working floor and wall support; the ore is removed after each slice.",
+    "C": "Square-set stoping supports the walls with timber sets, and the ore is removed as it is broken.",
+    "D": "Sublevel stoping is an open stoping method; blasted ore falls to the drawpoints and is removed at once, and the stope stays empty."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Shrinkage stoping",
+    "Stoping methods"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q26",
+   "year": 2012,
+   "paperQno": 26,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "The overall (crude) injury rate is the total number of injuries divided by the total workforce: the population-weighted mean of the age-specific rates.",
+   "steps": "**Crude rate**\n$$\\text{Rate per 1000} = \\frac{\\sum (\\text{rate}_i\\times n_i/1000)}{\\sum n_i}\\times1000$$\n\n**Injuries in each age group**\n\n| Age group | Rate per 1000 | Workers | Injuries |\n|---|---|---|---|\n| 18–32 | 1.8 | 1000 | 1.80 |\n| 33–46 | 2.5 | 500 | 1.25 |\n| 47–60 | 4.5 | 300 | 1.35 |\n| **Total** | | **1800** | **4.40** |\n\n**Working**\n$$\\text{Rate} = \\frac{4.40}{1800}\\times1000 = 2.444\\ \\text{per 1000 persons}$$\n\nThe value 2.44 is printed as option (B).\n\n**Answer: 2.44** (option B)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2.4444,
+    "display": "2.44"
+   },
+   "commonMistakes": [
+    "Taking the simple mean of the three rates, ignoring group sizes: 2.93.",
+    "Adding the three rates: 8.80 (option C).",
+    "Expressing the result per 100 persons instead of per 1000: 0.24 (option A)."
+   ],
+   "concepts": [
+    "Injury rate",
+    "Weighted mean",
+    "Safety statistics"
+   ],
+   "officialKey": "2.3 to 2.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q26_MN_injury_rate.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q27",
+   "year": 2012,
+   "paperQno": 27,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Cutting power equals specific energy (per unit volume) times the volume cut per unit time; electrical input is that divided by motor efficiency.",
+   "steps": "**Volume cut per hour.** The specific energy is per cubic metre, so convert the output to volume. Specific gravity 1.2 means a density of 1.2 t/m³:\n$$V = \\frac{700}{1.2} = 583.33\\ \\text{m}^3/\\text{h}$$\n\n**Cutting power**\n$$P_{cut} = \\frac{800\\ \\text{kJ/m}^3\\times583.33\\ \\text{m}^3/\\text{h}}{3600\\ \\text{s/h}} = 129.63\\ \\text{kW}$$\n\n**Electrical input**\n$$P_{el} = \\frac{129.63}{0.65} = 199.43\\ \\text{kW}$$\n\nThe value 199.4 is printed as option (B).\n\n**Answer: 199.4 kW** (option B)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 199.43,
+    "display": "199.4"
+   },
+   "commonMistakes": [
+    "Using 700 t/h as if it were 700 m³/h (ignoring the specific gravity): 239.3 kW, close to option D.",
+    "Multiplying by the efficiency instead of dividing: 84.3 kW.",
+    "Multiplying by the specific gravity instead of dividing: 287.2 kW."
+   ],
+   "concepts": [
+    "Specific energy of cutting",
+    "Shearer power",
+    "Motor efficiency"
+   ],
+   "officialKey": "198 to 200",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q27_MN_shearer_power.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q28",
+   "year": 2012,
+   "paperQno": 28,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Support reactions of a statically determinate beam follow from moment equilibrium about the hinge.",
+   "steps": "**Data from the figure:** beam PQ, 8 m long; hinge at P; roller at R, 2 m from Q (6 m from P); 40 N downward at 4 m from P; UDL of 10 N/m over the 2 m from R to Q.\n\n**UDL resultant:** $10\\times2 = 20$ N acting at the middle of RQ, 7 m from P.\n\n**Moments about P** (the hinge reaction has no moment about P)\n$$R_R\\times6 = 40\\times4 + 20\\times7 = 160 + 140 = 300\\ \\text{N·m}$$\n$$R_R = 50\\ \\text{N}$$\n\n**Check:** vertical equilibrium gives $R_P = 40 + 20 - 50 = 10$ N. Moments about R: $10\\times6 - 40\\times2 + 20\\times1 = 0$ ✓\n\nThe value 50 is printed as option (D).\n\n**Answer: 50 N** (option D)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 50.0,
+    "display": "50"
+   },
+   "commonMistakes": [
+    "Reporting the hinge reaction at P instead of R: 10 N.",
+    "Taking the lever arm of R as 8 m (as if the roller were at Q): 37.5 N.",
+    "Leaving out the UDL: 26.7 N."
+   ],
+   "concepts": [
+    "Beam reactions",
+    "Equations of equilibrium",
+    "Uniformly distributed load"
+   ],
+   "officialKey": "49 to 51",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q28_MN_beam_reaction.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q29",
+   "year": 2012,
+   "paperQno": 29,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "On a distance–time graph the speed is the slope of the tangent, so the ratio of speeds is the ratio of the tangents of the slope angles.",
+   "steps": "**Speed from the graph.** Speed is $ds/dt$, the slope of the tangent to the distance–time curve. If the tangent makes angle $\\theta$ with the time axis, $v = k\\tan\\theta$, where k is the ratio of the axis scales (metres per unit length on the distance axis divided by seconds per unit length on the time axis). The same k applies at A and B, so it cancels in the ratio.\n\n**Working**\n$$\\frac{v_B}{v_A} = \\frac{\\tan60^\\circ}{\\tan45^\\circ} = \\frac{1.7321}{1} = 1.732$$\n\n**Check from the figure.** Read the drawn tangents off the grid:\n- the tangent at A meets the time axis at about 2.0 s and reaches about 13.8 m at 3.5 s, so $v_A \\approx 9.2$ m/s;\n- the tangent at B passes about (4.24 s, 15.6 m) and (5.18 s, 31.4 m), so $v_B \\approx 15.8/0.94 \\approx 16.8$ m/s;\n- the ratio is about 1.8.\n\nThe grid cells are not square, and the drawn lines are not at 45° and 60° to the axis scales. That is why the grid gives a slightly different ratio. The stated angles govern, and both values point to the same option.\n\n**Matching option.** $\\sqrt3 = 1.73$ is not printed exactly. The nearest option is (D) 1.75.\n\n**Answer: 1.73** (nearest option D, 1.75)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 1.7321,
+    "display": "1.73"
+   },
+   "commonMistakes": [
+    "Taking the ratio of the angles: 60/45 = 1.33.",
+    "Taking the ratio of the sines: sin 60° / sin 45° = 1.22.",
+    "Inverting the ratio (A to B): 0.58."
+   ],
+   "concepts": [
+    "Distance-time graph",
+    "Instantaneous speed",
+    "Slope of a tangent"
+   ],
+   "officialKey": "1.35 to 1.4",
+   "keyCheck": "disagrees",
+   "keyNote": "The key range corresponds to option (B), 1.38. Speed is the slope of the distance–time graph, so the ratio is $\\tan60^\\circ/\\tan45^\\circ = \\sqrt3 = 1.73$ (nearest option D, 1.75), and slopes read from the tangents as drawn give about 1.8; no standard reading reaches 1.38. Its reciprocal, 0.72, is also printed, so 1.38 was clearly the setters' value, but the working behind it is not evident; it equals $\\tan54^\\circ$, the value a calculator set to grads returns for tan 60.",
+   "verification": {
+    "numericScript": true,
+    "script": "q29_MN_speed_ratio_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q30",
+   "year": 2012,
+   "paperQno": 30,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Gear reductions in series multiply; vehicle speed is wheel circumference times wheel speed.",
+   "steps": "**Overall reduction** (gearbox in first gear × transfer case × differential)\n$$i = 3.81\\times2.72\\times4.11 = 42.593$$\n\n**Wheel speed**\n$$N_w = \\frac{1000}{42.593} = 23.478\\ \\text{rpm}$$\n\n**Vehicle speed**\n$$v = \\pi D N_w = \\pi\\times1.2\\times23.478 = 88.51\\ \\text{m/min} = \\frac{88.51\\times60}{1000} = 5.31\\ \\text{km/h}$$\n\nThe value 5.31 is printed as option (A).\n\n**Answer: 5.31 km/h** (option A)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 5.311,
+    "display": "5.31"
+   },
+   "commonMistakes": [
+    "Leaving out the transfer case ratio: 14.44 km/h.",
+    "Forgetting π (taking the distance per revolution as D): 1.69 km/h, close to option D.",
+    "Using the diameter as the radius ($2\\pi\\times1.2$ per revolution): 10.62 km/h."
+   ],
+   "concepts": [
+    "Gear ratio",
+    "Transfer case",
+    "Vehicle speed"
+   ],
+   "officialKey": "5 to 5.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q30_MN_vehicle_speed.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q31",
+   "year": 2012,
+   "paperQno": 31,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "Poisson distribution: $P(X=k) = e^{-\\lambda}\\lambda^k/k!$.",
+   "steps": "**Poisson probability** with mean $\\lambda = 3$ accidents per month:\n$$P(X=2) = \\frac{e^{-3}\\,3^2}{2!} = \\frac{0.049787\\times9}{2} = 0.2240$$\n\n**Answer: (A) 0.22**",
+   "optionAnalysis": {
+    "A": "Correct: $4.5\\,e^{-3} = 0.224$.",
+    "B": "0.30 is not a Poisson probability for $\\lambda = 3$; the largest single-k value is $P(2) = P(3) = 0.224$.",
+    "C": "0.43 is close to $P(X\\le2) = 0.423$, the probability of at most 2 accidents, not exactly 2.",
+    "D": "0.67 is not $P(X=2)$; no single value of a Poisson distribution with $\\lambda = 3$ exceeds 0.224."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Poisson distribution",
+    "Accident statistics"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q31_MN_poisson.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q32",
+   "year": 2012,
+   "paperQno": 32,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Each excavating machine has a characteristic component: scraper bowl, dragline fairlead, BWE dribble belt, shovel dipper stick.",
+   "steps": "**Matching**\n- **P, scraper → 4, bowl:** the scraper loads material into its bowl as the cutting edge is lowered, then carries and spreads it.\n- **Q, dragline → 3, fair lead:** the drag rope passes through a fairlead at the front of the house, which guides it to the drag drum.\n- **R, bucket wheel excavator → 1, dribble belt:** a small conveyor on a BWE that catches spillage from the wheel and transfer points and returns it to the main conveyor.\n- **S, rope shovel → 2, dipper stick:** the arm (handle) that carries the dipper and is crowded in and out.\n\n**Answer: (C) P-4, Q-3, R-1, S-2**",
+   "optionAnalysis": {
+    "A": "All four pairs are wrong: the scraper gets a dipper stick, the dragline a bowl, the BWE a fairlead and the shovel a dribble belt.",
+    "B": "Gives the dragline a dipper stick and the rope shovel a fairlead; these are swapped.",
+    "C": "Correct: P-4, Q-3, R-1, S-2.",
+    "D": "Gives the scraper a dipper stick, the dragline a bowl and the shovel a fairlead; only R-1 is right."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Scraper",
+    "Dragline",
+    "Bucket wheel excavator",
+    "Rope shovel"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q33",
+   "year": 2012,
+   "paperQno": 33,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Shaft power is torque times angular speed in rad/s; here the torque must first be found from the motor's torque-speed law at the running speed.",
+   "steps": "**Angular speed** at 1450 rpm:\n$$\\omega = \\frac{2\\pi N}{60} = \\frac{2\\pi\\times1450}{60} = 151.84\\ \\text{rad/s}$$\n\n**Torque at this speed** from $T = 1450 - 3.2\\,\\omega$:\n$$T = 1450 - 3.2\\times151.84 = 1450 - 485.90 = 964.10\\ \\text{N m}$$\n\n**Power**\n$$P = T\\,\\omega = 964.10\\times151.84 = 146\\,393\\ \\text{W} \\approx 146.4\\ \\text{kW}$$\n\n**Answer: (B) 146.4**",
+   "optionAnalysis": {
+    "A": "112.4 kW would need a torque of only about 740 N m at 151.84 rad/s; the torque law gives 964.1 N m.",
+    "B": "Correct: $P = T\\omega = 964.10 \\times 151.84$ W = 146.4 kW.",
+    "C": "184.4 kW would need a torque of about 1214 N m at this speed, which the torque law does not give.",
+    "D": "212.4 kW would need about 1399 N m, close to the stall torque of 1450 N m; it ignores the fall of torque with speed."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Power from torque and angular speed",
+    "Conversion of rpm to rad/s",
+    "Motor torque-speed characteristic"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q33_MN_winder_power.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q34",
+   "year": 2012,
+   "paperQno": 34,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "With annual compounding the future value is $F = P(1+i)^n$, so the rate of return is $i = (F/P)^{1/n} - 1$.",
+   "steps": "**Compound growth.** Present sum $P$ = Rs 10,000, future sum $F$ = Rs 20,000, $n$ = 6 years:\n$$F = P(1+i)^n \\;\\Rightarrow\\; (1+i)^6 = \\frac{20\\,000}{10\\,000} = 2$$\n$$i = 2^{1/6} - 1 = 1.12246 - 1 = 0.12246 = 12.25\\%$$\n\n**Check:** $10\\,000\\times(1.1225)^6 = 20\\,004$, which is Rs 20,000 to rounding.\n\n**Answer: (C) 12.25**",
+   "optionAnalysis": {
+    "A": "At 8.75 % compounded, Rs 10,000 grows to only about Rs 16,540 in 6 years.",
+    "B": "At 10.50 % compounded, it grows to about Rs 18,200, not Rs 20,000.",
+    "C": "Correct: $2^{1/6} - 1 = 12.25\\%$.",
+    "D": "16.6 % is the simple-interest rate, $10\\,000/(10\\,000\\times6) = 16.67\\%$; it ignores compounding. Compounded at 16.6 % the sum would reach about Rs 25,130."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Compound interest",
+    "Rate of return",
+    "Time value of money"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q34_MN_compound_rate.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q35",
+   "year": 2012,
+   "paperQno": 35,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Stokes' law gives the terminal settling velocity of a small sphere in a viscous fluid: $v = (\\rho_p-\\rho_a)gd^2/(18\\mu)$.",
+   "steps": "**Stokes' law** (air density neglected, so $\\rho_p - \\rho_a \\approx \\rho_p$):\n$$v = \\frac{\\rho_p\\,g\\,d^2}{18\\,\\mu}$$\n\n**Data:** $\\rho_p$ = 1000 kg/m³, $d = 1\\ \\mu\\text{m} = 10^{-6}$ m, $\\mu = 1.85\\times10^{-5}$ kg/(m s), $g$ = 9.81 m/s².\n\n**Working**\n$$v = \\frac{1000\\times9.81\\times(10^{-6})^2}{18\\times1.85\\times10^{-5}} = \\frac{9.81\\times10^{-9}}{3.33\\times10^{-4}} = 2.946\\times10^{-5}\\ \\text{m/s}$$\n\nSo a 1 µm droplet settles at only about 0.03 mm/s, which is why such fine droplets and dust stay airborne for a long time.\n\n**Answer: (B) 2.95 × 10⁻⁵**",
+   "optionAnalysis": {
+    "A": "$0.98\\times10^{-5}$ m/s is about one third of the Stokes value; it does not follow from the given data.",
+    "B": "Correct: $9.81\\times10^{-9}/(3.33\\times10^{-4}) = 2.95\\times10^{-5}$ m/s.",
+    "C": "$8.04\\times10^{-5}$ m/s is about 2.7 times too high; it does not follow from Stokes' law with these data.",
+    "D": "$53.03\\times10^{-5}$ m/s is 18 times the correct value: the factor 18 in the denominator has been left out."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Stokes' law",
+    "Terminal settling velocity",
+    "Airborne dust and droplets"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q35_MN_stokes_settling.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q36",
+   "year": 2012,
+   "paperQno": 36,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Vogel's approximation method allocates first to the cheapest cell of the row or column with the largest penalty (difference between its two lowest costs).",
+   "steps": "**Data.** Supplies M1, M2, M3 = 900, 1000, 1200 t/day; demands P1, P2, P3 = 1200, 1000, 900 t/day. Both total 3100, so the problem is balanced. Unit costs (Rs per t):\n\n| | P1 | P2 | P3 |\n|---|---|---|---|\n| M1 | 8 | 10 | 12 |\n| M2 | 12 | 13 | 12 |\n| M3 | 14 | 10 | 11 |\n\n**Step 1.** Row penalties 2, 0, 1; column penalties 4, 0, 1. The largest is 4 (P1). Its cheapest cell is M1–P1 (8): allocate 900. M1 is used up; P1 still needs 300.\n\n**Step 2.** Rows M2, M3 have penalties 0, 1; columns P1, P2, P3 have 2, 3, 1. The largest is 3 (P2). Its cheapest cell is M3–P2 (10): allocate 1000. P2 is satisfied; M3 has 200 left.\n\n**Step 3.** Rows M2, M3 have penalties 0, 3; columns P1, P3 have 2, 1. The largest is 3 (M3). Its cheapest cell is M3–P3 (11): allocate 200. M3 is used up.\n\n**Step 4.** Only M2 remains: M2–P1 = 300 and M2–P3 = 700.\n\n**Cost**\n$$900(8) + 1000(10) + 200(11) + 300(12) + 700(12)$$\n$$= 7200 + 10\\,000 + 2200 + 3600 + 8400 = 31\\,400$$\n\n**Check (MODI):** with $u_1 = 0$, the basic cells give $v_1 = 8,\\ u_2 = 4,\\ v_3 = 8,\\ u_3 = 3,\\ v_2 = 7$. The non-basic reduced costs are 3, 4, 2 and 3, all positive, so this starting solution is already optimal.\n\n**Answer: (B) 31400**",
+   "optionAnalysis": {
+    "A": "Rs 31,200 is below the optimum; the MODI check shows that no feasible plan costs less than Rs 31,400.",
+    "B": "Correct: the VAM allocation costs Rs 31,400, and it is also optimal.",
+    "C": "Rs 32,800 is the north-west corner starting solution, not Vogel's.",
+    "D": "Rs 40,000 does not come from any sensible allocation; it is far above both VAM and the north-west corner result."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Transportation problem",
+    "Vogel's approximation method",
+    "MODI optimality test"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q36_MN_vogel_transport.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q37",
+   "year": 2012,
+   "paperQno": 37,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Vector Calculus"
+   },
+   "concept": "The tangent direction of a curve $\\vec R(t)$ is $d\\vec R/dt$; the angle between two tangents follows from their dot product.",
+   "steps": "**Tangent vector**\n$$\\frac{d\\vec R}{dt} = 2t\\,\\hat i + 2\\,\\hat j$$\n- At $t = 1$: $\\vec T_1 = 2\\hat i + 2\\hat j$.\n- At $t = -1$: $\\vec T_2 = -2\\hat i + 2\\hat j$.\n\n**Angle**\n$$\\cos\\theta = \\frac{\\vec T_1\\cdot\\vec T_2}{|\\vec T_1||\\vec T_2|} = \\frac{-4+4}{\\sqrt8\\,\\sqrt8} = 0 \\;\\Rightarrow\\; \\theta = \\frac{\\pi}{2}$$\n\n**Check:** the curve is the parabola $y^2 = 4x$, and $t=\\pm1$ are the ends of its latus rectum, $(1,\\pm2)$. Tangents there have slopes $+1$ and $-1$, so they are perpendicular.\n\n**Answer: (A) π/2**",
+   "optionAnalysis": {
+    "A": "Correct: the dot product of the two tangent vectors is zero.",
+    "B": "π/3 would need $\\cos\\theta = 0.5$; the dot product here is zero.",
+    "C": "π/4 is the angle each tangent makes with the y-axis, i.e. half the angle between the two tangents.",
+    "D": "π/6 would need $\\cos\\theta = 0.866$; the dot product here is zero."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Tangent to a space curve",
+    "Dot product",
+    "Angle between vectors"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q37_MN_tangent_angle.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q38",
+   "year": 2012,
+   "paperQno": 38,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "For irregularly spaced chip samples, the mean grade is weighted by the area each sample represents: its influence length times its vein width.",
+   "steps": "**Data (from the table and figure).** Samples at 2, 8, 10 and 16 m from the starting point; widths 70, 80, 60, 100 cm; assays 5, 7, 6, 4 g/t.\n\n**Influence lengths.** Each sample influences half the distance to its neighbours on both sides. The mid-points between samples are 5, 9 and 13 m.\n- Sample 1 (2 m): from the starting point to 5 m, so 5 m.\n- Sample 2 (8 m): 5 to 9 m, so 4 m.\n- Sample 3 (10 m): 9 to 13 m, so 4 m.\n- Sample 4 (16 m): 3 m on each side, 13 to 19 m, so 6 m.\n\n**Weighting by length × width**\n\n| Sample | $L$ (m) | $w$ (cm) | $a$ (g/t) | $Lw$ | $Lwa$ |\n|---|---|---|---|---|---|\n| 1 | 5 | 70 | 5 | 350 | 1750 |\n| 2 | 4 | 80 | 7 | 320 | 2240 |\n| 3 | 4 | 60 | 6 | 240 | 1440 |\n| 4 | 6 | 100 | 4 | 600 | 2400 |\n| Sum | | | | 1510 | 7830 |\n\n$$\\bar a = \\frac{\\sum L w a}{\\sum L w} = \\frac{7830}{1510} = 5.185 \\approx 5.19\\ \\text{g/t}$$\n\n**Check:** if sample 1 were also given 3 m behind the start (6 m), the mean would be 5.18 g/t. Either way the answer is (C).\n\n**Answer: (C) 5.19**",
+   "optionAnalysis": {
+    "A": "6.52 g/t is higher than three of the four assays; no weighting of these data gives it.",
+    "B": "5.50 g/t is the plain arithmetic mean of the four assays. It ignores both the widths and the unequal spacing.",
+    "C": "Correct: the length × width weighted mean is 7830/1510 = 5.19 g/t.",
+    "D": "4.50 g/t is too low; it would need far more weight on the 4 g/t sample than its 6 m × 100 cm share gives."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Chip sampling",
+    "Weighted average grade",
+    "Area of influence"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q38_MN_chip_sampling_mean.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q39",
+   "year": 2012,
+   "paperQno": 39,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "The linear Mohr-Coulomb criterion, written in principal stresses and extended to $\\sigma_1 = 0$, gives the tensile strength $T_0 = 2c\\cos\\phi/(1+\\sin\\phi)$.",
+   "steps": "**Mohr-Coulomb in principal stresses**\n$$\\sigma_1 = C_0 + \\sigma_3\\tan^2\\!\\left(45^\\circ+\\frac{\\phi}{2}\\right),\\qquad C_0 = \\frac{2c\\cos\\phi}{1-\\sin\\phi}$$\n\n**Uniaxial compressive strength** ($c$ = 21.65 MPa, $\\phi$ = 30°):\n$$C_0 = \\frac{2(21.65)(0.8660)}{1-0.5} = \\frac{37.50}{0.5} = 75.0\\ \\text{MPa},\\qquad \\tan^2 60^\\circ = 3$$\n\n**Tensile strength.** Set $\\sigma_1 = 0$:\n$$T_0 = \\frac{C_0}{\\tan^2(45^\\circ+\\phi/2)} = \\frac{2c\\cos\\phi}{1+\\sin\\phi} = \\frac{37.50}{1.5} = 25.00\\ \\text{MPa}$$\n\n**Answer: (D) 25.00**",
+   "optionAnalysis": {
+    "A": "12.50 MPa is $c\\cos\\phi/(1+\\sin\\phi)$: the factor 2 has been dropped.",
+    "B": "18.75 MPa is just $c\\cos\\phi$, not a strength.",
+    "C": "21.65 MPa is the cohesion itself. Cohesion is a shear-strength parameter, not the tensile strength.",
+    "D": "Correct: $T_0 = 2c\\cos\\phi/(1+\\sin\\phi) = 37.50/1.5 = 25.00$ MPa."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Mohr-Coulomb failure criterion",
+    "Tensile strength",
+    "Uniaxial compressive strength"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q39_MN_mc_tensile.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q40",
+   "year": 2012,
+   "paperQno": 40,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "A line's length is the resultant of its departure and latitude, and its whole-circle bearing is $\\tan^{-1}(\\text{departure}/\\text{latitude})$ in the correct quadrant.",
+   "steps": "**Data.** Departure $D$ = +225.520 m (east), latitude $L$ = +388.835 m (north).\n\n**Length**\n$$AB = \\sqrt{D^2+L^2} = \\sqrt{225.520^2+388.835^2} = \\sqrt{202\\,052} = 449.50\\ \\text{m}$$\n\n**Azimuth.** Both components are positive, so the line lies in the NE quadrant:\n$$\\theta = \\tan^{-1}\\frac{D}{L} = \\tan^{-1}\\frac{225.520}{388.835} = \\tan^{-1}0.5800 = 30.11^\\circ$$\n\n**Answer: (A) 449.50, 30.11°**",
+   "optionAnalysis": {
+    "A": "Correct: length $\\sqrt{D^2+L^2}$ = 449.50 m and azimuth 30.11°.",
+    "B": "614.36 m is $D + L$, an arithmetic sum of the components instead of their vector resultant.",
+    "C": "Uses the wrong length (the arithmetic sum, 614.36 m) and the wrong angle.",
+    "D": "The length is right, but 45.11° is not $\\tan^{-1}(D/L)$, which is 30.11°."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Latitude and departure",
+    "Whole-circle bearing",
+    "Traverse computation"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q40_MN_length_azimuth.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q41",
+   "year": 2012,
+   "paperQno": 41,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "When offsets are taken at unequal intervals, the area is the sum of the trapezoids between successive offsets.",
+   "steps": "**Offsets read from the figure** (chainage in m: offset in m):\n0.00: 7.2 (A); 0.60: 11.9 (B); 1.40: 14.4 (C); 2.40: 6.0 (D); 2.70: 6.1 (E); 3.75: 11.8 (F); 4.35: 12.4 (G).\n\nThe intervals are unequal, so Simpson's rule cannot be used. Apply the trapezoidal rule strip by strip, $\\Delta A = \\Delta x\\,(y_i+y_{i+1})/2$:\n\n| Strip | $\\Delta x$ (m) | Mean offset (m) | Area (m²) |\n|---|---|---|---|\n| X–B | 0.60 | 9.55 | 5.7300 |\n| B–C | 0.80 | 13.15 | 10.5200 |\n| C–D | 1.00 | 10.20 | 10.2000 |\n| D–E | 0.30 | 6.05 | 1.8150 |\n| E–F | 1.05 | 8.95 | 9.3975 |\n| F–Y | 0.60 | 12.10 | 7.2600 |\n\n$$A = 44.9225 \\approx 44.92\\ \\text{m}^2$$\n\n**Answer: (C) 44.92**",
+   "optionAnalysis": {
+    "A": "26.10 m² is far too small; the strips alone between B and D already give more than 20 m².",
+    "B": "43.38 m² is the average-ordinate result (mean of the seven offsets × 4.35 m). That method is unsuitable when the offsets are unequally spaced.",
+    "C": "Correct: the six trapezoids add up to 44.92 m².",
+    "D": "62.50 m² is close to the largest offset times the whole base (14.4 × 4.35 = 62.6 m²), a gross over-estimate."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Area from offsets",
+    "Trapezoidal rule",
+    "Unequal intervals"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q41_MN_offset_area.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q42",
+   "year": 2012,
+   "paperQno": 42,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Atkinson's square law gives the frictional pressure loss in an airway: $p = kCLQ^2/A^3$.",
+   "steps": "**Airway geometry.** 4.5 m wide and 2 m high:\n- perimeter $C = 2(4.5+2) = 13$ m;\n- area $A = 4.5\\times2 = 9$ m²;\n- length $L$ = 1000 m, $k$ = 0.01 N s²/m⁴, $Q$ = 17 m³/s.\n\n**Resistance**\n$$R = \\frac{kCL}{A^3} = \\frac{0.01\\times13\\times1000}{729} = 0.1783\\ \\text{N s}^2\\,\\text{m}^{-8}$$\n\n**Pressure loss**\n$$p = RQ^2 = 0.1783\\times289 = 51.54\\ \\text{Pa}$$\n\nThe printed option (A), 51.83 Pa, is the Atkinson value; the 0.6 % difference is rounding in the paper. The other options all come from errors in the formula.\n\n**Answer: (A) 51.83**",
+   "optionAnalysis": {
+    "A": "Correct: Atkinson's law gives about 51.5 Pa, which is option (A) to the paper's rounding.",
+    "B": "463.84 Pa uses $A^2$ in place of $A^3$ ($kCLQ^2/A^2$), nine times too large.",
+    "C": "875.98 is about $p\\times Q$, the air power in watts, not a pressure.",
+    "D": "7885.32 is about $kCLQ^3/A^2$, combining both errors."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Atkinson's equation",
+    "Airway resistance",
+    "Frictional pressure loss"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "Atkinson's law with the printed data gives $R = kCL/A^3 = 0.1783$ N s² m⁻⁸ and $p = RQ^2 = 51.54$ Pa, but option (A) prints 51.83 Pa, so no option matches exactly; the coefficient of resistance is also given without units. This small mismatch is the most likely reason for marks to all. (A) is clearly the intended answer, since the other options come from formula errors.",
+   "verification": {
+    "numericScript": true,
+    "script": "q42_MN_atkinson_gate_road.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q43",
+   "year": 2012,
+   "paperQno": 43,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Linear Algebra"
+   },
+   "concept": "The cofactor of element $a_{ij}$ is $(-1)^{i+j}$ times the minor formed by deleting row $i$ and column $j$.",
+   "steps": "**Matrix.** $P = \\begin{bmatrix}3&1&2\\\\2&3&1\\\\1&2&3\\end{bmatrix}$\n\n**Row 1**\n- $C_{11} = +(3\\cdot3-1\\cdot2) = 7$\n- $C_{12} = -(2\\cdot3-1\\cdot1) = -5$\n- $C_{13} = +(2\\cdot2-3\\cdot1) = 1$\n\n**Row 2**\n- $C_{21} = -(1\\cdot3-2\\cdot2) = 1$\n- $C_{22} = +(3\\cdot3-2\\cdot1) = 7$\n- $C_{23} = -(3\\cdot2-1\\cdot1) = -5$\n\n**Row 3**\n- $C_{31} = +(1\\cdot1-2\\cdot3) = -5$\n- $C_{32} = -(3\\cdot1-2\\cdot2) = 1$\n- $C_{33} = +(3\\cdot3-1\\cdot2) = 7$\n\n$$\\text{cof}(P) = \\begin{bmatrix}7&-5&1\\\\1&7&-5\\\\-5&1&7\\end{bmatrix}$$\n\n**Check:** expanding along row 1, $\\det P = 3(7)+1(-5)+2(1) = 18$, which is the correct determinant.\n\n**Matching with the options.** None of the printed matrices equals this one. $P$ is a circulant matrix, so its cofactor matrix is circulant too. Only option (A) has that pattern: its $-5$ entries sit in exactly the right places, (1,2), (2,3) and (3,1). But it prints 21 where 7 belongs and 2 where 1 belongs. Options (B), (C) and (D) contain entries such as 15 and $-2$ that are not cofactors of $P$ at all. So (A) is the intended option, and its diagonal and remaining entries are misprinted.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Intended option: it has the circulant pattern and the $-5$ positions of the true cofactor matrix, but prints 21 and 2 where 7 and 1 belong.",
+    "B": "Not circulant, and it contains 15 and 21, which are not cofactors of $P$ (they are only 7, $-5$ and 1).",
+    "C": "Contains 15, 21 and $-2$; none of these is a cofactor of $P$.",
+    "D": "Contains 15, 21 and $-2$; none of these is a cofactor of $P$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Cofactor matrix",
+    "Minors and cofactors",
+    "Circulant matrix"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "The cofactor matrix of P is $\\begin{bmatrix}7&-5&1\\\\1&7&-5\\\\-5&1&7\\end{bmatrix}$ ($\\det P = 18$), and no option equals it. Option (A) has the right circulant pattern and the $-5$ entries in the right places, but prints 21 and 2 where 7 and 1 belong. With no correct option printed, marks were given to all; (A) is the nearest and was probably intended.",
+   "verification": {
+    "numericScript": true,
+    "script": "q43_MN_cofactor_matrix.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q44",
+   "year": 2012,
+   "paperQno": 44,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Each underground coal mining system uses the face or roof support that suits its geometry: shields for flat longwalls, special shields for steep seams, cable bolts for blasting gallery, breaker-line supports for Wongawilli pillar extraction.",
+   "steps": "**P – Mechanized longwall in a flat seam → 2, shield support.** Two-leg or four-leg powered shields are the standard support of a modern flat longwall face.\n\n**Q – Blasting gallery method → 1, cable bolting.** The BG method extracts a thick seam by long-hole ring blasting from galleries driven along the floor. Before the blasting, the gallery roof and junctions must stay stable over a large height. They are reinforced with long cable (flexible rope) bolts as well as ordinary roof bolts.\n\n**R – Mechanized longwall in a steep seam → 4, Troika shield support.** Steep faces need special shield systems that are linked and anchored against sliding down-dip. The Troika is such a shield system for steeply inclined seams.\n\n**S – Wongawilli method in a 3 m seam → 3, Alpine breaker line support.** Wongawilli extracts pillars in long lifts with a continuous miner. Hydraulic breaker-line supports (mobile roof supports) are placed at the goaf edge of each lift.\n\nSo the match is P-2, Q-1, R-4, S-3.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: P-2, Q-1, R-4, S-3.",
+    "B": "Gives the flat longwall a steep-seam Troika shield and puts the Wongawilli lifts under shields; Wongawilli uses breaker-line supports.",
+    "C": "Puts the Troika on the flat face, shields in the blasting gallery method and cable bolts at the Wongawilli breaker line; all wrong.",
+    "D": "Swaps Q and S: breaker-line supports belong to Wongawilli pillar extraction, and cable bolts to the blasting gallery method."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Powered shield supports",
+    "Blasting gallery method",
+    "Wongawilli method",
+    "Breaker line supports",
+    "Steep-seam longwall"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q45",
+   "year": 2012,
+   "paperQno": 45,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "In plane failure, the factor of safety is resisting force over driving force along the slide plane; a bolt normal to the plane adds its full force to the normal load.",
+   "steps": "**Data (from the figure).** Bench height 20 m, face AB at 80°, failure plane AC at $\\psi$ = 70°. Block area 37.45 m², $\\gamma$ = 25 kN/m³, $c$ = 20 kPa, $\\phi$ = 40°. Bolt force $T$ = 300 kN normal to AC. Work per metre run of the bench.\n\n**Weight and plane length**\n- $W = 37.45\\times25 = 936.25$ kN/m.\n- $AC = 20/\\sin70^\\circ = 21.284$ m.\n\n**Components of the weight on AC**\n- Normal: $W\\cos70^\\circ = 320.22$ kN.\n- Down-slope (driving): $W\\sin70^\\circ = 879.79$ kN.\n\n**Factor of safety.** A bolt normal to the plane only adds to the normal force:\n$$F = \\frac{c\\,(AC) + (W\\cos\\psi + T)\\tan\\phi}{W\\sin\\psi} = \\frac{20(21.284) + (320.22+300)(0.8391)}{879.79}$$\n$$F = \\frac{425.67 + 520.43}{879.79} = \\frac{946.10}{879.79} = 1.075 \\approx 1.08$$\n\n**Check:** without bolts, $F = (425.67 + 268.69)/879.79 = 0.79$, so the slope is unstable and the bolts raise $F$ above 1.\n\n**Answer: (B) 1.08**",
+   "optionAnalysis": {
+    "A": "0.79 is the factor of safety without the bolts.",
+    "B": "Correct: the 300 kN normal bolt force adds 251.7 kN of friction, giving F = 1.08.",
+    "C": "1.78 is far too high; the bolt can add at most $T\\tan\\phi$ = 252 kN of resistance against a driving force of 880 kN.",
+    "D": "3.46 would need the driving and normal components to be swapped or the resistance overstated several times."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Plane failure",
+    "Factor of safety",
+    "Rock bolting of slopes"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q45_MN_plane_failure_bolts.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q46",
+   "year": 2012,
+   "paperQno": 46,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Rope friction on a pulley follows the capstan law $T_{tight}/T_{slack} = e^{\\mu\\theta}$, where $\\theta$ is the angle of wrap in radians.",
+   "steps": "**Geometry (from the figure).** The load W = 10 kN hangs vertically from the upper pulley ($T_3$). The rope runs over the upper pulley, down to the lower pulley (25 m lower and 16 m to the left), around it, and hangs vertically as $T_1$, the pull that hoists the load.\n\n**Inclination of the sloping rope** to the vertical:\n$$\\alpha = \\tan^{-1}\\frac{16}{25} = 32.62^\\circ$$\n\n**Angles of wrap**\n- Upper pulley: the rope arrives vertically from the load and leaves along the slope, $32.62^\\circ$ from the downward vertical, so $\\theta_1 = 180^\\circ - 32.62^\\circ = 147.38^\\circ = 2.5723$ rad.\n- Lower pulley: the rope turns from the slope to vertical, so $\\theta_2 = 32.62^\\circ = 0.5693$ rad.\n\n**Tensions while hoisting.** The rope slides towards the pull, so the tension grows from the load side:\n$$T_2 = T_3\\,e^{\\mu\\theta_1} = 10\\,e^{0.2\\times2.5723} = 10\\times1.6727 = 16.73\\ \\text{kN}$$\n$$T_1 = T_2\\,e^{\\mu\\theta_2} = 16.73\\,e^{0.2\\times0.5693} = 16.73\\times1.1206 = 18.74\\ \\text{kN}$$\n\n**Check:** the total wrap is $147.38^\\circ + 32.62^\\circ = 180^\\circ$, and $10\\,e^{0.2\\pi} = 18.74$ kN.\n\n**Answer: (C) 18.74, 16.73**",
+   "optionAnalysis": {
+    "A": "6.00 and 5.38 are close to the lowering case (5.98 and 5.34 kN), where friction acts the other way. Hoisting needs $T_1 > T_2 > W$.",
+    "B": "12.37 and 11.06 do not follow from the angles of wrap fixed by the 25 m by 16 m geometry.",
+    "C": "Correct: $T_2 = 10e^{0.2(2.572)} = 16.73$ kN and $T_1 = 16.73e^{0.2(0.569)} = 18.74$ kN.",
+    "D": "25.11 and 22.41 would need much larger angles of wrap than the figure gives (more than 230° on the upper pulley)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Belt (rope) friction",
+    "Capstan equation",
+    "Angle of wrap"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q46_MN_pulley_friction.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q47",
+   "year": 2012,
+   "paperQno": 47,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "A lining placed before the rock deforms carries the interface pressure at which the inward movement of the rock wall equals the lining's own deformation (compatibility).",
+   "steps": "**Rock side.** In a hydrostatic field $p_0$, the wall of a circular opening of radius $a$ held by a support pressure $p$ moves inward elastically by\n$$u_r = \\frac{(p_0 - p)\\,a}{2G}$$\nHere $p_0$ = 20 MPa, $G$ = 2 GPa = 2000 MPa and $a$ = 1.85 m. The lining is in place before any deformation, so all of this movement acts on it.\n\n**Lining side.** The question gives only the lining modulus $E$ = 3 GPa. It gives no lining thickness $t$ and no Poisson's ratio. The printed options follow from the simplest model: the lining shortens radially through its thickness like a short strut, $u_l = p\\,t/E$, with a unit thickness $t$ = 1 m. This model ignores the hoop (ring) stiffness of the lining.\n\n**Compatibility,** $u_r = u_l$:\n$$\\frac{(p_0-p)\\,a}{2G} = \\frac{p\\,t}{E} \\;\\Rightarrow\\; p = \\frac{p_0}{1 + \\dfrac{2G\\,t}{E\\,a}}$$\n$$\\frac{2G\\,t}{E\\,a} = \\frac{2(2000)(1)}{3000\\times1.85} = 0.7207,\\qquad p = \\frac{20}{1.7207} = 11.62\\ \\text{MPa}$$\n\n**Check:** the wall moves $(20-11.62)\\times1850/(2\\times2000) = 3.87$ mm, and the lining shortens $11.62\\times1000/3000 = 3.87$ mm ✓\n\n**Other models (not printed).**\n- A solid elastic core with $u = pa/E$ (Poisson's ratio neglected): the radius cancels and $p = p_0E/(E+2G) = 20\\times3/7 = 8.57$ MPa.\n- A thin or thick ring: this needs $t$ and Poisson's ratio, which are not given.\n\nThe same strut model gives 8.19 MPa (A) with $t$ = 2 m and 9.91 MPa (B) with $t = \\sqrt2$ m, so the options were evidently built on it.\n\n**Answer: (C) 11.62**",
+   "optionAnalysis": {
+    "A": "8.19 MPa is the same compatibility relation with a 2 m thick lining (twice the lining compliance); the data imply no such thickness.",
+    "B": "9.91 MPa is the same relation with $t = \\sqrt2$ m; nothing in the data gives that factor.",
+    "C": "Intended answer: equating $(p_0-p)a/(2G)$ with $p\\,t/E$ for $t$ = 1 m gives 11.62 MPa.",
+    "D": "13.33 MPa is two-thirds of $p_0$ (numerically $p_0G/E$); it does not follow from the compatibility condition."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Rock-support interaction",
+    "Lined circular opening",
+    "Elastic displacement of tunnel wall"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q47_MN_lining_pressure_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q48",
+   "year": 2012,
+   "paperQno": 48,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "For square pillars on a regular grid, the extraction ratio is $e = 1 - (w_p/w_o)^2$, where $w_p$ is the solid pillar width and $w_o$ the centre-to-centre distance.",
+   "steps": "**Pillar size.** Centre-to-centre distance $w_o$ = 30 m and gallery width 4 m, so the solid pillar is\n$$w_p = 30 - 4 = 26\\ \\text{m}$$\n\n**Extraction ratio** (the area of galleries over the area of one pillar unit):\n$$e = 1 - \\left(\\frac{w_p}{w_o}\\right)^2 = 1 - \\left(\\frac{26}{30}\\right)^2 = 1 - 0.7511 = 0.2489 \\approx 0.249$$\n\n**Answer: (D) 0.249**",
+   "optionAnalysis": {
+    "A": "0.129 is roughly the one-way ratio 4/30; it ignores that galleries run in both directions.",
+    "B": "0.148 does not follow from 26 m pillars at 30 m centres.",
+    "C": "0.218 is close to reading the 30 m as the solid pillar with 34 m centres (0.2215), against the stated 'centre to centre'.",
+    "D": "Correct: $1 - (26/30)^2 = 0.249$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Bord and pillar",
+    "Extraction ratio",
+    "Pillar geometry"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q48_MN_extraction_ratio.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q49",
+   "year": 2012,
+   "paperQno": 49,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Tributary-area theory: the average pillar stress is the vertical stress divided by $(1 - e)$, and the safety factor is pillar strength over pillar stress.",
+   "steps": "**Common data.** Depth 100 m, $\\gamma$ = 26 kN/m³, pillar strength 4500 kN/m². From Q48, $e$ = 0.2489, so $1 - e = (26/30)^2 = 0.7511$.\n\n**Vertical (pre-mining) stress**\n$$\\sigma_v = \\gamma H = 26\\times100 = 2600\\ \\text{kN/m}^2$$\n\n**Average pillar stress** (tributary area)\n$$\\sigma_p = \\frac{\\sigma_v}{1-e} = \\frac{2600}{0.7511} = 3461.5\\ \\text{kN/m}^2$$\n\n**Safety factor**\n$$F = \\frac{4500}{3461.5} = 1.30$$\n\n**Answer: (B) 1.3**",
+   "optionAnalysis": {
+    "A": "1.1 overstates the pillar load; the tributary-area stress gives 1.3.",
+    "B": "Correct: $4500/(2600/0.7511) = 1.30$.",
+    "C": "1.5 comes from scaling the stress by 30/26 (a one-way ratio) instead of $(30/26)^2$.",
+    "D": "1.7 is $4500/2600$: it uses the virgin vertical stress and ignores the load transferred from the galleries onto the pillar."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Tributary area theory",
+    "Pillar stress",
+    "Pillar safety factor"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q49_MN_pillar_safety_factor.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q50",
+   "year": 2012,
+   "paperQno": 50,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "The annual production target is the shift target times the shifts per day times the working days per year.",
+   "steps": "**Annual target**\n$$10\\,000\\ \\tfrac{\\text{t}}{\\text{shift}}\\times3\\ \\tfrac{\\text{shifts}}{\\text{day}}\\times300\\ \\tfrac{\\text{days}}{\\text{year}} = 9\\,000\\,000\\ \\text{t} = 9.00\\ \\text{Mt}$$\n\nThe swing factor, fill factor and utilisation affect the shovel's output per cycle, not the production target.\n\n**Answer: (D) 9.00**",
+   "optionAnalysis": {
+    "A": "5.76 Mt is 9.00 × 0.64: the bucket fill factor has been applied to the target.",
+    "B": "7.00 Mt does not follow from 10,000 t × 3 shifts × 300 days.",
+    "C": "8.19 Mt is 9.00 × 0.91: the swing factor has been applied to the target.",
+    "D": "Correct: 10,000 × 3 × 300 = 9.00 Mt."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Production target",
+    "Mine output planning"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q50_MN_shovel_bucket.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q51",
+   "year": 2012,
+   "paperQno": 51,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Shovel output per shift = cycles per hour × effective hours × swing factor × bucket size × fill factor × bank density; solve this for the bucket size.",
+   "steps": "**Effective cycles per shift**\n$$106\\times6\\times0.83\\times0.91 = 480.37\\ \\text{cycles}$$\n(utilisation 83 %, swing factor 0.91 for a 120° swing)\n\n**Load needed per cycle**\n$$\\frac{10\\,000}{480.37} = 20.82\\ \\text{t} \\;\\Rightarrow\\; \\frac{20.82}{2.4} = 8.674\\ \\text{bank m}^3$$\n\n**Bucket size.** The fill factor 0.64 converts the rated bucket volume to bank volume actually carried:\n$$V_b = \\frac{8.674}{0.64} = 13.55\\ \\text{m}^3$$\n\n**Answer: (D) 13.55**",
+   "optionAnalysis": {
+    "A": "5.55 m³ multiplies by the fill factor instead of dividing (8.674 × 0.64).",
+    "B": "9.33 m³ applies the utilisation the wrong way, multiplying by 0.83 instead of dividing.",
+    "C": "11.22 m³ is close to the result when the 83 % utilisation is ignored (11.25 m³).",
+    "D": "Correct: $10\\,000/(106\\times6\\times0.83\\times0.91\\times2.4\\times0.64) = 13.55$ m³."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Shovel productivity",
+    "Bucket fill factor",
+    "Swing factor",
+    "Equipment sizing"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q51_MN_shovel_bucket.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q52",
+   "year": 2012,
+   "paperQno": 52,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "In PERT, each activity's expected time is $t_e = (a+4m+b)/6$, and the project duration is the longest (critical) path of expected times.",
+   "steps": "The column headed 'Permissible time' is the pessimistic estimate $b$.\n\n**Expected times**, $t_e = (a+4m+b)/6$:\n\n| Activity | $a$ | $m$ | $b$ | $t_e$ |\n|---|---|---|---|---|\n| 1-2 | 1 | 1 | 7 | 2 |\n| 1-3 | 2 | 5 | 8 | 5 |\n| 2-4 | 1 | 1 | 7 | 2 |\n| 3-4 | 2 | 5 | 14 | 6 |\n| 4-5 | 3 | 6 | 15 | 7 |\n\n**Paths from 1 to 5**\n- 1-2-4-5: $2 + 2 + 7 = 11$ months.\n- 1-3-4-5: $5 + 6 + 7 = 18$ months (critical).\n\n**Answer: (C) 18**",
+   "optionAnalysis": {
+    "A": "5 is the number of activities, not a duration.",
+    "B": "16 adds the most-likely times on the critical path (5 + 5 + 6) instead of the PERT expected times.",
+    "C": "Correct: the critical path 1-3-4-5 has an expected length of 18 months.",
+    "D": "29 is the sum of the pessimistic times on path 1-2-4-5, not an expected duration."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "PERT",
+    "Three-time estimate",
+    "Critical path"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "The third time estimate is headed \"Permissible time\" instead of \"Pessimistic time\", so the PERT three-time estimate is not properly defined; this misprint is the most likely reason for marks to all. Read as the pessimistic time, $t_e = (a+4m+b)/6$ gives a critical path 1-3-4-5 of 18 months, option (C).",
+   "verification": {
+    "numericScript": true,
+    "script": "q52_MN_pert.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q53",
+   "year": 2012,
+   "paperQno": 53,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "The variance of a PERT project is the sum of the activity variances $((b-a)/6)^2$ along the critical path; its square root is the standard deviation.",
+   "steps": "**Critical path from Q52:** 1-3-4-5, expected length 18 months.\n\n**Activity variances** on this path, $\\sigma^2 = \\left(\\dfrac{b-a}{6}\\right)^2$:\n- 1-3: $((8-2)/6)^2 = 1$\n- 3-4: $((14-2)/6)^2 = 4$\n- 4-5: $((15-3)/6)^2 = 4$\n\n**Project variance and standard deviation**\n$$\\sigma^2 = 1 + 4 + 4 = 9 \\;\\Rightarrow\\; \\sigma = \\sqrt9 = 3\\ \\text{months}$$\n\n**Answer: (B) 3**",
+   "optionAnalysis": {
+    "A": "2 is the standard deviation of a single activity (3-4 or 4-5), not of the whole critical path.",
+    "B": "Correct: $\\sqrt{1+4+4} = 3$ months.",
+    "C": "6 is the variance of the non-critical path 1-2-4-5 (1 + 1 + 4).",
+    "D": "9 is the variance of the critical path; the question asks for the standard deviation."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "PERT",
+    "Project variance",
+    "Standard deviation of project duration"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "Linked to Q52, whose table heads the third estimate \"Permissible time\" instead of \"Pessimistic time\", so the activity variances are not properly defined either. Read as the pessimistic time, the critical path 1-3-4-5 has variance 1 + 4 + 4 = 9 and standard deviation 3 months, option (B).",
+   "verification": {
+    "numericScript": true,
+    "script": "q53_MN_pert.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q54",
+   "year": 2012,
+   "paperQno": 54,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Square-law resistances in parallel combine as $1/\\sqrt{R_p} = \\sum 1/\\sqrt{R_i}$; series resistances add, and the quantity is $Q = \\sqrt{p/R}$.",
+   "steps": "**Parallel splits** (100 and 120 N s² m⁻⁸):\n$$\\frac{1}{\\sqrt{R_p}} = \\frac{1}{\\sqrt{100}} + \\frac{1}{\\sqrt{120}} = 0.1000 + 0.0913 = 0.1913 \\;\\Rightarrow\\; R_p = 27.33\\ \\text{N s}^2\\,\\text{m}^{-8}$$\n\n**Whole circuit.** The downcast shaft, the splits, the upcast shaft and the fan drift are in series:\n$$R = 20 + 27.33 + 10 + 5 = 62.33\\ \\text{N s}^2\\,\\text{m}^{-8}$$\n\n**Quantity from the printed pressure**\n- As printed, 15 MN/m² = $15\\times10^6$ Pa: $Q = \\sqrt{15\\times10^6/62.33} = 490.6$ m³/s. This pressure is unrealistic for a mine fan.\n- Read as 15 kN/m² (15,000 Pa): $Q = \\sqrt{15\\,000/62.33} = 15.51$ m³/s.\n\nNeither value is among the options.\n\n**What the options show**\n- (C) 240.35 is $p/R$ with $p$ = 15,000 Pa and $R$ = 62.41, i.e. the square root has been left out.\n- (D) 333.33 is 15,000/45, and (B) 18.26 is its square root; a total resistance of 45 cannot be formed from these airways.\n- The linked Q55 options are built on $Q$ = 4.16 m³/s: $0.523\\times4.16 = 2.18 \\approx 2.19$, and $4.16/10 = 0.42$.\n\nSo the setters' intended answer is (A) 4.16. It implies a fan drift pressure of about 1.08 kN/m², not the printed 15 MN/m². The method above is the one to learn; the printed data are defective.\n\n**Answer: (A) 4.16**",
+   "optionAnalysis": {
+    "A": "The setters' intended answer: the linked Q55 options are built on it. It implies a pressure of about 1.08 kN/m², not the printed value.",
+    "B": "18.26 is $\\sqrt{15\\,000/45}$; a total resistance of 45 N s² m⁻⁸ does not follow from the given airways (the correct total is 62.33).",
+    "C": "240.35 is $p/R$ = 15,000/62.41: it omits the square root of the square law.",
+    "D": "333.33 is 15,000/45: it omits the square root and uses a wrong total resistance."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Airways in parallel",
+    "Square law of mine ventilation",
+    "Equivalent resistance",
+    "Series-parallel network"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "With the printed resistances the circuit totals 62.33 N s² m⁻⁸, so the printed fan-drift pressure of 15 MN/m² gives 490.6 m³/s, and 15 kN/m² would give 15.51 m³/s; neither is an option. The options appear to be built on $Q$ = 4.16 m³/s, which implies a pressure of about 1.08 kPa, so the pressure is misprinted (the resistance unit is also printed as N s⁻² m⁻⁸). (A) is the setters' intended value.",
+   "verification": {
+    "numericScript": true,
+    "script": "q54_MN_parallel_splits.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-MN-Q55",
+   "year": 2012,
+   "paperQno": 55,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Airways in parallel share the same pressure drop, so the flow divides in proportion to $1/\\sqrt{R}$ of each branch.",
+   "steps": "**Linked answer.** Q54 gives the total flow $Q$ = 4.16 m³/s (option A) and $R_p$ = 27.33 N s² m⁻⁸ for the two splits.\n\n**Pressure drop across the splits**\n$$p_s = R_p Q^2 = 27.33\\times4.16^2 = 473.0\\ \\text{Pa}$$\n\n**Flow in the 100 N s² m⁻⁸ split**\n$$Q_{100} = \\sqrt{\\frac{p_s}{100}} = \\sqrt{4.730} = 2.175\\ \\text{m}^3/\\text{s}$$\n\nEquivalently, $Q_{100} = Q\\,\\dfrac{1/\\sqrt{100}}{1/\\sqrt{100}+1/\\sqrt{120}} = 4.16\\times0.5228 = 2.175$ m³/s.\n\nThe paper's 2.19 differs only by rounding: with $1/\\sqrt{120}$ rounded to 0.09, $R_p = 1/0.19^2 = 27.70$ and $Q_{100} = 4.16\\sqrt{27.70/100} = 2.19$ m³/s. The other split then carries $4.16 - 2.18 = 1.98$ m³/s.\n\n**Note.** With the physically consistent total of 15.51 m³/s (pressure read as 15 kN/m²), the same split ratio gives 8.11 m³/s in this airway, which is not an option. See the note to Q54.\n\n**Answer: (C) 2.19**",
+   "optionAnalysis": {
+    "A": "0.42 is $Q/\\sqrt{100}$ = 4.16/10, which is not how a flow divides between parallel splits.",
+    "B": "0.79 is $\\sqrt{62.41/100}$, the square root of a resistance ratio, not a quantity.",
+    "C": "Correct for the linked value $Q$ = 4.16 m³/s: $0.5228\\times4.16 = 2.18 \\approx 2.19$ m³/s.",
+    "D": "7.90 is $\\sqrt{62.41}$, the square root of the total resistance, not a quantity."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Natural splitting of air",
+    "Airways in parallel",
+    "Square law of mine ventilation"
+   ],
+   "officialKey": "Marks to All",
+   "keyCheck": "mta",
+   "keyNote": "Linked to Q54, whose printed data give none of its listed flows. With Q54's intended 4.16 m³/s the 100 N s² m⁻⁸ split carries 2.18 m³/s, which is option (C) 2.19 to the paper's rounding; with the flow the printed data give (15.51 m³/s if the pressure is read as 15 kN/m²) it would carry 8.11 m³/s, which is not an option.",
+   "verification": {
+    "numericScript": true,
+    "script": "q55_MN_parallel_splits.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q56",
+   "year": 2012,
+   "paperQno": 56,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "'Would like' plus a perfect infinitive ('to have bought') expresses a present wish about a past action that did not happen.",
+   "steps": "The sentence states a wish, now, about something in the past: *I would like to have bought a diamond ring* (but I did not).\n\n- *Would like* is the standard polite form for a wish.\n- The perfect infinitive *to have bought* places the wished-for action in the past.\n\n**Answer: (C) would like**",
+   "optionAnalysis": {
+    "A": "'I have a liking to' is not idiomatic; 'liking' takes 'for' and a noun or gerund.",
+    "B": "'Should have liked to have bought' puts the perfect in both verbs, a redundant double perfect.",
+    "C": "Correct: 'I would like to have bought a diamond ring.'",
+    "D": "'May like' expresses possibility, not a wish, and does not fit with 'to have bought'."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Modal verbs",
+    "Perfect infinitive",
+    "Expressing wishes"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q57",
+   "year": 2012,
+   "paperQno": 57,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "'Rise' is intransitive (prices rise) while 'raise' is transitive (someone raises prices); the present perfect continuous suits a change still going on.",
+   "steps": "Prices go up by themselves, with no object, so the verb must be the intransitive *rise*, not *raise*.\n\n*Again this month* points to a recent, continuing trend, which suits the present perfect continuous: *Food prices have been rising again this month.*\n\n**Answer: (C) have been rising**",
+   "optionAnalysis": {
+    "A": "'Raised' is transitive and needs an object (someone raised the prices).",
+    "B": "'Raising' is also transitive; prices do not raise something.",
+    "C": "Correct: intransitive 'rise' in the present perfect continuous.",
+    "D": "'Have arose' is ungrammatical; the past participle of 'arise' is 'arisen', and 'arise' does not mean 'increase' anyway."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Rise versus raise",
+    "Transitive and intransitive verbs",
+    "Present perfect continuous"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q58",
+   "year": 2012,
+   "paperQno": 58,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "The blank must describe the earlier measures in a way that makes 'one more would hardly make a difference' a logical excuse.",
+   "steps": "The administrators add *yet another unreasonable* measure. They argue that one more would *hardly make a difference*.\n\nThat excuse works only if the existing measures were already disliked: adding one more would not change how people felt. So the blank needs a word meaning disliked by the public: **unpopular**.\n\n**Answer: (D) unpopular**",
+   "optionAnalysis": {
+    "A": "'Reflective' (thoughtful) does not link to the excuse that one more would make no difference.",
+    "B": "'Utopian' (idealistically perfect) clashes with 'unreasonable' and gives no reason why one more would not matter.",
+    "C": "'Luxuriant' (growing thickly, lush) does not suit measures at all.",
+    "D": "Correct: since the measures were already unpopular, one more would hardly change public opinion."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sentence completion",
+    "Contextual vocabulary"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q59",
+   "year": 2012,
+   "paperQno": 59,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "The surprise signals a contrast with 'timid', so the blank needs the opposite quality: fearlessness.",
+   "steps": "People thought him **timid**. What *came as a surprise* must contrast with timidity, so the blank needs a word meaning courage or fearlessness.\n\n**Intrepidity** means fearlessness, boldness.\n\n**Answer: (A) intrepidity**",
+   "optionAnalysis": {
+    "A": "Correct: intrepidity (fearlessness) is the opposite of timidity, hence the surprise.",
+    "B": "'Inevitability' (certainty of happening) has no contrast with timidity.",
+    "C": "'Inability' fits a timid person and would be no surprise.",
+    "D": "'Inertness' (inactivity) also fits a timid person; it gives no contrast."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Antonyms in context",
+    "Vocabulary"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q60",
+   "year": 2012,
+   "paperQno": 60,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "With a fixed total, one number is largest when the others are as small as possible, subject to being distinct natural numbers.",
+   "steps": "**Total of the five numbers:** $5\\times12 = 60$.\n\nTo make one number as large as possible, make the other four as small as possible. They must be distinct natural numbers, so the smallest choice is 1, 2, 3, 4, with sum 10.\n\n**Largest possible value:** $60 - 10 = 50$.\n\n**Check:** 1, 2, 3, 4, 50 are distinct, and their mean is $60/5 = 12$.\n\n**Answer: (C) 50**",
+   "optionAnalysis": {
+    "A": "12 is the mean, not the largest possible value.",
+    "B": "40 is possible (e.g. 1, 2, 3, 14, 40) but not the largest.",
+    "C": "Correct: 60 − (1 + 2 + 3 + 4) = 50.",
+    "D": "60 is the whole total; the other four numbers would have to be zero, which are not distinct natural numbers."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Arithmetic mean",
+    "Extremal value"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q60_GA_largest_of_five.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q61",
+   "year": 2012,
+   "paperQno": 61,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "For independent shots, the probability that neither hits is the product of the miss probabilities.",
+   "steps": "Let $P(B\\text{ hits}) = p$, so $P(A\\text{ hits}) = 3p$. The shots are independent, so\n$$P(\\text{not injured}) = (1-3p)(1-p) = 0.5$$\n$$1 - 4p + 3p^2 = 0.5 \\;\\Rightarrow\\; 3p^2 - 4p + 0.5 = 0$$\n$$p = \\frac{4 \\pm \\sqrt{16-6}}{6} = \\frac{4\\pm3.1623}{6}$$\n\nThe root 1.194 is not a probability, so\n$$p = \\frac{0.8377}{6} = 0.1396 \\approx 0.14$$\n\n**Check:** $(1-0.419)(1-0.1396) = 0.581\\times0.860 = 0.50$.\n\n**Answer: (A) 0.14**",
+   "optionAnalysis": {
+    "A": "Correct: $p = 0.14$, which gives $(1-0.42)(1-0.14) = 0.50$.",
+    "B": "With p = 0.22, the chance of no hit is $(0.34)(0.78) = 0.27$, not 0.5.",
+    "C": "With p = 0.33, A's probability would be 0.99 and the chance of no hit almost zero.",
+    "D": "With p = 0.40, A's probability would be 1.2, which is impossible."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Independent events",
+    "Complementary probability",
+    "Quadratic equation"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q61_GA_two_shooters.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q62",
+   "year": 2012,
+   "paperQno": 62,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Percentage increase is the increase divided by the starting (2009) value.",
+   "steps": "**Percentage increase**, (2010 − 2009)/2009 × 100:\n- P: $206/802 = 25.69\\%$\n- Q: $147/765 = 19.22\\%$\n- R: $190/429 = 44.29\\%$\n- S: $200/501 = 39.92\\%$\n\nQ has the lowest percentage increase.\n\n**Answer: (B) Q**",
+   "optionAnalysis": {
+    "A": "P rose by 25.69 %, more than Q.",
+    "B": "Correct: Q rose by only 19.22 %.",
+    "C": "R rose by 44.29 %, the highest.",
+    "D": "S rose by 39.92 %."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Percentage change",
+    "Data interpretation"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q62_GA_percent_increase.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q63",
+   "year": 2012,
+   "paperQno": 63,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Fermat's theorem on sums of two squares: an odd prime is a sum of two squares exactly when it leaves remainder 1 on division by 4.",
+   "steps": "**Fermat's two-square theorem.** An odd prime $p$ can be written as $a^2 + b^2$ with natural numbers $a, b$ if and only if $p \\equiv 1 \\pmod 4$.\n\n**Examples:** $5 = 1^2+2^2$, $13 = 2^2+3^2$, $17 = 1^2+4^2$, $29 = 2^2+5^2$, $37 = 1^2+6^2$, $41 = 4^2+5^2$.\n\nBy contrast, a prime $p \\equiv 3 \\pmod 4$ (such as 3, 7, 11) is never a sum of two squares: squares leave remainder 0 or 1 on division by 4, so a sum of two squares leaves 0, 1 or 2, never 3.\n\n**Answer: (A) sum of squares of two natural numbers**",
+   "optionAnalysis": {
+    "A": "Correct: this is Fermat's theorem on sums of two squares.",
+    "B": "Fails at once: 5, 13 and 17 are not sums of two cubes of natural numbers (the cubes 1, 8, 27 give 2, 9, 16, 28, 35 ...).",
+    "C": "Trivially true of every natural number from 2 up (e.g. $5 = \\sqrt1+\\sqrt{16}$), so it is not the property the question tests.",
+    "D": "Also trivially true of every natural number from 2 up (e.g. $5 = \\sqrt[3]{1}+\\sqrt[3]{64}$), so it says nothing special about these primes."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Fermat's two-square theorem",
+    "Primes of the form 4k+1",
+    "Modular arithmetic"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q63_GA_fermat_two_squares.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q64",
+   "year": 2012,
+   "paperQno": 64,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "The slope of the line through two points is rise over run: $m = (y_2-y_1)/(x_2-x_1)$.",
+   "steps": "**Slope through $(4, p)$ and $(0, q)$**\n$$m = \\frac{p - q}{4 - 0} = \\frac34 \\;\\Rightarrow\\; p - q = 4\\times\\frac34 = 3$$\n\n**Answer: (C) 3**",
+   "optionAnalysis": {
+    "A": "−3 is $q - p$; it reverses the order of the points in only one part of the slope formula.",
+    "B": "0 would mean a horizontal line (slope 0).",
+    "C": "Correct: $p - q = 4\\times3/4 = 3$.",
+    "D": "4 is the horizontal run between the points, not the rise."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Slope of a line",
+    "Coordinate geometry"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q64_GA_slope.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2012-GA-Q65",
+   "year": 2012,
+   "paperQno": 65,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "A valid inference must follow from what the passage states, without adding claims it does not make.",
+   "steps": "The passage says that progress was **taken for granted**, and social scientists only tried to discover its laws and phases.\n\nTaking progress for granted means they did not question that progress was a real fact. So (A) follows directly.\n- **(B)** The passage says only that theories were inspired *less* by Biology. That does not mean they disapproved of it.\n- **(C)** They *attempted to discover* the laws; the passage does not say they framed them.\n- **(D)** The passage says the opposite: Biology was the lesser influence.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: 'progress was taken for granted' means they did not question that progress was a fact.",
+    "B": "Being less inspired by Biology is not disapproval of it.",
+    "C": "They only attempted to discover the laws; the passage does not say they framed them.",
+    "D": "Contradicts the passage: Biology was the lesser influence."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reading comprehension",
+    "Inference"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  }
+ ]
+}

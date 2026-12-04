@@ -27,6 +27,8 @@ export interface EffectiveRules {
   noNegative: ReadonlySet<string>;
   /** Present only when the year's paper states the linked-answer dependency. Maps second → first. */
   linkedDependency: ReadonlyMap<string, string>;
+  /** The paper's own sentence stating that dependency, verbatim (for the instructions screen); null if not stated. */
+  linkedRuleQuote: string | null;
   markedAnsweredEvaluated: boolean;
   submitLockedUntilEnd: boolean;
   /** Fields that came from the reference fallback rather than the year's own source. */
@@ -53,8 +55,10 @@ export function resolveRules(year: RuleSet, reference: RuleSet): EffectiveRules 
   const natText = pick("natNegative", year.marking.NAT.negative, year.marking.NAT.source, reference.marking.NAT.negative ?? "0", reference.marking.NAT.source);
 
   const linked = new Map<string, string>();
+  let linkedRuleQuote: string | null = null;
   if (year.linked.secondNotEvaluatedIfFirstWrongOrUnattempted === true) {
     for (const g of year.linked.groups) for (let i = 1; i < g.length; i++) linked.set(g[i], g[0]);
+    linkedRuleQuote = year.linked.source?.quote?.match(/If the first question[^.]*\./)?.[0] ?? null;
   }
 
   return {
@@ -67,6 +71,7 @@ export function resolveRules(year: RuleSet, reference: RuleSet): EffectiveRules 
     natNegative: parsePenalty(natText),
     noNegative: new Set(year.marking.noNegative.questions),
     linkedDependency: linked,
+    linkedRuleQuote,
     markedAnsweredEvaluated: pick("markedAnsweredEvaluated", year.markedAnsweredEvaluated.value, year.markedAnsweredEvaluated.source, reference.markedAnsweredEvaluated.value ?? true, reference.markedAnsweredEvaluated.source),
     submitLockedUntilEnd: pick("submitLocked", year.submitLockedUntilEnd.value, year.submitLockedUntilEnd.source, reference.submitLockedUntilEnd.value ?? true, reference.submitLockedUntilEnd.source),
     fallbackFields: fallback,

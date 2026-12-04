@@ -23,6 +23,75 @@ describe("committed data files", () => {
     expect(totals(2026)).toMatchObject({ questions: 65, marks: 100 });
   });
 
+  type Snap = { src: string; page: number; bbox: number[]; encoding?: string; masked?: { bbox: number[] }[] };
+  type Q = { id: string; section: string; paperQno: number; group: { kind: string; id: string } | null; snapshot: Snap[] };
+  const years = Array.from({ length: 20 }, (_, i) => 2007 + i);
+
+  it.each(years)("%i paper: every question imported once, with its snapshots on disk", (y) => {
+    const paper = data.papers[String(y)] as { questions: Q[] };
+    const totals = (data.rules[`MN${y}`] as { totals: { questions: number } }).totals;
+    expect(paper.questions).toHaveLength(totals.questions);
+    expect(new Set(paper.questions.map((q) => q.id)).size).toBe(paper.questions.length);
+    for (const q of paper.questions) {
+      expect(q.snapshot.length).toBeGreaterThan(0);
+      for (const s of q.snapshot) expect(data.imageExists!(s.src)).toBe(true);
+    }
+  });
+
+  it.each(years)("%i paper: the only area painted white is the paper's own question label", (y) => {
+    const paper = data.papers[String(y)] as { questions: Q[] };
+    // 2015 and 2017 print the label on a header line that is left out of the crop, so nothing is masked there.
+    // In 2020 a label stranded at the foot of a page (its question starts on the next page) is in no crop at all.
+    const expected = y === 2015 || y === 2017 ? [0] : y === 2020 ? [0, 1] : [1];
+    for (const q of paper.questions) expect(expected).toContain(q.snapshot.reduce((n, s) => n + (s.masked?.length ?? 0), 0));
+    if (y === 2020) expect(paper.questions.filter((q) => !q.snapshot.some((s) => s.masked?.length)).length).toBe(8);
+  });
+
+  it.each(years)("%i paper: no crop runs into another question (label boxes and neighbouring crops)", (y) => {
+    const paper = data.papers[String(y)] as { questions: Q[] };
+    const labels = paper.questions.flatMap((q) => q.snapshot.flatMap((s) => (s.masked ?? []).map((m) => ({ id: q.id, page: s.page, mid: (m.bbox[1] + m.bbox[3]) / 2 }))));
+    const parts = paper.questions.flatMap((q) =>
+      q.snapshot.map((s, i) => ({ id: q.id, page: s.page, y0: s.bbox[1], y1: s.bbox[3], shared: q.group && i === 0 && q.snapshot.length > 1 ? q.group.id : null })),
+    );
+    for (const p of parts) {
+      const foreign = labels.filter((l) => l.id !== p.id && l.page === p.page && l.mid > p.y0 && l.mid < p.y1);
+      expect(foreign.map((l) => `${p.id} shows the label of ${l.id}`)).toEqual([]);
+    }
+    const overlaps: string[] = [];
+    for (let a = 0; a < parts.length; a++)
+      for (let b = a + 1; b < parts.length; b++) {
+        const A = parts[a], B = parts[b];
+        if (A.id === B.id || A.page !== B.page || (A.shared && A.shared === B.shared)) continue;
+        if (Math.min(A.y1, B.y1) - Math.max(A.y0, B.y0) > 6) overlaps.push(`${A.id} / ${B.id}`);
+      }
+    expect(overlaps).toEqual([]);
+  });
+
+  it("scanned and raster papers use lossy WebP; born-digital papers stay lossless", () => {
+    const lossy = new Set([2007, 2008, 2009, 2010, 2015, 2017, 2019, 2020, 2021]);
+    for (const y of years) {
+      const paper = data.papers[String(y)] as { questions: Q[] };
+      const enc = new Set(paper.questions.flatMap((q) => q.snapshot.map((s) => s.encoding)));
+      expect([...enc]).toEqual([lossy.has(y) ? "webp-q92" : "webp-lossless"]);
+    }
+  });
+
+  it("linked-answer and common-data groups (2007–2013) share one statement snapshot across their members", () => {
+    for (const y of [2007, 2008, 2009, 2010, 2011, 2012, 2013]) {
+      const paper = data.papers[String(y)] as { questions: Q[] };
+      const groups = new Map<string, Q[]>();
+      for (const q of paper.questions) if (q.group) groups.set(q.group.id, [...(groups.get(q.group.id) ?? []), q]);
+      expect(groups.size).toBeGreaterThan(0);
+      for (const members of groups.values()) {
+        expect(members.length).toBeGreaterThanOrEqual(2);
+        // Each member carries its own copy of the shared statement: same page, same crop box.
+        const first = members.map((m) => JSON.stringify([m.snapshot[0].page, m.snapshot[0].bbox]));
+        expect(new Set(first).size).toBe(1);
+        for (const m of members) expect(m.snapshot.length).toBeGreaterThanOrEqual(2);
+      }
+    }
+  });
+
   it("2026 paper: 65 questions in paper order, every snapshot on disk, keys as published (MTA Q44, OR-key Q50, MSQ Q29)", () => {
     const paper = data.papers["2026"] as { questions: { id: string; paperQno: number; type: string; key: { kind: string }; snapshot: { src: string; masked?: unknown[] }[] }[] };
     expect(paper.questions).toHaveLength(65);

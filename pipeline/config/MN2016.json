@@ -1,0 +1,33 @@
+{
+  "year": 2016,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2016.pdf",
+  "keyPdf": "sources/pdf/keys/MN2016ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 1,
+    "sectionCol": 2,
+    "keyCol": 3,
+    "keyEnd": -1,
+    "minWords": 4
+  },
+  "dpi": 200,
+  "pages": [
+    1,
+    17
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      56,
+      63
+    ]
+  },
+  "cropX": [
+    50,
+    541
+  ],
+  "pad": 3,
+  "contentTop": 50,
+  "contentBottom": 790,
+  "figureVerticals": true
+}

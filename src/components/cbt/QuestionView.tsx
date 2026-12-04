@@ -22,6 +22,7 @@ export function Snapshot({ q }: { q: Question }) {
           width={img.width ? Math.round((img.width * 96) / img.dpi) : undefined}
           height={img.height ? Math.round((img.height * 96) / img.dpi) : undefined}
           draggable={false}
+          loading="lazy"
         />
       ))}
       {q.snapshot.length === 0 ? <p>The original snapshot for this question is not available yet.</p> : null}

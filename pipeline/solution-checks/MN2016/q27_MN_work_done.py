@@ -1,0 +1,7 @@
+# GATE 2016 MN Q27 - work done W = P . (B - A)
+P = (2, -5, 6); A = (6, 1, -3); B = (4, -3, -2)
+d = tuple(b - a for a, b in zip(A, B))
+print("displacement B - A =", d)
+W = sum(p * x for p, x in zip(P, d))
+print("W =", W)
+print("P.A =", sum(p * x for p, x in zip(P, A)), " P.B =", sum(p * x for p, x in zip(P, B)))

@@ -1,0 +1,34 @@
+{
+  "year": 2022,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2022.pdf",
+  "keyPdf": "sources/pdf/keys/MN2022ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 2,
+    "sectionCol": 3,
+    "keyCol": 4,
+    "keyEnd": -1
+  },
+  "dpi": 200,
+  "pages": [
+    1,
+    35
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      90,
+      102
+    ]
+  },
+  "cropX": [
+    88,
+    520
+  ],
+  "pad": 3,
+  "rowRules": true,
+  "contentTop": 67.5,
+  "furniturePatterns": [
+    "^\\s*Page \\d+\\s*$"
+  ]
+}

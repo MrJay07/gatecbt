@@ -1,0 +1,2646 @@
+{
+ "year": 2019,
+ "paper": "MN",
+ "label": "Worked solution — unofficial (AI-prepared)",
+ "solutions": [
+  {
+   "questionId": "MN2019-GA-Q1",
+   "year": 2019,
+   "paperQno": 1,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Confusable words: *eminent* (distinguished), *imminent* (about to happen), *prominent* and *dominant*; the article *an* also needs a vowel sound.",
+   "steps": "The blank describes a **writer** and follows the article **an**. So the word must:\n- begin with a vowel sound, to suit *an*;\n- describe a respected, distinguished person.\n\n**Checking the words**\n- *eminent* means famous and respected in one's field. It starts with a vowel sound, so *an eminent writer* is correct.\n- *imminent* means about to happen (an imminent storm). It cannot describe a person.\n- *prominent* has a suitable meaning, but it takes *a*, not *an*.\n- *dominant* means controlling or most powerful, and it also takes *a*.\n\n**Answer: (C) eminent**",
+   "optionAnalysis": {
+    "A": "*Imminent* means about to happen; it describes events, not a writer.",
+    "B": "Close in meaning, but *prominent* begins with a consonant sound, so it needs *a*, not *an*.",
+    "C": "Correct: *an eminent writer* is a distinguished writer, and *eminent* suits the article *an*.",
+    "D": "*Dominant* means controlling; it does not suit a writer and also needs *a*."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Commonly confused words",
+    "Articles a/an"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q2",
+   "year": 2019,
+   "paperQno": 2,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "A third conditional can drop *if* by inverting to *Had I + past participle*; a question tag takes the opposite polarity to the main clause.",
+   "steps": "**First blank: the condition.** The main clause *I wouldn't have had any problem* is a third conditional (an unreal past). Its condition is *If I had permitted him*. Dropping *if* and inverting gives **Had I permitted him**. *Have I permitted* is a present-perfect question, not a condition.\n\n**Second blank: the question tag.** The tag takes the opposite polarity to the main clause and repeats its auxiliary.\n- The main clause is negative: *I wouldn't have had*.\n- So the tag is positive: **would I?**\n\nFull sentence: *Had I permitted him to leave, I wouldn't have had any problem with him being absent, would I?*\n\n**Answer: (C) Had, would**",
+   "optionAnalysis": {
+    "A": "*Had* is right, but a negative tag (*wouldn't I*) cannot follow a negative main clause.",
+    "B": "*Have I permitted* is a present-perfect question, not the past condition the third conditional needs.",
+    "C": "Correct: the inverted third conditional *Had I permitted*, with the positive tag *would I?* after a negative clause.",
+    "D": "Both blanks are wrong: *Have* gives no conditional, and *wouldn't I* repeats the negative."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Third conditional with inversion",
+    "Question tags"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q3",
+   "year": 2019,
+   "paperQno": 3,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "The hour hand turns 360° in 12 hours, i.e. 30° per hour, so time = angle ÷ 30°.",
+   "steps": "**Rate of the hour hand**\n$$\\omega_h = \\frac{360^\\circ}{12\\ \\text{h}} = 30^\\circ\\ \\text{per hour}$$\n\n**Time for 225°**\n$$t = \\frac{225^\\circ}{30^\\circ/\\text{h}} = 7.5\\ \\text{h} \\;(=7\\ \\text{h}\\ 30\\ \\text{min})$$\n\n**Answer: (D) 7.5 hours**",
+   "optionAnalysis": {
+    "A": "In 3.75 h the hour hand turns only $3.75\\times30 = 112.5^\\circ$.",
+    "B": "In 4.25 h the hour hand turns $127.5^\\circ$, not $225^\\circ$.",
+    "C": "In 8.5 h the hour hand turns $255^\\circ$, which is too much.",
+    "D": "Correct: $225^\\circ / 30^\\circ$ per hour $= 7.5$ h."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Clock angles",
+    "Rate of hour hand"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q3_GA_clock_hour_hand.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q4",
+   "year": 2019,
+   "paperQno": 4,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "For two numbers, $(x-y)^2 = (x+y)^2 - 4xy$.",
+   "steps": "**Identity:** $(x-y)^2 = (x+y)^2 - 4xy$.\n$$(x-y)^2 = 26^2 - 4(165) = 676 - 660 = 16 \\;\\Rightarrow\\; x-y = 4$$\n\n**Check:** $x = (26+4)/2 = 15$ and $y = (26-4)/2 = 11$. Then $15+11 = 26$ and $15\\times11 = 165$ ✓\n\n**Answer: (C) 4**",
+   "optionAnalysis": {
+    "A": "A difference of 2 with sum 26 gives 14 and 12, whose product is 168, not 165.",
+    "B": "A difference of 3 with sum 26 gives 14.5 and 11.5, which are not integers (product 166.75).",
+    "C": "Correct: the integers are 15 and 11, so the difference is 4.",
+    "D": "A difference of 6 with sum 26 gives 16 and 10, whose product is 160."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sum and product of roots",
+    "Algebraic identities"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q4_GA_sum_product.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q5",
+   "year": 2019,
+   "paperQno": 5,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Idiom: to *skirt* an issue is to avoid dealing with it directly.",
+   "steps": "The minister *avoided any mention* of the issue. The blank needs a verb meaning *to avoid* or *to go around* a topic.\n\n- **skirting** the issue means going around its edge without tackling it. This matches *avoided any mention*.\n- *collaring* means seizing someone, or buttonholing them to talk.\n- *tying* (up) an issue would mean settling or linking it, not avoiding it.\n- *belting* means hitting hard, or singing loudly.\n\n**Answer: (B) skirting**",
+   "optionAnalysis": {
+    "A": "*Collaring* means seizing or stopping someone; it does not mean avoiding.",
+    "B": "Correct: *skirting the issue* means avoiding it, as the first sentence describes.",
+    "C": "*Tying* does not express avoidance, and *tying the issue* is not an idiom for it.",
+    "D": "*Belting* means striking or singing loudly; it does not fit."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Idioms",
+    "Vocabulary in context"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q6",
+   "year": 2019,
+   "paperQno": 6,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Analytical Aptitude"
+   },
+   "concept": "A self-referential statement that becomes false if it is treated as true, and true if it is treated as false, is a paradox; neither penalty can then be applied.",
+   "steps": "**Rule:** true statement → hanged; false statement → shot. The judge must free the prisoner, so neither penalty can be applied consistently.\n\n**Test (C) \"I will be shot\"**\n- If the statement is **true**, he must be hanged. But then he is not shot, so the statement is false. Contradiction.\n- If the statement is **false**, he must be shot. But then the statement comes true. Contradiction.\n\nNeither verdict is consistent, so the judge has no option but to set him free.\n\n**Other statements:** each of (A), (B) and (D) is simply true or false as a matter of fact. The judge can decide which, and then hang or shoot the prisoner.\n\n**Answer: (C) I will be shot**",
+   "optionAnalysis": {
+    "A": "Its truth is a matter of fact; once decided, the prisoner is hanged or shot.",
+    "B": "Also a plain factual claim; it leads to hanging if true and shooting if false.",
+    "C": "Correct: whichever penalty is chosen makes the statement contradict it, so neither can be carried out.",
+    "D": "A factual accusation; the judge can rule it true or false and apply the matching penalty."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Self-referential paradox",
+    "Logical consistency"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q7",
+   "year": 2019,
+   "paperQno": 7,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Interchanging the two rates changes the profit by (rate difference) × (difference of the two investments).",
+   "steps": "Let $x$ be invested at 10% and $y$ at 12%, with $x + y = 100\\,000$.\n\n**Change in profit when the rates are swapped**\n$$(0.10x + 0.12y) - (0.12x + 0.10y) = 0.02\\,(y - x) = 120$$\n$$y - x = \\frac{120}{0.02} = 6000$$\n\n**Solving**\n- $y = (100\\,000 + 6000)/2 = 53\\,000$\n- $x = 47\\,000$\n\n**Check:** the original profit is $4700 + 6360 = 11\\,060$. The swapped profit is $5640 + 5300 = 10\\,940$. The difference is Rs 120 ✓\n\nRatio of the investments (10% scheme : 12% scheme) $= 47\\,000 : 53\\,000 = 47 : 53$.\n\n**Answer: (D) 47 : 53**",
+   "optionAnalysis": {
+    "A": "9 : 16 gives investments of Rs 36 000 and Rs 64 000, so the swap changes the profit by Rs 560.",
+    "B": "11 : 14 gives Rs 44 000 and Rs 56 000, so the swap changes the profit by Rs 240.",
+    "C": "37 : 63 gives Rs 37 000 and Rs 63 000, so the swap changes the profit by Rs 520.",
+    "D": "Correct: Rs 47 000 and Rs 53 000 differ by Rs 6000, and 2% of 6000 is Rs 120."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Simple interest and profit",
+    "Linear equations"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q7_GA_profit_interchange.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q8",
+   "year": 2019,
+   "paperQno": 8,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "Inference from a passage: choose the statement the text supports, not one that adds facts or reverses them.",
+   "steps": "**What the passage says**\n- Mobuto renamed the country *Zaire* to **Africanise** names.\n- But *Zaire* was itself a **Portuguese alteration** of the local term *Nzadi o Nzere*.\n- *Zaire* was the Portuguese name for the river in the 16th and 17th centuries.\n\n**Inference:** the name Mobuto chose was a European (Portuguese) corruption of an African term, not a purely African name. So his attempt to Africanise the country's name was **not entirely successful**.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: the 'African' name he chose was a Portuguese alteration, so the Africanisation was only partial.",
+    "B": "Reverses the passage: *Nzadi o Nzere* is the local African term, and *Zaire* is the Portuguese form.",
+    "C": "The passage says nothing about the Portuguese preventing Mobuto; their naming came centuries earlier.",
+    "D": "The Portuguese alteration dates from the 16th and 17th centuries, long before Mobuto, so he could not have ordered it."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reading comprehension",
+    "Inference"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q9",
+   "year": 2019,
+   "paperQno": 9,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Data interpretation: convert pie-chart shares to numbers, then use the 2016 total and the known changes to find the remaining group.",
+   "steps": "**Read from the pie chart (2010 shares):** P 20%, Q 25%, R 25%, S 25%, T 5%.\n\n**2010 numbers** (total 600)\n- P = 120, Q = 150, R = 150, S = 150, T = 30.\n\n**2016**\n- Total $= 600 \\times 1.15 = 690$.\n- P + Q + R are unchanged: $120 + 150 + 150 = 420$.\n- S rose by 40%: $150 \\times 1.40 = 210$.\n- So T $= 690 - 420 - 210 = 60$.\n\n**Answer: (C) 60**",
+   "optionAnalysis": {
+    "A": "30 is T in 2010; with it the 2016 total would be only 660.",
+    "B": "35 is about T grown by 15% (34.5); with it the 2016 total would be 665.",
+    "C": "Correct: T $= 690 - 420 - 210 = 60$.",
+    "D": "With 72 the 2016 total would be 702, not 690."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Pie chart interpretation",
+    "Percentage change"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q9_GA_pie_employment.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-GA-Q10",
+   "year": 2019,
+   "paperQno": 10,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Analytical Aptitude"
+   },
+   "concept": "Family relations: a legitimate child's two parents are married to each other, so W must be R's spouse.",
+   "steps": "**Facts**\n- P, Q, R and S are children of M and N.\n- Only P and R are married. P's child is X, and R's child is Y.\n- Y is a legitimate child of W. So W is Y's other parent, and therefore **W is R's spouse**.\n\n**Each statement**\n- **(A) M is the grandmother of Y.** Y is R's child, and R is M's child. This is true if M is the mother. Possible.\n- **(B) R is the father of Y.** True if R is male. Possible.\n- **(C) W is the wife of R.** True if R is male and W female. Possible.\n- **(D) W is the wife of P.** W is already married to R, P's sibling. P is married to someone else, X's other parent. So W cannot be P's wife.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Possible: Y is M's grandchild through R, and M may well be the grandmother.",
+    "B": "Possible: R is a parent of Y, and is the father if R is male.",
+    "C": "Possible: W is R's spouse, and is the wife if W is female.",
+    "D": "Correct: W is R's spouse, so W cannot also be the wife of R's sibling P."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Blood relations",
+    "Logical deduction"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q1",
+   "year": 2019,
+   "paperQno": 1,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Joint shear strength (Mohr–Coulomb or Barton) is set by the normal stress and the joint's cohesion and friction; the applied shear stress is the load, not a strength parameter.",
+   "steps": "**Mohr–Coulomb criterion for a joint**\n$$\\tau_f = c_j + \\sigma_n \\tan\\phi_j$$\nThe shear strength $\\tau_f$ depends on:\n- the normal stress $\\sigma_n$ across the joint;\n- the joint cohesion $c_j$;\n- the joint friction angle $\\phi_j$.\n\nBarton's criterion, $\\tau_f = \\sigma_n\\tan[\\phi_b + JRC\\log_{10}(JCS/\\sigma_n)]$, likewise depends on $\\sigma_n$ and the joint properties.\n\nThe **applied shear stress** is the demand acting on the joint. It is compared with $\\tau_f$ to judge whether the joint slips, but it does not change $\\tau_f$.\n\n**Answer: (B) applied shear stress**",
+   "optionAnalysis": {
+    "A": "Normal stress raises the frictional resistance ($\\sigma_n\\tan\\phi$), so strength depends on it.",
+    "B": "Correct: the applied shear stress is the load; the strength it is compared with does not depend on it.",
+    "C": "The friction angle sets the frictional part of the strength.",
+    "D": "Cohesion (or apparent cohesion from asperities) adds directly to the strength."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Mohr–Coulomb criterion for joints",
+    "Shear strength of discontinuities"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q2",
+   "year": 2019,
+   "paperQno": 2,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "Fundamental theorem of calculus: $\\int_0^a f'(x)\\,dx = f(a) - f(0)$, and $f(0) = 0$ here.",
+   "steps": "Here $g = f'$, and the graph passes through the origin, so $f(0) = 0$.\n\n**Fundamental theorem of calculus**\n$$\\int_0^a g(x)\\,dx = \\int_0^a f'(x)\\,dx = f(a) - f(0) = f(a)$$\n\n**Counter-example for the others:** take $f(x) = x$, so $g(x) = 1$.\n- (A): $g'(a) = 0$, but $f(a) = a$.\n- (B): $g'(a) = 0$, but $f'(a) = 1$.\n- (D): $\\int_0^a x\\,dx = a^2/2$, but $g(a) = 1$.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "$g'(a) = f''(a)$, which is not $f(a)$ in general (for $f = x$: 0 against $a$).",
+    "B": "$g'(a) = f''(a)$, not $f'(a)$ (for $f = x$: 0 against 1).",
+    "C": "Correct: $\\int_0^a f'(x)\\,dx = f(a) - f(0) = f(a)$, because $f(0) = 0$.",
+    "D": "The integral of $f$ is not its derivative (for $f = x$: $a^2/2$ against 1)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Fundamental theorem of calculus",
+    "Derivative and antiderivative"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q3",
+   "year": 2019,
+   "paperQno": 3,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "The maximum possible subsidence over a flat seam is $S_{max} = a\\,m$, reached only when the panel is of critical width or wider; a subcritical panel subsides less.",
+   "steps": "**Maximum possible subsidence:** for a flat seam of extracted height $m$ and subsidence factor $a$,\n$$S_{max} = a\\,m$$\nThis full value is reached only when the panel width equals or exceeds the **critical width**. At that width the whole cone (angle of draw) of overburden above the panel is undermined.\n\n| Panel width | Surface subsidence |\n|---|---|\n| critical | $S = a\\,m$, reached at a single point |\n| supercritical | $S = a\\,m$ over a flat-bottomed trough |\n| **subcritical** | $S < a\\,m$ |\n\n**Answer: (D) $S < am$**",
+   "optionAnalysis": {
+    "A": "$S = am$ is full subsidence, which occurs only at critical or supercritical width.",
+    "B": "$a < 1$, so $m/a > m$: subsidence greater than the extracted height is impossible.",
+    "C": "$am$ is the greatest subsidence the seam can produce, so it cannot be exceeded.",
+    "D": "Correct: a subcritical panel cannot develop full subsidence, so $S < am$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Subsidence factor",
+    "Critical and subcritical width"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q4",
+   "year": 2019,
+   "paperQno": 4,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Hard, brittle (high-impedance) rock is broken mainly by shock energy, so it needs an explosive with a high detonation (peak) pressure; soft or fractured rock is better served by high gas (heave) energy at lower pressure.",
+   "steps": "**Reading the P–V diagram** (curves identified by the arrows):\n- **A** (red): very high initial pressure that falls steeply. This is a high-brisance explosive with high detonation pressure.\n- **B** (dashed): low pressure sustained to a very large volume. This is a low-pressure, high-heave explosive, like ANFO.\n- **C** (green, straight): moderate pressure falling slowly. Pressure is held over a long expansion.\n- **D** (black): low pressure and small expansion. This is the weakest curve overall.\n\n**Principle:** fracturing hard, brittle rock needs a borehole pressure well above the rock's dynamic strength. It also needs a shock wave matched to the rock's high acoustic impedance. Both call for a high detonation pressure, that is high density and high VOD. A long, low-pressure gas push (heave) suits soft, weak or fractured rock, where displacing the burden matters more than shattering it.\n\n**Explosive A** has by far the highest peak pressure, so it gives the best fragmentation in hard, brittle rock.\n\n**Answer: (A) Explosive A**",
+   "optionAnalysis": {
+    "A": "Correct: its very high peak (detonation) pressure gives the shock energy that hard, brittle rock needs.",
+    "B": "Low pressure over a long expansion gives heave energy, suited to soft or fractured rock, not hard rock.",
+    "C": "Its total work is large, but its peak pressure is much lower than A's, so it shatters hard rock less well.",
+    "D": "Low pressure and little expansion: the weakest explosive, unsuitable for hard rock."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Detonation pressure and brisance",
+    "Shock energy vs heave energy",
+    "Explosive–rock matching"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q5",
+   "year": 2019,
+   "paperQno": 5,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "A reserve is the part of an identified (measured or indicated) resource shown to be technically and economically mineable.",
+   "steps": "Mineral resources are classified on two axes:\n- **geological assurance:** measured, indicated, inferred, hypothetical;\n- **economic and technical viability:** whether a feasibility study shows the material can be mined at a profit with current technology.\n\nA **reserve** (UNFC codes such as 111 and 121/122) must meet both conditions:\n- it is **identified**, i.e. explored to measured or indicated confidence;\n- it is shown to be **techno-economically viable**.\n\nThe identified material that is not yet viable remains a *resource*.\n\n**Answer: (B) Identified and techno-economically viable resources**",
+   "optionAnalysis": {
+    "A": "Identified resources also include material that is not (yet) economic, so they are wider than reserves.",
+    "B": "Correct: a reserve is the identified part that is also techno-economically viable.",
+    "C": "Hypothetical resources are undiscovered, inferred only from geological analogy; they are never reserves.",
+    "D": "Inferred resources have too little geological confidence to be converted into reserves."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Mineral resource classification",
+    "UNFC",
+    "Reserves vs resources"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q6",
+   "year": 2019,
+   "paperQno": 6,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "An estimator is unbiased when its expected value equals the parameter: $E(\\bar X) = \\mu$.",
+   "steps": "**Definition:** $\\bar X$ is unbiased for $\\mu$ when $E(\\bar X) = \\mu$.\n\nBy linearity of expectation:\n$$E(\\mu - \\bar X) = \\mu - E(\\bar X) = \\mu - \\mu = 0$$\n\n**The squared forms are not zero:**\n- $E(\\mu - \\bar X)^2$ is the mean squared error. For an unbiased estimator it equals $\\mathrm{Var}(\\bar X) = \\sigma^2/n > 0$.\n- $E(\\mu + \\bar X)^2 = \\mathrm{Var}(\\bar X) + 4\\mu^2 > 0$.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: $E(\\mu - \\bar X) = \\mu - E(\\bar X) = 0$ is exactly the unbiasedness condition.",
+    "B": "$E(\\mu + \\bar X) = 2\\mu$, which is zero only if $\\mu = 0$.",
+    "C": "This is the mean squared error, $\\mathrm{Var}(\\bar X) = \\sigma^2/n$, which is positive for any random sample.",
+    "D": "$E(\\mu + \\bar X)^2 = \\mathrm{Var}(\\bar X) + 4\\mu^2 > 0$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Unbiased estimator",
+    "Expectation",
+    "Mean squared error"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q7",
+   "year": 2019,
+   "paperQno": 7,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "A rigid body is in equilibrium when the resultant force and the resultant moment about any point are both zero.",
+   "steps": "**Conditions of equilibrium**\n- **Translational equilibrium:** $\\sum \\mathbf F = \\mathbf 0$.\n- **Rotational equilibrium:** $\\sum \\mathbf M = \\mathbf 0$ about any point.\n\nBoth conditions are needed. A zero resultant force with a non-zero moment leaves a couple, which rotates the body.\n\nForce (N) and moment (N·m) have different units, so they cannot be added or subtracted as in (A) and (B).\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Force and moment have different dimensions, so $\\sum\\mathbf F - \\sum\\mathbf M$ has no meaning.",
+    "B": "Same problem: force and moment cannot be added.",
+    "C": "Correct: both the resultant force and the resultant moment must vanish.",
+    "D": "Non-zero resultants mean the body accelerates or rotates; this is the opposite of equilibrium."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Equations of equilibrium",
+    "Resultant force and moment"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q8",
+   "year": 2019,
+   "paperQno": 8,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "The semi-variogram is half the expected squared difference between values a lag $h$ apart: $\\gamma(h) = \\tfrac12 E[Z(x) - Z(x+h)]^2$.",
+   "steps": "**Definition (geostatistics)**\n$$\\gamma(h) = \\tfrac12\\,E\\big[Z(x) - Z(x+h)\\big]^2$$\n\nFrom $n(h)$ data pairs it is estimated as\n$$\\gamma^*(h) = \\frac{1}{2n(h)}\\sum_{i=1}^{n(h)}\\big[z(x_i) - z(x_i+h)\\big]^2$$\n\n**Related functions**\n- $2\\gamma(h) = E[Z(x) - Z(x+h)]^2$ is the **variogram**, not the *semi*-variogram.\n- $C(h) = E[\\{Z(x) - m\\}\\{Z(x+h) - m\\}]$ is the **covariance**. Under second-order stationarity, $\\gamma(h) = C(0) - C(h)$.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "This is the full variogram $2\\gamma(h)$; the semi-variogram is half of it.",
+    "B": "Correct: half the expected squared increment over lag $h$.",
+    "C": "Half the covariance is not a standard geostatistical function.",
+    "D": "This is the covariance $C(h)$, which falls as $h$ grows, whereas $\\gamma(h)$ rises."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Semi-variogram",
+    "Regionalized variable",
+    "Covariance function"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q9",
+   "year": 2019,
+   "paperQno": 9,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "The coefficient of variation is the standard deviation divided by the mean, a dimensionless measure of relative spread.",
+   "steps": "**Definition**\n$$CV = \\frac{\\sigma}{\\mu}\\quad(\\text{often quoted as } 100\\,\\sigma/\\mu\\ \\%)$$\n\nThe standard deviation and the mean have the same units, so CV is dimensionless. It therefore compares variability between datasets measured on different scales.\n\n**Answer: (D) Standard deviation / Mean**",
+   "optionAnalysis": {
+    "A": "This is the reciprocal of CV (a signal-to-noise ratio).",
+    "B": "Mean/variance is not dimensionless and is not a standard measure.",
+    "C": "Variance/mean is the index of dispersion, not the coefficient of variation.",
+    "D": "Correct: $CV = \\sigma/\\mu$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Coefficient of variation",
+    "Descriptive statistics"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q10",
+   "year": 2019,
+   "paperQno": 10,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "PERT treats activity times as random variables (three-time estimates, beta distribution); CPM uses one fixed, known duration per activity.",
+   "steps": "**PERT** (Programme Evaluation and Review Technique)\n- Uses three time estimates per activity: optimistic $a$, most likely $m$ and pessimistic $b$.\n- Assumes a beta distribution:\n$$t_e = \\frac{a + 4m + b}{6},\\qquad \\sigma = \\frac{b - a}{6}$$\n- So durations are **probabilistic**, and the project completion time has a probability distribution.\n\n**CPM** (Critical Path Method)\n- Uses a single known duration for each activity, often with time–cost trade-offs.\n- So durations are **deterministic**.\n\n**Answer: (A) PERT: probabilistic, CPM: deterministic**",
+   "optionAnalysis": {
+    "A": "Correct: PERT uses probabilistic three-time estimates; CPM uses fixed durations.",
+    "B": "CPM does not model durations as random; each activity has one known time.",
+    "C": "Reverses the two techniques.",
+    "D": "PERT is explicitly probabilistic: it gives an expected time and a variance for each activity."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "PERT",
+    "CPM",
+    "Network analysis"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q11",
+   "year": 2019,
+   "paperQno": 11,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Under the Coal Mines Regulations 2017, the shift-average concentration of respirable dust must not exceed 2 mg/m³ when the free silica in that dust is 5% or less; the older CMR 1957 limit for the same dust was 3 mg/m³.",
+   "steps": "**What is asked.** The highest shift-average concentration of respirable dust to which a person may be exposed in a coal mine, under the Coal Mines Regulations 2017 (CMR 2017). The limit depends on the free silica (quartz) content of the respirable dust, because silica is its most harmful part.\n\n**Limit under CMR 2017, regulation 143(2)** (eight-hour time-weighted average of airborne respirable dust):\n- work wholly in a coal seam, or free silica below $5\\%$: $2\\ \\text{mg/m}^3$;\n- otherwise: $\\dfrac{10}{\\%\\ \\text{free silica}}\\ \\text{mg/m}^3$, which falls as the silica content rises.\n\n**Apply it.** The dust contains 4.5% free silica, which is not more than 5%. So the flat limit applies:\n$$\\text{limit} = 2.0\\ \\text{mg/m}^3$$\n\n**Why not 3.0.** The older CMR 1957 allowed $3\\ \\text{mg/m}^3$ for dust with up to 5% free silica (and $15/(\\%\\ \\text{free silica})$ above 5%). Many texts still quote that figure. The question asks for the CMR 2017 value, which is tighter.\n\n**Answer: (B) 2.0**",
+   "optionAnalysis": {
+    "A": "1.5 mg/m³ is stricter than the CMR 2017 limit for low-silica dust; it is the US (MSHA) coal-mine dust standard in force since 2016, not the Indian one.",
+    "B": "Correct: the CMR 2017 limit for respirable dust with 5% or less free silica is 2 mg/m³.",
+    "C": "No Indian coal-mine standard sets 2.5 mg/m³ for dust with 5% or less free silica.",
+    "D": "3 mg/m³ was the CMR 1957 limit for dust with up to 5% free silica; the CMR 2017 lowered it to 2 mg/m³."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Respirable dust standards",
+    "Free silica",
+    "Coal Mines Regulations 2017",
+    "Pneumoconiosis prevention"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q12",
+   "year": 2019,
+   "paperQno": 12,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "A wet bulb reads the true psychrometric wet-bulb temperature only when air moves past it fast enough (about 3–5 m/s) for evaporation to reach a steady rate; whirling supplies this air speed.",
+   "steps": "**How the wet bulb works:** water evaporates from the wet wick and cools the bulb. The reading falls until the heat drawn from the air balances the latent heat of evaporation.\n\n**Why it is whirled:** in still air, a film of saturated air builds up round the wick. Evaporation slows, and the bulb reads too high.\n- Whirling the hygrometer (sling psychrometer) moves air past the bulb at about 3–5 m/s.\n- This sweeps the saturated film away, so evaporation settles at a **steady rate**.\n- The reading then reaches the steady psychrometric wet-bulb temperature, which no longer depends on air speed.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "The wick is kept wet by capillary feed from the reservoir, not by rotation.",
+    "B": "The aim is not to control the reservoir water's temperature.",
+    "C": "Correct: rotation gives enough air speed for steady evaporation, so the wet bulb reaches its true steady value.",
+    "D": "Stray heat sources are avoided by where the reading is taken; this is not why the instrument is whirled."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Whirling (sling) hygrometer",
+    "Wet-bulb temperature",
+    "Psychrometry"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q13",
+   "year": 2019,
+   "paperQno": 13,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Stone dust barriers hold inert dust that the pressure wave of a coal dust explosion throws into the air ahead of the flame, quenching it and stopping propagation.",
+   "steps": "**How a stone dust barrier works**\n- Shelves or troughs loaded with inert (limestone) dust are placed across a roadway.\n- The pressure wave that runs ahead of an advancing explosion tips the dust into the air.\n- When the flame arrives, the dense inert cloud absorbs heat and dilutes the fuel. This quenches the flame.\n\n**What it protects against:** the self-propagating **coal dust explosion**. Here the blast raises more coal dust ahead of the flame, so the explosion keeps travelling along the roadways. A firedamp ignition is often the trigger, but it is the coal dust explosion travelling through the mine that the barrier stops.\n\n**Answer: (D) coal dust explosions**",
+   "optionAnalysis": {
+    "A": "Black damp (CO₂ with N₂) is an oxygen-deficient, non-flammable mixture; it does not explode.",
+    "B": "An air blast is a pressure wave from a sudden large roof fall; stone dust cannot arrest it.",
+    "C": "A firedamp ignition is local; the barrier's purpose is to stop the coal dust explosion that can spread from it.",
+    "D": "Correct: barriers arrest the propagation of coal dust explosions."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Stone dust barriers",
+    "Coal dust explosion",
+    "Explosion suppression"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q14",
+   "year": 2019,
+   "paperQno": 14,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Cage suspension, from the rope down: capel (rope termination), detaching (safety) hook, bull chain, triangular (distribution) plate, then the cage chains to the cage.",
+   "steps": "**Suspension gear, working down from the winding rope**\n1. **Rope capel:** the socket or clamp that terminates the rope.\n2. **Detaching (safety) hook**, e.g. King's or Ormerod type. On an overwind it is pulled through the catch plate (bell) in the headgear. It then releases the rope and holds the cage.\n3. **Bull chain:** a short, heavy chain hanging from the hook.\n4. **Triangular (distribution) plate:** spreads the load to several chains.\n5. **Cage chains** (bridle chains): attach to the cage.\n\nThe triangular plate must sit directly above the cage chains, because it divides the load among them. The capel must come first, because it is the rope's end fitting.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "The triangular plate cannot be the first attachment; the rope must end in a capel.",
+    "B": "The triangular plate must feed the cage chains directly; it cannot sit above the detaching hook.",
+    "C": "The detaching hook cannot be fixed straight to the rope without a capel, and the triangular plate cannot be the last item.",
+    "D": "Correct: capel, then detaching hook, bull chain, triangular plate, cage chains."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Winding attachments",
+    "Detaching hook",
+    "Cage suspension gear"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q15",
+   "year": 2019,
+   "paperQno": 15,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "An automatic contrivance on a winding engine trips the power and applies the brakes when the conveyance over-speeds or travels beyond its normal stopping place.",
+   "steps": "**Automatic contrivance** (for example the Lilly controller, or overwind and overspeed devices driven from the drum shaft)\n- It compares the actual speed with a permitted speed–position profile.\n- If the speed is exceeded, it cuts power and applies the brakes. This prevents **over-speeding**.\n- If the cage passes the landing, it acts the same way. This prevents **over-winding**.\n- It also forces the cage to approach the landing slowly. This is the slow-banking requirement, a means of preventing overwind.\n\nLoad balancing is done by counterweights, tail ropes or Koepe arrangements, not by a protective contrivance.\n\n**Answer: (A) over-speeding and over-winding**",
+   "optionAnalysis": {
+    "A": "Correct: these are the two hazards the contrivance guards against.",
+    "B": "Slow banking is enforced, not prevented; load balancing is not its function.",
+    "C": "Overloading and load balancing are not handled by the automatic contrivance.",
+    "D": "Over-speeding is right, but load balancing is not the contrivance's job."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Automatic contrivance",
+    "Overwind and overspeed protection",
+    "Mine winding safety"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q16",
+   "year": 2019,
+   "paperQno": 16,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Block caving suits large, massive, low-grade ore bodies whose ore and walls are weak and fractured enough to cave by gravity at very low cost per tonne.",
+   "steps": "**Deposit features**\n- **Low grade:** needs a mass, low-cost method.\n- **Large:** 2 km along strike and 100 m wide, so a big tonnage.\n- **Steep:** dips at 70°.\n- **Weak, fractured ore and walls:** the ore caves and fragments readily, and the walls will not stand open.\n\n**Matching the methods**\n- **Block caving:** undercutting the block lets weak, fractured ore cave under gravity and be drawn from draw points. It has the lowest mining cost of the underground methods and gives high output. Dilution from caved walls is acceptable for low-grade ore. **Suitable.**\n- **Shrinkage stoping:** needs strong ore and walls that stand unsupported, and usually a narrower vein.\n- **Cut-and-fill stoping:** copes with weak ground, but it is labour-intensive and costly. It suits higher-grade ore.\n- **Room and pillar:** suits flat or gently dipping deposits with a competent roof, not a 70° dip.\n\n**Answer: (C) block caving**",
+   "optionAnalysis": {
+    "A": "Shrinkage stoping needs competent ore and walls; weak, fractured walls would slough into the stope.",
+    "B": "Workable in weak ground, but too costly and selective for a large low-grade body.",
+    "C": "Correct: large, steep, low-grade, weak and fractured ground is the classic block-caving case.",
+    "D": "Room and pillar suits flat or gently dipping deposits; it does not suit a 70° dip or weak roof."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Mining method selection",
+    "Block caving",
+    "Caving methods"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q17",
+   "year": 2019,
+   "paperQno": 17,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Contours bend round a ridge with their apex pointing downhill (towards lower values); round a valley the apex points uphill (towards higher values).",
+   "steps": "**Values read from the figure**\n- **Fig. A:** U-shaped contours, labelled 100, 95, 85 and 80 from top to bottom. The bottom of each U points down the page, towards the **lower** contours.\n- **Fig. B:** contours shaped like an inverted V, labelled 100, 95, 90 and 85 from top to bottom. Each apex points up the page, towards the **higher** contours.\n\n**Rule**\n- **Ridge or spur:** along the crest the ground is higher than on the flanks. So each contour crosses the crest farther downhill, and the bend points towards **lower** ground.\n- **Valley:** the floor is lower than the sides. So each contour reaches the floor farther uphill, and the V points **upstream**, towards **higher** ground.\n\nSo Fig. A is a **ridge**, and Fig. B is a **valley**. Anticlines and synclines are geological fold structures. Topographic contours like these show landforms, not folds.\n\n**Answer: (A) Fig. A shows ridge and Fig. B shows valley**",
+   "optionAnalysis": {
+    "A": "Correct: A's bends point to lower ground (ridge); B's apexes point to higher ground (valley).",
+    "B": "Anticline and syncline are fold structures, not landforms read from topographic contours.",
+    "C": "Same error: topographic contours show ridges and valleys, not folds.",
+    "D": "Reversed: in A the bends point downhill (ridge); in B they point uphill (valley)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Contour characteristics",
+    "Ridge and valley contours",
+    "Topographic maps"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q18",
+   "year": 2019,
+   "paperQno": 18,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Plant-available water is the water held between field capacity and the permanent wilting point; it is greatest in medium-textured soils such as loam.",
+   "steps": "**Available water capacity (AWC)**\n$$\\text{AWC} = \\theta_{FC} - \\theta_{PWP}$$\n- $\\theta_{FC}$ is the field capacity: the water held after free drainage.\n- $\\theta_{PWP}$ is the permanent wilting point: the water held too tightly for roots to extract.\n\n**By texture**\n- **Sand and gravel:** large pores drain quickly, so the field capacity is low and little water is held.\n- **Clay:** the field capacity is high, but much of the water is bound in fine pores. So the wilting point is also high.\n- **Loam:** a balanced mix of sand, silt and clay. It holds a good amount of water at field capacity but releases most of it to roots. So the AWC is the **highest**.\n\n**Answer: (B) loam**",
+   "optionAnalysis": {
+    "A": "Sand drains freely and holds little water at field capacity.",
+    "B": "Correct: loam has the largest gap between field capacity and wilting point.",
+    "C": "Clay holds much water, but a large part is below the wilting point and unavailable to plants.",
+    "D": "Gravel has the lowest water-holding capacity of all."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Available water capacity",
+    "Soil texture",
+    "Land reclamation"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q19",
+   "year": 2019,
+   "paperQno": 19,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "For an exponential life distribution $R(t) = e^{-\\lambda t}$ and MTTF $= 1/\\lambda$, so the reliability at the MTTF is $e^{-1}$.",
+   "steps": "**Exponential failure law** (constant failure rate $\\lambda$)\n$$R(t) = e^{-\\lambda t},\\qquad \\text{MTTF} = \\int_0^\\infty R(t)\\,dt = \\frac{1}{\\lambda}$$\n\n**At $t$ = MTTF**\n$$R\\!\\left(\\tfrac{1}{\\lambda}\\right) = e^{-1} = 0.36788$$\n\nSo only about 36.8% of such components survive to the mean life.\n\n**Answer: 0.368**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.36788,
+    "display": "0.368"
+   },
+   "commonMistakes": [
+    "Giving the probability of failure by the MTTF, $1 - e^{-1}$, instead of reliability: 0.632.",
+    "Treating the MTTF as the median life, which gives 0.500. For the exponential law the median is only $0.693/\\lambda$."
+   ],
+   "concepts": [
+    "Exponential reliability",
+    "Mean time to failure"
+   ],
+   "officialKey": "0.350 to 0.375",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q19_MN_exponential_reliability.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q20",
+   "year": 2019,
+   "paperQno": 20,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "The maximum shear stress at a point is half the difference between the major and minor principal stresses (the radius of the largest Mohr circle).",
+   "steps": "**Principal stresses:** $\\sigma_1 = 25$ MPa and $\\sigma_3 = -5$ MPa (tensile).\n\n**Maximum shear stress** (radius of the Mohr circle)\n$$\\tau_{max} = \\frac{\\sigma_1 - \\sigma_3}{2} = \\frac{25 - (-5)}{2} = \\frac{30}{2} = 15\\ \\text{MPa}$$\n\nIt acts on planes at $45^\\circ$ to the principal directions. The normal stress on those planes is $(\\sigma_1 + \\sigma_3)/2 = 10$ MPa, the centre of the circle.\n\n**Answer: 15**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 15.0,
+    "display": "15"
+   },
+   "commonMistakes": [
+    "Dropping the sign of the tensile stress: $(25 - 5)/2 = 10$ MPa. This is also the centre of the Mohr circle, so it is easy to mix up.",
+    "Taking half the major stress only: $25/2 = 12.5$ MPa."
+   ],
+   "concepts": [
+    "Principal stresses",
+    "Mohr circle",
+    "Maximum shear stress"
+   ],
+   "officialKey": "15 to 15",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q20_MN_max_shear.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q21",
+   "year": 2019,
+   "paperQno": 21,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "First-order Taylor approximation: $f(a+h) \\approx f(a) + h\\,f'(a)$.",
+   "steps": "**Taylor series about $x = 1$**, keeping terms up to the first derivative:\n$$f(1+h) \\approx f(1) + h\\,f'(1)$$\n\nHere $h = 1.01 - 1 = 0.01$:\n$$f(1.01) \\approx 5 + (0.01)(-5) = 5 - 0.05 = 4.95$$\n\n**Answer: 4.95**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 4.95,
+    "display": "4.95"
+   },
+   "commonMistakes": [
+    "Sign slip with the negative slope: $5 + 0.05 = 5.05$.",
+    "Using $x = 1.01$ instead of the step $h = 0.01$: $5 + 1.01(-5) = -0.05$."
+   ],
+   "concepts": [
+    "Taylor series",
+    "Linear approximation"
+   ],
+   "officialKey": "4.94 to 4.96",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q21_MN_taylor_first_order.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q22",
+   "year": 2019,
+   "paperQno": 22,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mining Geology"
+   },
+   "concept": "Dry ash-free (daf) basis: remove the moisture and ash from the base, so $VM_{daf} = VM \\times 100/(100 - M - A)$.",
+   "steps": "**Proximate analysis (as analysed):** moisture $M = 2.46\\%$, volatile matter $VM = 25.73\\%$, ash $A = 42.89\\%$. Fixed carbon by difference is $100 - 2.46 - 25.73 - 42.89 = 28.92\\%$.\n\n**Converting to dry ash-free basis:** the daf base is the coal without moisture and ash.\n$$100 - M - A = 100 - 2.46 - 42.89 = 54.65\\%$$\n$$VM_{daf} = \\frac{25.73}{54.65}\\times100 = 47.08\\%$$\n\n**Check:** $FC_{daf} = 28.92/54.65\\times100 = 52.92\\%$, and $47.08 + 52.92 = 100$ ✓\n\n**Answer: 47.08**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 47.0814,
+    "display": "47.08"
+   },
+   "commonMistakes": [
+    "Removing only the moisture (dry basis): $25.73\\times100/97.54 = 26.38\\%$.",
+    "Removing only the ash: $25.73\\times100/57.11 = 45.05\\%$."
+   ],
+   "concepts": [
+    "Proximate analysis of coal",
+    "Dry ash-free basis"
+   ],
+   "officialKey": "46.00 to 48.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q22_MN_vm_daf.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q23",
+   "year": 2019,
+   "paperQno": 23,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Darcy's law gives the specific discharge $q = Ki$; the water actually moves only through the pores, so the average linear (seepage) velocity is $v = Ki/n$.",
+   "steps": "**Data.** $K = 3.5\\times10^{-3}$ m/s, $i = 0.00423$, porosity $n = 0.20$ (taken as the effective porosity of the coarse sand).\n\n**Darcy flux** (discharge per unit gross area):\n$$q = Ki = 3.5\\times10^{-3}\\times0.00423 = 1.4805\\times10^{-5}\\ \\text{m/s}$$\n\n**Average linear velocity.** Only the pore space carries water, so the water moves faster than $q$:\n$$v = \\frac{Ki}{n} = \\frac{1.4805\\times10^{-5}}{0.20} = 7.4025\\times10^{-5}\\ \\text{m/s} = 0.0740\\ \\text{mm/s}$$\n\n**Answer: 0.074**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.074025,
+    "display": "0.074"
+   },
+   "commonMistakes": [
+    "Reporting the Darcy flux $Ki$ instead of the seepage velocity gives 0.015 mm/s.",
+    "Multiplying by the porosity instead of dividing gives 0.003 mm/s."
+   ],
+   "concepts": [
+    "Darcy's law",
+    "Seepage (average linear) velocity",
+    "Effective porosity"
+   ],
+   "officialKey": "0.070 to 0.080",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q23_MN_seepage_velocity.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q24",
+   "year": 2019,
+   "paperQno": 24,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Slake durability index is the percentage of the dry sample mass retained in the drum after the slaking cycle: $I_d = (C-D)/(A-D)\\times100$.",
+   "steps": "**Data.** Drum + sample before test $A = 1.52$ kg; drum + oven-dried retained sample after test $C = 1.48$ kg; drum $D = 1.05$ kg.\n\n**Sample masses**\n- Before the test: $A - D = 1.52 - 1.05 = 0.47$ kg\n- Retained after the test: $C - D = 1.48 - 1.05 = 0.43$ kg\n\n**Index**\n$$I_d = \\frac{C-D}{A-D}\\times100 = \\frac{0.43}{0.47}\\times100 = 91.489\\%$$\n\n**Answer: 91.49**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 91.4894,
+    "display": "91.49"
+   },
+   "commonMistakes": [
+    "Dividing the gross masses (drum included), $1.48/1.52$, gives 97.37%.",
+    "Reporting the mass lost instead of the mass retained gives 8.51%."
+   ],
+   "concepts": [
+    "Slake durability test",
+    "Slake durability index",
+    "Durability of weak rocks"
+   ],
+   "officialKey": "91.00 to 92.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q24_MN_slake_durability.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q25",
+   "year": 2019,
+   "paperQno": 25,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "At pH near 7 the alkalinity is almost entirely bicarbonate; it is expressed as CaCO3 by multiplying by the ratio of equivalent weights, 50/61.",
+   "steps": "**Which ion gives alkalinity.** Alkalinity is the acid-neutralising capacity due to $\\text{HCO}_3^-$, $\\text{CO}_3^{2-}$ and $\\text{OH}^-$. At pH about 7, carbonate and hydroxide are negligible, so only bicarbonate counts. Calcium is a cation; it contributes to hardness, not alkalinity.\n\n**Equivalent weights**\n- $\\text{HCO}_3^-$: $1 + 12 + 3(16) = 61$ g/mol, charge 1, so 61 mg/meq.\n- $\\text{CaCO}_3$: $100/2 = 50$ mg/meq.\n\n**Bicarbonate in milliequivalents**\n$$\\frac{160}{61} = 2.6230\\ \\text{meq/L}$$\n\n**Expressed as CaCO3**\n$$\\text{Alkalinity} = 2.6230\\times50 = 160\\times\\frac{50}{61} = 131.15\\ \\text{mg/L as CaCO}_3$$\n\n**Rounded equivalent weights.** The usual values 50 and 61 are intended. More precise atomic masses (50.04 and 61.02) give 131.23, just outside the official range of 131.10 to 131.20.\n\n**Answer: 131.15**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 131.1475,
+    "display": "131.15"
+   },
+   "commonMistakes": [
+    "Converting the $\\text{Ca}^{2+}$ instead ($95\\times50/20$) gives 237.5 mg/L; that is calcium hardness, not alkalinity.",
+    "Using the molar mass of CaCO3 (100) instead of its equivalent weight (50) gives 262.30 mg/L."
+   ],
+   "concepts": [
+    "Alkalinity",
+    "Bicarbonate alkalinity",
+    "Expression as CaCO3 equivalent",
+    "Mine water quality"
+   ],
+   "officialKey": "131.10 to 131.20",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q25_MN_alkalinity_caco3_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q26",
+   "year": 2019,
+   "paperQno": 26,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "For a body in free flight, $v^2 = u^2 - 2gs$ links speed and height; two speed conditions fix the launch speed and hence the maximum height $u^2/2g$.",
+   "steps": "Let $u$ be the launch speed at A (upwards positive, heights measured from A).\n\n**At height $+h$ (rising) with speed $v$:**\n$$v^2 = u^2 - 2gh \\qquad (1)$$\n\n**At $h$ below A (falling) with speed $2v$:** the displacement from A is $-h$, so\n$$4v^2 = u^2 + 2gh \\qquad (2)$$\n\n**Solve.** (2) − (1): $3v^2 = 4gh$, so $v^2 = \\tfrac{4}{3}gh$. Then from (1):\n$$u^2 = v^2 + 2gh = \\tfrac{4}{3}gh + 2gh = \\tfrac{10}{3}gh$$\n\n**Maximum height above A**\n$$H = \\frac{u^2}{2g} = \\frac{10gh/3}{2g} = \\frac{5h}{3}$$\n\n**Check:** with $H = 5h/3$, speed below A at $-h$ is $\\sqrt{u^2+2gh} = \\sqrt{16gh/3}$, and at $+h$ it is $\\sqrt{4gh/3}$; the ratio is exactly 2. ✓\n\n**Answer: (A) 5h/3**",
+   "optionAnalysis": {
+    "A": "Correct: $u^2 = 10gh/3$ gives $H = 5h/3$, and the speed ratio at $-h$ and $+h$ is 2.",
+    "B": "With $H = 4h/3$ the speed ratio at $-h$ and $+h$ would be $\\sqrt7 = 2.65$, not 2.",
+    "C": "$6h/7$ is less than $h$, so the stone could never rise to height $h$ at all.",
+    "D": "With $H = 2h$ the speed ratio would be $\\sqrt3 = 1.73$, not 2."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Equations of motion under gravity",
+    "Vertical projectile motion",
+    "Kinematics of a particle"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q26_MN_stone_max_height.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q27",
+   "year": 2019,
+   "paperQno": 27,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Reynolds number for pipe flow, $Re = \\rho VD/\\mu$, with the mean velocity $V = Q/A$.",
+   "steps": "**Mean velocity**\n$$A = \\frac{\\pi}{4}(0.2)^2 = 0.031416\\ \\text{m}^2,\\qquad V = \\frac{Q}{A} = \\frac{0.030}{0.031416} = 0.9549\\ \\text{m/s}$$\n\n**Reynolds number** (water, $\\rho = 1000$ kg/m³):\n$$Re = \\frac{\\rho VD}{\\mu} = \\frac{1000\\times0.9549\\times0.2}{10^{-3}} = 1.91\\times10^{5}$$\n\nThe flow is fully turbulent ($Re \\gg 4000$).\n\n**Answer: (C) 1.91×10⁵**",
+   "optionAnalysis": {
+    "A": "Far too small; $2.83\\times10^3$ would be near-laminar flow and does not follow from $\\rho VD/\\mu$ with these data.",
+    "B": "$2.83\\times10^4$ does not follow from the data; the correct value is about 6.7 times larger.",
+    "C": "Correct: $1000\\times0.955\\times0.2/10^{-3} = 1.91\\times10^5$.",
+    "D": "Ten times too large; it would need a viscosity of $10^{-4}$ Pa s."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reynolds number",
+    "Pipe flow",
+    "Laminar and turbulent flow"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q27_MN_reynolds_number.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q28",
+   "year": 2019,
+   "paperQno": 28,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Linear Algebra"
+   },
+   "concept": "A real matrix is orthogonal when $A^TA = I$, i.e. its columns are mutually orthogonal unit vectors.",
+   "steps": "**Orthogonality of the columns** (checks that the pattern works for any values):\n- $c_1\\cdot c_2 = 0(2\\beta) + \\alpha\\beta - \\alpha\\beta = 0$\n- $c_1\\cdot c_3 = 0 - \\alpha\\gamma + \\alpha\\gamma = 0$\n- $c_2\\cdot c_3 = 2\\beta\\gamma - \\beta\\gamma - \\beta\\gamma = 0$\n\n**Unit length of each column**\n- Column 1 $(0,\\alpha,\\alpha)$: $2\\alpha^2 = 1 \\Rightarrow \\alpha = \\pm\\dfrac{1}{\\sqrt2}$\n- Column 2 $(2\\beta,\\beta,-\\beta)$: $4\\beta^2+\\beta^2+\\beta^2 = 6\\beta^2 = 1 \\Rightarrow \\beta = \\pm\\dfrac{1}{\\sqrt6}$\n- Column 3 $(\\gamma,-\\gamma,\\gamma)$: $3\\gamma^2 = 1 \\Rightarrow \\gamma = \\pm\\dfrac{1}{\\sqrt3}$\n\n**Check:** with these values $A^TA = I$ (verified numerically).\n\n**Answer: (D) ±1/√2, ±1/√6, ±1/√3**",
+   "optionAnalysis": {
+    "A": "$\\alpha = 1/\\sqrt3$ gives the first column a length² of $2/3$, not 1.",
+    "B": "$\\alpha = 1/\\sqrt3$ again fails the first column, and $\\gamma = 1/\\sqrt2$ gives column 3 a length² of $3/2$.",
+    "C": "$\\alpha = 1/\\sqrt6$ gives the first column a length² of $1/3$, not 1.",
+    "D": "Correct: $2\\alpha^2 = 6\\beta^2 = 3\\gamma^2 = 1$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Orthogonal matrix",
+    "Orthonormal columns",
+    "Matrix transpose"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q28_MN_orthogonal_matrix.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q29",
+   "year": 2019,
+   "paperQno": 29,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "A comminution circuit runs primary crushing (jaw or gyratory), secondary crushing (cone), then grinding (rod or ball mills), with screens such as grizzlies for sizing.",
+   "steps": "**Match each item**\n- **P. Gyratory crusher:** large, high-capacity crusher that takes run-of-mine rock → **primary crushing (4)**.\n- **Q. Cone crusher:** a short-head gyratory design for the finer feed from the primary crusher → **secondary crushing (1)**.\n- **R. Ball mill:** tumbling mill using steel balls to reduce particles to fine sizes → **grinding (2)**.\n- **S. Grizzly:** a screen of parallel bars that separates oversize from undersize, often ahead of the primary crusher → **sizing (3)**.\n\nSo P-4, Q-1, R-2, S-3.\n\n**Answer: (C) P-4, Q-1, R-2, S-3**",
+   "optionAnalysis": {
+    "A": "Swaps P and Q: the gyratory crusher is the primary crusher and the cone crusher the secondary.",
+    "B": "A ball mill does not size material and a grizzly does not crush; the gyratory crusher is not secondary.",
+    "C": "Correct: P-4, Q-1, R-2, S-3.",
+    "D": "A gyratory crusher is not a sizing device, and a grizzly does not grind."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Comminution circuit",
+    "Primary and secondary crushing",
+    "Grinding mills",
+    "Grizzly screens"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q30",
+   "year": 2019,
+   "paperQno": 30,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Each underground coal method has a characteristic means of breaking coal and a matching loading or conveying machine.",
+   "steps": "**Match each method**\n- **P. Longwall:** coal is cut by a shearer (C) and carried along the face by an armoured face conveyor (1) → **P-C-1**.\n- **Q. Mechanized bord and pillar:** coal is cut by a continuous miner (A). The miner's own loading head, an apron with gathering arms, loads the coal onto its conveyor and into shuttle cars (3) → **Q-A-3**.\n- **R. Semi-mechanized bord and pillar:** coal is broken by drilling and blasting (B) and loaded by side discharge loaders (4) → **R-B-4**.\n- **S. Blasting gallery:** thick seams are extracted by long-hole drilling and blasting (D) from the galleries, and the coal is mucked by remote-controlled LHDs (2) → **S-D-2**.\n\n**Answer: (B) P-C-1, Q-A-3, R-B-4, S-D-2**",
+   "optionAnalysis": {
+    "A": "Mechanized bord and pillar does not use long-hole blasting, and a blasting gallery is not worked with an SDL on short-hole blasting.",
+    "B": "Correct: P-C-1, Q-A-3, R-B-4, S-D-2.",
+    "C": "A continuous miner does not load into an SDL; its loading head is the apron with gathering arms. SDLs belong to the semi-mechanized drill-and-blast system.",
+    "D": "Longwall faces are not worked by drilling and blasting with gathering-arm loaders, and a shearer is not the cutter in bord and pillar."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Longwall shearer and AFC",
+    "Continuous miner",
+    "Side discharge loader",
+    "Blasting gallery method",
+    "Load-haul-dump"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q31",
+   "year": 2019,
+   "paperQno": 31,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Standard planning tools: Lerchs-Grossmann for the ultimate pit, kriging for reserve (grade) estimation, Lane's method for cut-off grade optimization and Taylor's rule for mine life.",
+   "steps": "**Match each technique**\n- **P. Lerchs-Grossmann algorithm:** a graph-theory method that finds the pit outline of maximum value → **ultimate pit limit (1)**.\n- **Q. Kriging:** the geostatistical best linear unbiased estimator of block grades → **reserve estimation (4)**.\n- **R. Lane's theory:** balances the capacities of mine, mill and market to choose the cut-off grade that maximizes value → **cut-off grade optimization (2)**.\n- **S. Taylor's rule:** an empirical rule, life $\\approx 6.5\\,(\\text{reserve in Mt})^{1/4}$ years, linking reserve to mine life → **mine life (3)**.\n\nSo P-1, Q-4, R-2, S-3.\n\n**Answer: (C) P-1, Q-4, R-2, S-3**",
+   "optionAnalysis": {
+    "A": "Lerchs-Grossmann does not estimate reserves, and Taylor's rule does not define the pit limit.",
+    "B": "Kriging is not a cut-off grade method, Lane's theory does not set mine life, and Taylor's rule is not a reserve estimator.",
+    "C": "Correct: P-1, Q-4, R-2, S-3.",
+    "D": "Lerchs-Grossmann does not give mine life, and Lane's theory is not a reserve estimation technique."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Lerchs-Grossmann algorithm",
+    "Kriging",
+    "Lane's cut-off grade theory",
+    "Taylor's rule"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q32",
+   "year": 2019,
+   "paperQno": 32,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Behind fire seals, oxygen is consumed and not replaced, CO2 rises while the fire burns and then falls as it dies, and firedamp keeps accumulating because nothing removes it.",
+   "steps": "**Expected trend of each gas after sealing**\n- **Oxygen:** starts near 20% (air trapped at sealing) and falls continuously, because the fire consumes it and no fresh air enters.\n- **Carbon dioxide:** rises while the fire is active, peaks, then declines as combustion stops and the sealed atmosphere is diluted by accumulating gas (and some CO2 is absorbed by water and strata).\n- **Methane:** coal keeps emitting firedamp and there is no ventilation to remove it, so its concentration rises steadily, fastest after the fire is out.\n\n**Compare with the figures**\n- **Figure P:** O2 falls from 20%, CO2 shows a hump, CH4 rises steadily. ✓\n- **Figure Q:** the curve starting at 20% and falling is labelled CO2, which is impossible at sealing.\n- **Figure R:** CH4 starts at 20% and falls while O2 rises: the reverse of reality.\n- **Figure S:** CH4 shows a hump and CO2 rises steeply after the fire is extinguished: the labels of CO2 and CH4 are swapped.\n\n**Answer: (A) Figure P**",
+   "optionAnalysis": {
+    "A": "Correct: falling O2, a CO2 peak during the active fire, and steadily rising CH4.",
+    "B": "Shows CO2 starting at about 20% and falling, and O2 with a hump; O2 cannot rise behind seals.",
+    "C": "Shows O2 rising steeply after sealing and CH4 falling, the reverse of what happens.",
+    "D": "Shows CO2 rising steeply after extinction and CH4 peaking and falling; CH4 has no sink in a sealed area."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sealed-off fire areas",
+    "Fire gas analysis",
+    "Firedamp accumulation",
+    "Oxygen depletion"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q33",
+   "year": 2019,
+   "paperQno": 33,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "Under the NPV criterion a project is accepted when its NPV at the required rate is positive, and among acceptable projects the one with the higher NPV is better.",
+   "steps": "Discount each cash flow at 10%: $PV = CF_t/1.1^t$ (Rs crore).\n\n| Year | $1/1.1^t$ | A: CF | A: PV | B: CF | B: PV |\n|---|---|---|---|---|---|\n| 0 | 1.0000 | −200 | −200.000 | −300 | −300.000 |\n| 1 | 0.9091 | 0 | 0 | 0 | 0 |\n| 2 | 0.8264 | 200 | 165.289 | 100 | 82.645 |\n| 3 | 0.7513 | 140 | 105.184 | 150 | 112.697 |\n| 4 | 0.6830 | 0 | 0 | 200 | 136.603 |\n| **NPV** | | | **70.47** | | **31.94** |\n\n**Decision**\n- Both NPVs are positive, so both projects are acceptable.\n- NPV of A (Rs 70.47 crore) exceeds that of B (Rs 31.94 crore), so A is better.\n\nNote that B has the larger undiscounted surplus (150 against 140); its cash arrives later, so discounting reduces it more.\n\n**Answer: (D) Projects A and B both are accepted but project A is better than project B**",
+   "optionAnalysis": {
+    "A": "B has a positive NPV (Rs 31.94 crore), so it should not be rejected.",
+    "B": "Both NPVs are positive, so neither is rejected.",
+    "C": "A has a positive and larger NPV (Rs 70.47 crore); rejecting it is wrong.",
+    "D": "Correct: both NPVs are positive and A's is the larger."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Net present value",
+    "Discounted cash flow",
+    "Project ranking"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q33_MN_npv_two_projects.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q34",
+   "year": 2019,
+   "paperQno": 34,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Each stoping or caving method has signature features: ring drilling in sublevel stoping, grizzly levels in block caving, spherical charges in VCR and cemented fill in underhand cut-and-fill.",
+   "steps": "**Match each feature**\n- **P. Ring drilling:** long holes drilled in fans from sublevel drifts and blasted against an open slot → **sublevel stoping (2)**.\n- **Q. Grizzly sublevel:** in classical block caving, caved ore passes through grizzlies on a grizzly level below the draw points, where oversize is broken → **block caving (4)**.\n- **R. Spherical charge blasting:** short charges (length up to about 6 hole diameters) behave as spheres and blast downward craters, after Livingston's crater theory → **vertical crater retreat (1)**.\n- **S. Cemented hydraulic fill:** in underhand cut-and-fill, each slice is mined beneath the fill of the slice above, so the fill must be cemented to form a self-supporting roof → **underhand cut-and-fill (3)**.\n\nSo P-2, Q-4, R-1, S-3.\n\n**Answer: (C) P-2, Q-4, R-1, S-3**",
+   "optionAnalysis": {
+    "A": "Spherical charges are the hallmark of VCR, not underhand cut-and-fill, and cemented fill as a roof belongs to underhand cut-and-fill, not VCR.",
+    "B": "Ring drilling is not the feature of block caving, and a grizzly sublevel is not part of cut-and-fill stoping.",
+    "C": "Correct: P-2, Q-4, R-1, S-3.",
+    "D": "Ring drilling is not a block caving feature, and a grizzly sublevel does not belong to underhand cut-and-fill."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sublevel stoping",
+    "Block caving",
+    "Vertical crater retreat",
+    "Underhand cut-and-fill",
+    "Cemented fill"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q35",
+   "year": 2019,
+   "paperQno": 35,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "A double integral over a triangle is evaluated as an iterated integral with limits read from the bounding lines; here the integrand $\\sqrt{y(x-y)}$ is simple in $x$ for fixed $y$.",
+   "steps": "**Region.** The sides of the triangle are\n- from (0,0) to (1,1): $x = y$;\n- from (0,0) to (10,1): $x = 10y$;\n- from (1,1) to (10,1): $y = 1$.\n\nSo $0 \\le y \\le 1$ and $y \\le x \\le 10y$. Throughout the region $x \\ge y$, so $xy - y^2 = y(x-y) \\ge 0$.\n\n**Inner integral** (in $x$, for fixed $y$):\n$$\\int_{y}^{10y}\\sqrt{y}\\,(x-y)^{1/2}\\,dx = \\sqrt{y}\\cdot\\frac{2}{3}(x-y)^{3/2}\\Big|_{y}^{10y} = \\sqrt{y}\\cdot\\frac{2}{3}(9y)^{3/2} = \\frac{2}{3}\\cdot27\\,y^{2} = 18y^2$$\n\n**Outer integral**\n$$\\int_0^1 18y^2\\,dy = 6$$\n\n**Check:** numerical integration gives 6.0000.\n\n**Answer: 6**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 6,
+    "display": "6"
+   },
+   "commonMistakes": [
+    "Dropping the $\\sqrt{y}$ factor in the inner integral gives $\\int_0^1 18y^{3/2}dy = 7.2$.",
+    "Taking $x$ from 0 to $10y$ puts part of the region outside the triangle, where $xy - y^2 < 0$ and the integrand is not real."
+   ],
+   "concepts": [
+    "Double integrals",
+    "Change of order and limits of integration",
+    "Area integrals over a triangle"
+   ],
+   "officialKey": "6 to 6",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q35_MN_double_integral_triangle.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q36",
+   "year": 2019,
+   "paperQno": 36,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "In unidirectional cutting the shearer cuts one full web in one direction and returns (flits) without cutting; daily output = cycles per day × coal per web.",
+   "steps": "**Shift length.** It is not printed, but three shifts a day fill 24 h, so each shift is $24/3 = 8$ h, the standard shift. Productive time per shift is $8 - 2 = 6$ h.\n\n**Cycle time** (unidirectional: cut one way, flit back)\n- Cutting run: $200/1.5 = 133.33$ min\n- Flitting run: $200/4.0 = 50.00$ min\n- Cycle: $183.33$ min\n\n**Cycles per day.** Available time $= 3\\times6\\times60 = 1080$ min, so\n$$n = \\frac{1080}{183.33} = 5.891\\ \\text{cycles/day}$$\nThe face works continuously, so a cycle left unfinished at the end of one shift is completed in the next. The fractional cycle therefore counts in the daily average.\n\n**Coal per cycle** (one web over the whole face)\n$$200\\times0.6\\times2.5\\times1.4 = 420\\ \\text{t}$$\n\n**Production per day**\n$$5.891\\times420 = 2474.18\\ \\text{t}$$\n\n**Answer: 2474.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2474.1818,
+    "display": "2474.2"
+   },
+   "commonMistakes": [
+    "Counting only complete cycles (5 per day) gives 2100.0 t.",
+    "Ignoring the 2 h non-operational time gives 3298.9 t.",
+    "Ignoring the flitting run (as if cutting were bi-directional) gives 3402.0 t."
+   ],
+   "concepts": [
+    "Double-ended ranging drum shearer",
+    "Unidirectional cutting",
+    "Shearer cycle time",
+    "Longwall face output"
+   ],
+   "officialKey": "2450.1 to 2550.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q36_MN_derd_production_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q37",
+   "year": 2019,
+   "paperQno": 37,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "With an equality constraint the feasible region of a two-variable LP shrinks to a segment of the line; the other constraints cut that segment, and the optimum lies at one of its ends.",
+   "steps": "**Use the equality.** On $X_1 + X_2 = 10$, put $X_2 = 10 - X_1$.\n\n**Apply the other constraints along the line**\n- $2X_1 + \\tfrac43(10 - X_1) \\le 16 \\Rightarrow \\tfrac23X_1 \\le \\tfrac83 \\Rightarrow X_1 \\le 4$\n- $X_1 \\ge 4$ (given)\n- $X_1 \\le 5$ and $X_2 = 10 - X_1 \\le 8 \\Rightarrow X_1 \\ge 2$: both looser.\n\nSo the feasible set is the single point $X_1 = 4$, $X_2 = 6$.\n\n**Objective**\n$$Z = 48(4) + 36(6) = 192 + 216 = 408$$\n\n**Answer: 408**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 408,
+    "display": "408"
+   },
+   "commonMistakes": [
+    "Overlooking the third constraint and taking $X_1 = 5$, $X_2 = 5$ gives 420, which is infeasible ($2(5) + \\tfrac43(5) = 16.67 > 16$)."
+   ],
+   "concepts": [
+    "Linear programming",
+    "Graphical method",
+    "Equality constraints",
+    "Feasible region"
+   ],
+   "officialKey": "408 to 408",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q37_MN_lp_equality.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q38",
+   "year": 2019,
+   "paperQno": 38,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Shovel output = bucket capacity × fill factor × bulk density × cycles per hour; the fleet size is the target divided by one shovel's annual output, rounded up.",
+   "steps": "**Output per pass**\n$$15\\times0.85\\times3.00 = 38.25\\ \\text{t}$$\n\n**Passes per hour.** $3600/44 = 81.82$, so\n$$38.25\\times81.82 = 3129.5\\ \\text{t/h}$$\n\n**Working hours per year.** $300\\times2\\times4 = 2400$ h, so one shovel gives\n$$3129.5\\times2400 = 7.511\\times10^{6}\\ \\text{t/yr}$$\n\n**Number of shovels**\n$$N = \\frac{30\\times10^6}{7.511\\times10^6} = 3.994 \\Rightarrow 4$$\n\nA fleet size must be rounded up; 3 shovels would fall short of the target.\n\n**Answer: 4**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 4,
+    "display": "4"
+   },
+   "commonMistakes": [
+    "Truncating 3.99 to 3 shovels leaves the target unmet.",
+    "Assuming 8 h shifts instead of the stated 4 h gives 2.00, i.e. 2 shovels."
+   ],
+   "concepts": [
+    "Shovel productivity",
+    "Bucket fill factor",
+    "Equipment fleet sizing"
+   ],
+   "officialKey": "4 to 4",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q38_MN_shovel_number.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q39",
+   "year": 2019,
+   "paperQno": 39,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "A locomotive's maximum drawbar pull is limited by adhesion on its own weight; it must overcome the rolling, gradient and acceleration resistances of the whole train (locomotive plus tubs).",
+   "steps": "**Maximum tractive effort** (adhesion-limited):\n$$F = \\mu_a M_L g = 0.2\\times15\\,000\\times9.81 = 29\\,430\\ \\text{N}$$\n\n**Resistance per kg of train** (pulling up the 1 in 100 gradient, $\\sin\\theta \\approx 0.01$):\n- Rolling (frictional): $0.01g = 0.0981$ N/kg\n- Gradient: $g/100 = 0.0981$ N/kg\n- Acceleration: $0.05$ N/kg\n- Total: $0.2462$ N/kg\n\n**Total train mass**\n$$M = \\frac{29\\,430}{0.2462} = 119\\,537\\ \\text{kg}$$\n\n**Mass of tubs** (subtract the locomotive):\n$$119\\,537 - 15\\,000 = 104\\,537\\ \\text{kg} = 104.5\\ \\text{t}$$\n\nWith $g = 9.8$ m/s² the result is the same to one decimal (104.5 t).\n\n**Answer: 104.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 104.537,
+    "display": "104.5"
+   },
+   "commonMistakes": [
+    "Not subtracting the locomotive's own mass gives 119.5 t.",
+    "Ignoring the acceleration term gives 135.0 t.",
+    "Ignoring the gradient gives 183.7 t."
+   ],
+   "concepts": [
+    "Locomotive haulage",
+    "Adhesion-limited tractive effort",
+    "Train resistance",
+    "Gradient resistance"
+   ],
+   "officialKey": "102.5 to 107.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q39_MN_loco_max_trailing_load.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q40",
+   "year": 2019,
+   "paperQno": 40,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Fans in series pass the same quantity and their pressures add; the mine resistance follows from the square law $P = RQ^2$ at the operating point.",
+   "steps": "**Pressures at $Q = 70$ m³/s**\n- Fan 1: $2000 - 6(70) - 0.2(70)^2 = 2000 - 420 - 980 = 600$ Pa\n- Fan 2: $3000 - 8(70) - 0.2(70)^2 = 3000 - 560 - 980 = 1460$ Pa\n- In series: $P = 600 + 1460 = 2060$ Pa\n\n**Mine resistance**\n$$R = \\frac{P}{Q^2} = \\frac{2060}{70^2} = \\frac{2060}{4900} = 0.4204\\ \\text{N s}^2\\,\\text{m}^{-8}$$\n\n**Answer: 0.42**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.42041,
+    "display": "0.42"
+   },
+   "commonMistakes": [
+    "Using only the larger fan's pressure (1460 Pa) gives 0.30.",
+    "Using $R = P/Q$ instead of $P/Q^2$ gives 29.43."
+   ],
+   "concepts": [
+    "Fans in series",
+    "Fan characteristic curve",
+    "Square law of mine resistance"
+   ],
+   "officialKey": "0.40 to 0.45",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q40_MN_fans_series_resistance.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q41",
+   "year": 2019,
+   "paperQno": 41,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Surface Environment"
+   },
+   "concept": "Sound power levels of independent sources combine on an energy basis: $L = 10\\log_{10}\\sum 10^{L_i/10}$; a missing source is found by subtracting energies, not decibels.",
+   "steps": "**Energy balance**\n$$10^{L_C/10} = 10^{77.5/10} - 10^{68/10} - 10^{70/10}$$\n$$= 5.6234\\times10^{7} - 0.6310\\times10^{7} - 1.0000\\times10^{7} = 3.9925\\times10^{7}$$\n\n**Level of C**\n$$L_C = 10\\log_{10}(3.9925\\times10^{7}) = 76.01\\ \\text{dB}$$\n\n**Check:** $10\\log_{10}(10^{6.8} + 10^{7.0} + 10^{7.601}) = 77.50$ dB. ✓\n\n**Answer: 76.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 76.0124,
+    "display": "76.0"
+   },
+   "commonMistakes": [
+    "Subtracting decibels directly ($77.5 - 68 - 70$) gives a negative, impossible level.",
+    "Subtracting only B's contribution gives 76.7 dB.",
+    "Using $20\\log_{10}$ (the pressure form) instead of $10\\log_{10}$ for power levels gives 65.2 dB."
+   ],
+   "concepts": [
+    "Decibel addition",
+    "Sound power level",
+    "Noise from multiple sources"
+   ],
+   "officialKey": "75.5 to 76.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q41_MN_sound_power_level.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q42",
+   "year": 2019,
+   "paperQno": 42,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Zero flow in a branch means zero pressure drop across it, so the junctions of the parallel split are at the same pressure; the main fan then works only against the rest of the circuit.",
+   "steps": "**Original condition (no booster)**\n- Total quantity: $30 + 40 = 70$ m³/s.\n- Main fan pressure: $1700 - 10(70) = 1000$ Pa.\n- Drop across the parallel split: 400 Pa, so the rest of the circuit (shafts and common airways) takes $1000 - 400 = 600$ Pa.\n- Resistance of the rest of the circuit: $R_s = 600/70^2 = 0.12245$ N s² m⁻⁸.\n- Branch resistances (for reference): $R_A = 400/30^2 = 0.444$, $R_B = 400/40^2 = 0.25$ N s² m⁻⁸.\n\n**With the booster in A and no flow in B**\n- No flow in B means no pressure drop across B, so the two junctions are at the same pressure.\n- The booster supplies all of A's pressure loss; the main fan only has to overcome $R_s$, and all its air passes through A.\n\n**New operating point of the main fan**\n$$R_sQ^2 = 1700 - 10Q \\;\\Rightarrow\\; 0.12245Q^2 + 10Q - 1700 = 0$$\n$$Q = \\frac{-10 + \\sqrt{100 + 4(0.12245)(1700)}}{2(0.12245)} = 83.869\\ \\text{m}^3/\\text{s}$$\n$$P = 1700 - 10(83.869) = 861.31\\ \\text{Pa}$$\n\n**Check:** $R_sQ^2 = 0.12245\\times83.869^2 = 861.31$ Pa. ✓ (The booster must then develop $R_AQ^2 \\approx 3126$ Pa.)\n\n**Answer: 861.31**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 861.309,
+    "display": "861.31"
+   },
+   "commonMistakes": [
+    "Keeping the original operating point gives 1000.00 Pa.",
+    "Assuming the main fan now handles only A's original 30 m³/s gives 1400.00 Pa."
+   ],
+   "concepts": [
+    "Booster fans",
+    "Parallel airways",
+    "Fan operating point",
+    "Ventilation network analysis"
+   ],
+   "officialKey": "858.25 to 865.25",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q42_MN_booster_no_flow.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q43",
+   "year": 2019,
+   "paperQno": 43,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Bearings fix the interior angles of triangle ABC; the river width is the perpendicular from C to the base line AB, $w = AB/(\\cot A + \\cot B)$.",
+   "steps": "**Interior angles** (A west of B, AB runs due east, bearing 90°):\n- At A: between AB (90°) and AC (42°): $\\angle A = 90^\\circ - 42^\\circ = 48^\\circ$.\n- At B: between BA (270°) and BC (335°): $\\angle B = 335^\\circ - 270^\\circ = 65^\\circ$.\n- At C: $180^\\circ - 48^\\circ - 65^\\circ = 67^\\circ$.\n\n**Width** (perpendicular distance $w$ from C to AB). The foot of the perpendicular splits AB into $w\\cot A$ and $w\\cot B$:\n$$w = \\frac{150}{\\cot48^\\circ + \\cot65^\\circ} = \\frac{150}{0.90040 + 0.46631} = \\frac{150}{1.36671} = 109.75\\ \\text{m}$$\n\n**Check by the sine rule:** $AC = 150\\sin65^\\circ/\\sin67^\\circ = 147.69$ m, and $AC\\sin48^\\circ = 109.75$ m. ✓\n\n**Answer: 109.75**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 109.7525,
+    "display": "109.75"
+   },
+   "commonMistakes": [
+    "Using 42° and 25° (angles from the north line) as the base angles at A and B gives 46.08 m."
+   ],
+   "concepts": [
+    "Whole circle bearings",
+    "Triangulation",
+    "Inaccessible distance",
+    "Sine rule"
+   ],
+   "officialKey": "108.00 to 111.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q43_MN_river_width.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q44",
+   "year": 2019,
+   "paperQno": 44,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "OUT",
+    "area": "Not in 2027 syllabus"
+   },
+   "concept": "For $x = a + 1/a$, cubing gives $x^3 = a^3 + 1/a^3 + 3x$; with $a^3 = 3$ the expression collapses to a constant.",
+   "steps": "Let $a = 3^{1/3}$, so $x = a + \\dfrac1a$ and $a^3 = 3$.\n\n**Cube both sides**\n$$x^3 = a^3 + \\frac{1}{a^3} + 3\\cdot a\\cdot\\frac1a\\left(a + \\frac1a\\right) = 3 + \\frac13 + 3x = \\frac{10}{3} + 3x$$\n\n**Rearrange.** Multiply by 3: $3x^3 = 10 + 9x$, so\n$$3x^3 - 9x - 10 = 0$$\n\n**Check:** $x = 2.135611$ gives $3x^3 - 9x - 10 \\approx 10^{-14}$.\n\n**Answer: 0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0,
+    "display": "0"
+   },
+   "commonMistakes": [
+    "Forgetting the cross term $3x$ in the cube ($x^3 = 10/3$) leaves $-9x = -19.22$."
+   ],
+   "concepts": [
+    "Algebraic identities",
+    "Cube of a sum",
+    "Surds"
+   ],
+   "officialKey": "0 to 0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q44_MN_cube_identity.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q45",
+   "year": 2019,
+   "paperQno": 45,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "With friction and shock losses negligible, the pump only lifts water through the static head: input power $= \\rho gQH/\\eta$.",
+   "steps": "**Flow rate.** $3000$ L in $2$ min $= 3.0/120 = 0.025$ m³/s.\n\n**Static head.** The 1000 m pipe rises 1 in 10 along its length: $H = 1000/10 = 100$ m.\n\n**Water power**\n$$P_w = \\rho gQH = 1000\\times9.81\\times0.025\\times100 = 24.525\\ \\text{kW}$$\n\n**Input power to the motor** (combined efficiency 70%):\n$$P_{in} = \\frac{24.525}{0.70} = 35.04\\ \\text{kW}$$\n\n(If \"1 in 10\" is read as a tangent, $H = 1000\\sin(\\tan^{-1}0.1) = 99.50$ m and $P_{in} = 34.86$ kW; with $g = 9.8$ the value is exactly 35.00 kW.)\n\n**Answer: 35.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 35.0357,
+    "display": "35.0"
+   },
+   "commonMistakes": [
+    "Multiplying by the efficiency instead of dividing gives 17.2 kW.",
+    "Treating 2.0 minutes as 2.0 seconds gives a flow of 1.5 m³/s and about 2102 kW."
+   ],
+   "concepts": [
+    "Pump power",
+    "Static head",
+    "Overall efficiency",
+    "Mine drainage"
+   ],
+   "officialKey": "33.0 to 37.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q45_MN_pump_input_power.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q46",
+   "year": 2019,
+   "paperQno": 46,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Slurry density is the volume-weighted mean of solid and water densities; the volume fraction found from it converts to a weight fraction through the ratio of densities.",
+   "steps": "**Volume fraction of sand** ($G_m = 1.45$, $G_s = 2.6$, water $= 1$):\n$$G_m = C_vG_s + (1 - C_v) \\;\\Rightarrow\\; C_v = \\frac{G_m - 1}{G_s - 1} = \\frac{0.45}{1.6} = 0.28125$$\n\n**Weight fraction**\n$$C_w = \\frac{C_vG_s}{G_m} = \\frac{0.28125\\times2.6}{1.45} = 0.50431$$\n\n**Check:** $C_w = \\dfrac{1 - 1/G_m}{1 - 1/G_s} = \\dfrac{0.31034}{0.61538} = 0.50431$. ✓\n\n**Answer: 50.43**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 50.431,
+    "display": "50.43"
+   },
+   "commonMistakes": [
+    "Reporting the volume percentage gives 28.13%.",
+    "Taking the ratio of specific gravities, $1.45/2.6$, gives 55.77%."
+   ],
+   "concepts": [
+    "Slurry concentration",
+    "Weight and volume fraction",
+    "Hydraulic sand stowing"
+   ],
+   "officialKey": "50.00 to 52.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q46_MN_slurry_weight_percent.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q47",
+   "year": 2019,
+   "paperQno": 47,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Vogel's approximation method: at each step compute row and column penalties (difference of the two lowest costs), pick the largest penalty and allocate as much as possible to the cheapest cell in that line.",
+   "steps": "**Data.** Costs (A, B, C, D): M1 = 30, 0, 40, 20; M2 = 24, 16, 22, 40; M3 = 0, 32, 28, 36. Supply 500, 700, 800; demand 300, 400, 600, 700. Both total 2000, so the problem is balanced.\n\n**Steps** (largest penalty in bold; no ties at any step)\n\n| Step | Row penalties M1, M2, M3 | Column penalties | Allocation |\n|---|---|---|---|\n| 1 | 20, 6, **28** | A 24, B 16, C 6, D 16 | M3–A = 300 at 0 |\n| 2 | **20**, 6, 4 | B 16, C 6, D 16 | M1–B = 400 at 0 |\n| 3 | **20**, 18, 8 | C 6, D 16 | M1–D = 100 at 20 |\n| 4 | –, **18**, 8 | C 6, D 4 | M2–C = 600 at 22 |\n| 5 | only column D left | | M2–D = 100 at 40, M3–D = 500 at 36 |\n\n**Total cost**\n$$300(0) + 400(0) + 100(20) + 600(22) + 100(40) + 500(36)$$\n$$= 0 + 0 + 2000 + 13\\,200 + 4000 + 18\\,000 = 37\\,200$$\n\nThere are 6 allocated cells $(= m + n - 1)$, so the solution is non-degenerate. A MODI test shows cell M2–B has a reduced cost of −4, so this VAM solution is not optimal; the optimum is 36 800. The question asks for the VAM cost, however.\n\n**Answer: 37200**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 37200,
+    "display": "37200"
+   },
+   "commonMistakes": [
+    "Using the north-west corner rule instead gives 51 200.",
+    "Going on to optimise with MODI/stepping-stone gives 36 800, which is the optimum, not the VAM cost asked for."
+   ],
+   "concepts": [
+    "Transportation problem",
+    "Vogel's approximation method",
+    "Initial basic feasible solution"
+   ],
+   "officialKey": "37200 to 37200",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q47_MN_vogel_transport.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q48",
+   "year": 2019,
+   "paperQno": 48,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Tributary area theory: the pillars of a panel carry the full overburden load over the zone they support, so average pillar stress = vertical stress × (zone area / pillar area).",
+   "steps": "**Read from the figure.** Six square pillars of 25 m, in 2 rows of 3, separated by 5 m galleries. The dashed zone boundary runs along the middle of the surrounding galleries, i.e. 2.5 m outside each outer pillar, so each pillar has a tributary square of $25 + 5 = 30$ m.\n\n**Vertical stress at 300 m**\n$$\\sigma_v = \\gamma H = 25\\times300 = 7500\\ \\text{kPa} = 7.5\\ \\text{MPa}$$\n\n**Areas**\n- Zone: $(3\\times30)\\times(2\\times30) = 90\\times60 = 5400$ m²\n- Pillars: $6\\times25^2 = 3750$ m²\n\n**Average pillar stress**\n$$\\sigma_p = 7.5\\times\\frac{5400}{3750} = 10.8\\ \\text{MPa}$$\n\n**Safety factor**\n$$FS = \\frac{15}{10.8} = 1.389$$\n\n**Answer: 1.39**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 1.38889,
+    "display": "1.39"
+   },
+   "commonMistakes": [
+    "Drawing the zone only to the outer pillar edges (85 × 55 m) gives 1.60.",
+    "Taking full 5 m galleries all round the panel (95 × 65 m) gives 1.21.",
+    "Comparing the strength with $\\sigma_v$ alone (no area correction) gives 2.00."
+   ],
+   "concepts": [
+    "Tributary area theory",
+    "Pillar stress",
+    "Pillar safety factor",
+    "Bord and pillar design"
+   ],
+   "officialKey": "1.38 to 1.40",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q48_MN_pillar_safety_factor.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q49",
+   "year": 2019,
+   "paperQno": 49,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "The unfilled part of an inverted frustum is itself a frustum; its volume $\\tfrac{\\pi h}{3}(r_1^2 + r_1r_2 + r_2^2)$ divided by the inflow rate gives the filling time.",
+   "steps": "**Read from the figure.** Bottom diameter 100 m (radius 50 m), top diameter 200 m (radius 100 m), depth 6 m; water already 2 m deep.\n\n**Radius at the present water level.** The radius grows linearly with height:\n$$r_2 = 50 + (100 - 50)\\times\\frac{2}{6} = 66.667\\ \\text{m}$$\n\n**Volume still to fill** (frustum from 2 m to 6 m, height 4 m):\n$$V = \\frac{\\pi\\times4}{3}\\left(66.667^2 + 66.667\\times100 + 100^2\\right) = \\frac{4\\pi}{3}(21\\,111.1) = 88\\,430\\ \\text{m}^3$$\n\n**Check:** total volume $109\\,956$ m³ minus the lower 2 m ($21\\,526$ m³) $= 88\\,430$ m³. ✓\n\n**Time**\n$$t = \\frac{88\\,430}{500} = 176.86\\ \\text{h} = \\frac{176.86}{24} = 7.37\\ \\text{days}$$\n\n**Answer: 7.4**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 7.3692,
+    "display": "7.4"
+   },
+   "commonMistakes": [
+    "Assuming volume proportional to depth (4/6 of the total) gives 6.1 days.",
+    "Filling the whole sump from empty gives 9.2 days.",
+    "Taking 100 m and 200 m as radii instead of diameters gives 29.5 days."
+   ],
+   "concepts": [
+    "Volume of a frustum",
+    "Sump capacity",
+    "Mine drainage"
+   ],
+   "officialKey": "7.1 to 7.5",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q49_MN_frustum_sump.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q50",
+   "year": 2019,
+   "paperQno": 50,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "In continuum damage mechanics the unloading modulus of damaged rock is $E(1-D)$; the slope of the unloading line from a post-peak point to the plastic strain gives $D$.",
+   "steps": "**Read from the figure.** Point A on the post-peak curve is $(\\varepsilon, \\sigma) = (0.015, 50\\ \\text{MPa})$. Unloading from A follows a straight line with slope $E(1-D)$ down to the plastic strain $\\varepsilon_p = 0.005$ at zero stress. $E = 20\\,000$ MPa.\n\n**Slope of the unloading line**\n$$E(1-D) = \\frac{50 - 0}{0.015 - 0.005} = \\frac{50}{0.010} = 5000\\ \\text{MPa}$$\n\n**Damage parameter**\n$$1 - D = \\frac{5000}{20\\,000} = 0.25 \\;\\Rightarrow\\; D = 0.75$$\n\n**Answer: 0.75**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.75,
+    "display": "0.75"
+   },
+   "commonMistakes": [
+    "Using the secant modulus to A ($50/0.015 = 3333$ MPa) gives $D = 0.83$."
+   ],
+   "concepts": [
+    "Damage mechanics",
+    "Post-peak behaviour of rock",
+    "Unloading modulus",
+    "Plastic strain"
+   ],
+   "officialKey": "0.72 to 0.77",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q50_MN_damage_parameter.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q51",
+   "year": 2019,
+   "paperQno": 51,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Kirsch solution: on the boundary of a circular opening, $\\sigma_\\theta = P[(1+k) + 2(1-k)\\cos2\\theta]$, with $\\theta$ measured from the horizontal axis when $P$ is vertical and $kP$ horizontal.",
+   "steps": "**Read from the figure.** Vertical field stress $P$, horizontal $kP$. B is at the side wall (on the horizontal diameter, $\\theta = 0^\\circ$); A is on the boundary at $45^\\circ$ above the horizontal.\n\n**Boundary tangential stress**\n$$\\sigma_\\theta = P\\left[(1+k) + 2(1-k)\\cos2\\theta\\right]$$\n- At B ($\\theta = 0^\\circ$): $\\sigma_B = P[(1+k) + 2(1-k)] = (3-k)P$\n- At A ($\\theta = 45^\\circ$, $\\cos90^\\circ = 0$): $\\sigma_A = (1+k)P$\n\n**Condition $\\sigma_A = 3\\sigma_B$**\n$$1 + k = 3(3 - k) \\;\\Rightarrow\\; 4k = 8 \\;\\Rightarrow\\; k = 2$$\n\n**Check:** $\\sigma_A = 3P$, $\\sigma_B = P$, ratio 3. ✓\n\n**Answer: 2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2,
+    "display": "2"
+   },
+   "commonMistakes": [
+    "Using the crown stress $(3k-1)P$ for B gives $k = 0.5$."
+   ],
+   "concepts": [
+    "Kirsch equations",
+    "Stress concentration around circular openings",
+    "In-situ stress ratio"
+   ],
+   "officialKey": "2 to 2",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q51_MN_kirsch_stress_ratio.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q52",
+   "year": 2019,
+   "paperQno": 52,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Explosive power is the rate of energy release: the heat of explosion of the whole column divided by the time the detonation front takes to run along it (charge length / VOD).",
+   "steps": "**Charge mass**\n$$m = \\frac{\\pi}{4}(0.2)^2\\times8\\times800 = 0.031416\\times8\\times800 = 201.06\\ \\text{kg}$$\n\n**Energy released.** $912$ cal/g $= 912$ kcal/kg $= 912\\times4.2 = 3830.4$ kJ/kg, so\n$$E = 201.06\\times3830.4 = 7.7015\\times10^{5}\\ \\text{kJ} = 770.15\\ \\text{MJ}$$\n\n**Detonation time.** With bottom initiation the front travels the full 8 m column:\n$$t = \\frac{8}{4500} = 1.7778\\times10^{-3}\\ \\text{s}$$\n\n**Power**\n$$P = \\frac{E}{t} = \\frac{770.15\\times10^{6}}{1.7778\\times10^{-3}} = 4.332\\times10^{11}\\ \\text{W} = 433.2\\ \\text{GW}$$\n\n**Answer: 433.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 433.208,
+    "display": "433.2"
+   },
+   "commonMistakes": [
+    "Leaving the energy in kcal (no ×4.2) gives 103.1.",
+    "Taking 200 mm as the radius gives 1732.8 GW."
+   ],
+   "concepts": [
+    "Explosive power",
+    "Heat of explosion",
+    "Velocity of detonation",
+    "Charge mass per hole"
+   ],
+   "officialKey": "430.0 to 437.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q52_MN_explosive_power.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q53",
+   "year": 2019,
+   "paperQno": 53,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Wedge with smooth rollers: the inter-wedge force acts normal to the 10° interface; friction acts only at the floor (on A) and the wall (on B), each opposing the impending motion.",
+   "steps": "**Read from the figure.** Wedge A lies on the floor C and is pushed to the right by $P$; its top slopes down to the right at 10°. Wedge B carries the 100 kg rock and bears against the wall D on its right; its underside matches A's slope. Rollers between A and B are smooth. $\\mu = 0.3$ at C and at D.\n\n**Wedge B (impending upward motion).** The roller force $R$ is normal to the interface, pointing up and towards the wall, at 10° to the vertical. The wall gives a normal force $N_D$ to the left and friction $0.3N_D$ downwards.\n- Horizontal: $N_D = R\\sin10^\\circ$\n- Vertical: $R\\cos10^\\circ = W + 0.3N_D$\n\n$$R = \\frac{W}{\\cos10^\\circ - 0.3\\sin10^\\circ} = \\frac{100}{0.98481 - 0.05209} = 107.21\\ \\text{kg}$$\n\n**Wedge A (impending motion to the right).** It receives $R$ from B (down and to the left), the floor normal $N_C$ and floor friction $0.3N_C$ to the left.\n- Vertical: $N_C = R\\cos10^\\circ = 105.59$ kg\n- Horizontal: $P = R\\sin10^\\circ + 0.3N_C = 18.62 + 31.68 = 50.29$ kg\n\n**Check:** the two results combine to $P = W\\tan(10^\\circ + \\phi)$ with $\\phi = \\tan^{-1}0.3 = 16.70^\\circ$: $100\\tan26.70^\\circ = 50.29$ kg. ✓\n\n**Answer: 50.3**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 50.2931,
+    "display": "50.3"
+   },
+   "commonMistakes": [
+    "Ignoring the wall friction at D gives 47.6 kg.",
+    "Ignoring all friction gives $100\\tan10^\\circ = 17.6$ kg."
+   ],
+   "concepts": [
+    "Wedge friction",
+    "Free-body diagrams",
+    "Equilibrium of connected bodies",
+    "Angle of friction"
+   ],
+   "officialKey": "50.0 to 51.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q53_MN_wedge_rollers.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q54",
+   "year": 2019,
+   "paperQno": 54,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Plane failure on a daylighting joint: $FS = (cA + W\\cos\\psi_p\\tan\\phi)/(W\\sin\\psi_p)$, with the block weight found from the triangle between the face, the crest and the joint.",
+   "steps": "**Read from the figure.** Slope face 60°, joint 30°, the joint daylights on the face 8 m below the crest; the shaded block is the triangle above the joint (no tension crack, no water). Values per metre run.\n\n**Block area and weight**\n$$A_b = \\tfrac12H^2(\\cot\\psi_p - \\cot\\psi_f) = \\tfrac12(8^2)(\\cot30^\\circ - \\cot60^\\circ) = 32(1.7321 - 0.5774) = 36.95\\ \\text{m}^2$$\n$$W = 25\\times36.95 = 923.76\\ \\text{kN/m}$$\n\n**Joint length.** $L = H/\\sin30^\\circ = 8/0.5 = 16$ m.\n\n**Forces along the joint**\n- Driving: $W\\sin30^\\circ = 461.88$ kN/m\n- Cohesion: $cL = 40\\times16 = 640.00$ kN/m\n- Friction: $W\\cos30^\\circ\\tan25^\\circ = 923.76\\times0.8660\\times0.4663 = 373.05$ kN/m\n\n**Safety factor**\n$$FS = \\frac{640.00 + 373.05}{461.88} = 2.193$$\n\n**Answer: 2.19**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2.19331,
+    "display": "2.19"
+   },
+   "commonMistakes": [
+    "Ignoring the cohesion gives $\\tan25^\\circ/\\tan30^\\circ = 0.81$.",
+    "Applying the cohesion over 8 m (the height) instead of the 16 m joint length gives 1.50."
+   ],
+   "concepts": [
+    "Plane failure",
+    "Limit equilibrium",
+    "Mohr-Coulomb shear strength",
+    "Rock slope stability"
+   ],
+   "officialKey": "2.12 to 2.22",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q54_MN_plane_failure_fs.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2019-MN-Q55",
+   "year": 2019,
+   "paperQno": 55,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "For a continuous random variable, $E[g(X)] = \\int g(x)f(x)\\,dx$ over the support.",
+   "steps": "**Check the density.** $\\int_0^1 3x^2\\,dx = 1$, so $f$ is a valid pdf.\n\n**Second moment**\n$$E(X^2) = \\int_0^1 x^2\\cdot3x^2\\,dx = 3\\int_0^1 x^4\\,dx = \\frac{3}{5} = 0.6$$\n\n**Answer: 0.6**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.6,
+    "display": "0.6"
+   },
+   "commonMistakes": [
+    "Computing $E(X) = 3/4$ instead gives 0.8 after rounding.",
+    "Computing the variance $3/5 - (3/4)^2 = 0.0375$ gives 0.0."
+   ],
+   "concepts": [
+    "Expectation of a continuous random variable",
+    "Moments",
+    "Probability density function"
+   ],
+   "officialKey": "0.5 to 0.7",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q55_MN_expectation_x2.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  }
+ ]
+}

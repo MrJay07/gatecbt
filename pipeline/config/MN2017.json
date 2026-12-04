@@ -1,0 +1,38 @@
+{
+  "layout": "text",
+  "dpi": 200,
+  "pad": 3,
+  "year": 2017,
+  "paperPdf": "sources/pdf/papers/MN2017.pdf",
+  "keyPdf": "sources/pdf/keys/MN2017ANSKEY.pdf",
+  "keyTable": {
+    "typeCol": 1,
+    "sectionCol": 2,
+    "keyCol": 3,
+    "keyEnd": -1,
+    "minWords": 4
+  },
+  "pages": [
+    2,
+    22
+  ],
+  "label": {
+    "pattern": "Question Number : n",
+    "x": [
+      8,
+      22
+    ],
+    "excludeLine": true
+  },
+  "cropX": [
+    8,
+    590
+  ],
+  "stopPatterns": [
+    "^\\s*Options\\s*:",
+    "^\\s*Correct\\s+Answer"
+  ],
+  "skipStemCheck": true,
+  "note": "Question bodies are images in this PDF, so there is no text to compare with the survey stem; label order and a visual review are the checks.",
+  "webpQuality": 92
+}

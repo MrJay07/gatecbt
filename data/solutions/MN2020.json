@@ -1,0 +1,2673 @@
+{
+ "year": 2020,
+ "paper": "MN",
+ "label": "Worked solution — unofficial (AI-prepared)",
+ "solutions": [
+  {
+   "questionId": "MN2020-GA-Q1",
+   "year": 2020,
+   "paperQno": 1,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "An honour is conferred *on* (or *upon*) a person, and *at* marks a ceremony held at a named venue.",
+   "steps": "**First blank.** The idiom is *confer something on (or upon) someone*. The award is the subject here, so the recipient is introduced by *on*: the award was *conferred on* Mary Kom. *Conferred to* and *conferred with* are not the standard pattern.\n\n**Second blank.** An event is held *at* a named venue: a ceremony *at* the Rashtrapati Bhavan. *In* is used for being inside an enclosed space or a larger area such as a city (*in New Delhi*, as the sentence itself shows).\n\nThe pair is *on, at*.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "*Conferred with* is not the idiom for introducing the recipient; an award is conferred *on* a person.",
+    "B": "*On* is right, but a ceremony is held *at* a named venue; *in* would stress the inside of the building and is not the natural choice.",
+    "C": "Correct: the award was *conferred on* Mary Kom at a ceremony *at* the Rashtrapati Bhavan.",
+    "D": "*Conferred to* is not idiomatic; the verb takes *on/upon* before the recipient."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Prepositions",
+    "Verb–preposition collocation (confer on)",
+    "Prepositions of place (at/in)"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q2",
+   "year": 2020,
+   "paperQno": 2,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "*Despite* signals a contrast, so the blank must go against what poor performances would suggest.",
+   "steps": "**Signal word.** *Despite* sets up a contrast: the second part of the sentence must go against what the first part leads us to expect.\n- A string of poor performances would normally make selection unlikely.\n- The contrast therefore needs a word meaning *good* or *likely*.\n\n*Bright* (the chances are bright, i.e. selection is likely) gives exactly that contrast.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "*Slim* agrees with the poor form instead of contrasting with it, so *despite* would make no sense.",
+    "B": "Correct: *bright* chances contrast with the poor performances, as *despite* requires.",
+    "C": "*Obvious* does not collocate naturally with *chances* and gives no clear contrast.",
+    "D": "*Uncertain* is what poor form would lead us to expect, so it gives no contrast."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sentence completion",
+    "Contrast signalled by 'despite'"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q3",
+   "year": 2020,
+   "paperQno": 3,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "The pair links a verb to its opposite; the standard opposite of *associate* is *dissociate*.",
+   "steps": "**Relation.** *Uncover* is the opposite of *cover*: it undoes the action. The blank needs the standard English word that undoes *associate*.\n\n- That word is *dissociate* (also *disassociate*): to separate or disconnect.\n- English fixes the negating prefix word by word, so the prefix need not be *un-*. What must match is the relationship (verb : its opposite), not the spelling.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "*Unassociate* copies the prefix of *uncover* but is not a standard English word.",
+    "B": "*Inassociate* is not an English word.",
+    "C": "*Misassociate* would mean to associate wrongly; it does not undo an association.",
+    "D": "Correct: *dissociate* is the standard opposite of *associate*."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Analogy",
+    "Antonyms formed with prefixes"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q4",
+   "year": 2020,
+   "paperQno": 4,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "A valid inference follows from the passage without adding claims or changing how certain the speakers are.",
+   "steps": "**What the passage says**\n- Floods have hit kharif (summer-sown) output.\n- Officials *believe* the loss can be made up by the rabi (winter-sown) output, so the 291 Mt target for crop year 2019-20 can still be met.\n- They *hope* the July–August rains will keep the soil moist and help the rabi crops.\n\nSo the officials hope to meet the target through a good rabi harvest. That is statement (D).\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Officials only *believe* and *hope*; nothing was *declared*. The rains are a means to a good rabi crop, not the stated reason the target is met.",
+    "B": "November–February is the rabi growing period; the target is for the crop year July–June, and the passage does not say it will be met by February.",
+    "C": "Contradicts the passage: officials believe the flood loss can be recovered.",
+    "D": "Correct: officials hope a good rabi output will make up the kharif loss so the target is met."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reading comprehension",
+    "Inference"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q5",
+   "year": 2020,
+   "paperQno": 5,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "The sum of the first m natural numbers is m(m+1)/2, and the sum of the first n odd numbers is n².",
+   "steps": "**Sum of the first $2n$ natural numbers**\n$$S_1=\\frac{2n(2n+1)}{2}=n(2n+1)=2n^2+n$$\n**Sum of the first $n$ odd numbers**\n$$S_2=1+3+\\dots+(2n-1)=n^2$$\n**Difference**\n$$S_1-S_2=2n^2+n-n^2=n^2+n$$\n**Check** with $n=3$: $1+2+\\dots+6=21$ and $1+3+5=9$, so the difference is $12=3^2+3$ ✓\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "$n^2-n$ gives 6 for $n=3$, not the true difference 12.",
+    "B": "Correct: $n^2+n$; for $n=3$ it gives 12.",
+    "C": "$2n^2-n$ gives 15 for $n=3$, not 12.",
+    "D": "$2n^2+n$ is the sum of the first $2n$ natural numbers alone (21 for $n=3$); the odd-number sum has not been subtracted."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Arithmetic series",
+    "Sum of odd numbers"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q5_GA_sum_difference.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q6",
+   "year": 2020,
+   "paperQno": 6,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Verbal Aptitude"
+   },
+   "concept": "The repo rate is the price commercial banks pay to borrow from RBI, so it moves their cost of funds and, in turn, their lending.",
+   "steps": "**From the passage.** The repo rate is the rate at which RBI lends to commercial banks. It is therefore the price banks pay for funds borrowed from RBI.\n\n**Consequence**\n- A **lower** repo rate makes this borrowing cheaper for banks.\n- Cheaper funds let banks lend more to their customers.\n- A higher repo rate works the other way: borrowing costs rise and lending falls.\n\nOnly (D) gives the right direction for both effects.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Wrong direction: a lower repo rate reduces, not increases, the banks' cost of borrowing.",
+    "B": "Wrong direction: a higher repo rate raises the cost of borrowing and tends to reduce lending.",
+    "C": "A higher repo rate raises, not lowers, the cost of borrowing; its two halves are also inconsistent with each other.",
+    "D": "Correct: a lower repo rate cuts the banks' cost of borrowing from RBI and encourages more lending."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Reading comprehension",
+    "Inference",
+    "Repo rate"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q7",
+   "year": 2020,
+   "paperQno": 7,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Analytical Aptitude"
+   },
+   "concept": "Fix one person's seat on the circle, place everyone the clues fix, and test each statement in every arrangement that remains.",
+   "steps": "**Set-up.** Number the 8 seats 0–7 round the table, with the number increasing to each person's right. Put R in seat 0.\n- **Clue II:** U is second to the right of R, so U is in seat 2.\n- **Clue III:** T is third to the left of R, so T is in seat $-3\\equiv5$.\n- **Free seats:** 1, 3, 4, 6, 7.\n- **Clue I:** S and W must be 4 seats apart. Among the free seats only 3 and 7 form such a pair, so $\\{S, W\\}=\\{3, 7\\}$.\n- **Clue IV:** V is next to S.\n  - If S = 3, its neighbours are seat 2 (U) and seat 4, so V = 4. Then W = 7, and P, Q take seats 1 and 6.\n  - If S = 7, its neighbours are seat 6 and seat 0 (R), so V = 6. Then W = 3, and P, Q take seats 1 and 4.\n\nThat gives four arrangements, because P and Q can swap in each case.\n\n**Test the statements**\n- P and Q always sit in seats {1, 6} or {1, 4}. Seat 1 faces seat 5, which is T, so P and Q are never opposite. **(C) is always true.**\n- R's neighbours are seats 1 and 7. P (or Q) is in seat 1 in only half the arrangements, so (A) and (B) need not hold.\n- When S = 7, R (seat 0) is on S's right, not its left. When S = 3, R is not beside S at all. So (D) is never true.\n\nA brute-force check of all $8!$ seatings finds exactly these 4 arrangements and confirms that only (C) holds in all of them.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "P is next to R only when P takes seat 1; in the other arrangements Q is there, so this need not be true.",
+    "B": "Q is next to R only when Q takes seat 1; it fails when P takes that seat.",
+    "C": "Correct: P and Q always occupy seats {1, 6} or {1, 4}, which are never opposite (seat 1 faces T).",
+    "D": "Never true: when S sits beside R, R is on S's right; otherwise S is not beside R."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Circular seating arrangement",
+    "Must-be-true reasoning"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q7_GA_circular_seating.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q8",
+   "year": 2020,
+   "paperQno": 8,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "Cars approaching each other together cover the full distance; P's one-hour head start must be added to its travel time.",
+   "steps": "**Times to the crossing**\n- Q travels 75 min $=1.25$ h.\n- P started 1 h earlier, so it travels $2.25$ h.\n\n**Equation.** Let Q's speed be $v$ km/h, so P's speed is $v+10$. Together they cover 233 km:\n$$2.25(v+10)+1.25v=233$$\n$$3.5v+22.5=233\\;\\Rightarrow\\;v=\\frac{210.5}{3.5}=60.143\\ \\text{km/h}$$\n\n**Distance covered by Q**\n$$d_Q=1.25\\times60.143=75.18\\ \\text{km}\\approx75.2\\ \\text{km}$$\n**Check:** P covers $2.25\\times70.143=157.82$ km, and $157.82+75.18=233$ km ✓\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "If Q covered 66.6 km its speed would be 53.28 km/h, and the two cars would cover only 208.98 km in all, not 233 km.",
+    "B": "Correct: Q covers 75.18 km ≈ 75.2 km, and the two distances add up to 233 km.",
+    "C": "88.2 km would make the two distances add up to 269.46 km, more than the 233 km between the cities.",
+    "D": "116.5 km is simply half the distance; it ignores P's head start and higher speed (the distances would add up to 348.70 km)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Relative speed",
+    "Time and distance"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q8_GA_cars_crossing.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q9",
+   "year": 2020,
+   "paperQno": 9,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "A skew-symmetric matrix (m_ij = −m_ji, zero diagonal) is fixed completely by its entries above the diagonal.",
+   "steps": "**Structure.** The diagonal is zero, and each entry below the diagonal is the negative of its mirror entry above it ($m_{ji}=-m_{ij}$). So only the entries above the diagonal are free.\n\n**Count** for a $4\\times4$ matrix:\n$$\\frac{n(n-1)}{2}=\\frac{4\\times3}{2}=6$$\nThey are $m_{12}, m_{13}, m_{14}, m_{23}, m_{24}, m_{34}$.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "Zero entries would fix only the zero matrix; in general the 6 upper entries are free and must be given.",
+    "B": "Correct: the 6 entries above the diagonal fix the whole matrix.",
+    "C": "12 counts all off-diagonal entries, ignoring that each lower entry is set by the upper one.",
+    "D": "16 counts every entry, including the zero diagonal and the dependent lower half."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Skew-symmetric matrix",
+    "Counting independent entries"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q9_GA_skew_matrix.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-GA-Q10",
+   "year": 2020,
+   "paperQno": 10,
+   "section": "GA",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "GA",
+    "area": "Quantitative Aptitude"
+   },
+   "concept": "With the same investment I every year, revenue in a year is I(1 + profit%/100), so total revenues compare through 6I plus the summed profit fractions.",
+   "steps": "**Values read from the chart (profit %)**\n\n| Year | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Sum |\n|---|---|---|---|---|---|---|---|\n| P | 10 | 20 | 40 | 40 | 50 | 40 | 200 |\n| Q | 20 | 30 | 30 | 50 | 60 | 60 | 250 |\n\n**Revenue.** Each company invests the same amount $I$ every year. Revenue in a year is investment plus profit, $I(1+p/100)$. Over six years:\n- P: $6I+2.00I=8.0I$\n- Q: $6I+2.50I=8.5I$\n\n**Ratio**\n$$\\frac{8.0I}{8.5I}=\\frac{16}{17}$$\nComparing the profits alone (200 : 250 = 4 : 5) is a slip: revenue includes the amount invested.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "15 : 17 does not match the totals 8.0I : 8.5I from the chart.",
+    "B": "Correct: total revenues are 8.0I and 8.5I, i.e. 16 : 17.",
+    "C": "17 : 15 would make P's revenue the larger, but P's profits are lower in total.",
+    "D": "17 : 16 is the correct ratio inverted (Q to P)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Data interpretation (bar chart)",
+    "Profit percentage and revenue"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q10_GA_profit_revenue.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q1",
+   "year": 2020,
+   "paperQno": 1,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Linear Algebra"
+   },
+   "concept": "Eigenvalues are the roots of det(A − λI) = 0; for a 2×2 matrix this is λ² − (trace)λ + det = 0.",
+   "steps": "**Characteristic equation**\n$$\\det(A-\\lambda I)=(1-\\lambda)(2-\\lambda)-4\\times3=0$$\n$$\\lambda^2-3\\lambda+2-12=\\lambda^2-3\\lambda-10=0$$\n$$(\\lambda-5)(\\lambda+2)=0\\;\\Rightarrow\\;\\lambda=5,\\ -2$$\n\n**Check:** sum $=5+(-2)=3=$ trace ✓; product $=-10=\\det A$ ✓\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "6 and 4 have sum 10 and product 24, not the trace 3 and determinant −10.",
+    "B": "4 and 5 have sum 9 and product 20; neither matches.",
+    "C": "Correct: −2 and 5 have sum 3 (the trace) and product −10 (the determinant).",
+    "D": "−4 and 5 have sum 1 and product −20; neither matches."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Eigenvalues",
+    "Characteristic equation",
+    "Trace and determinant"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q1_MN_eigenvalues.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q2",
+   "year": 2020,
+   "paperQno": 2,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "An electric delay detonator fires in the order fuse head → delay element → priming charge → base charge, starting from the lead-wire end.",
+   "steps": "**Reading the figure** (top to bottom): the lead wires pass through a neoprene plug; P is the small element at the ends of the lead wires inside the neoprene sleeve; Q is a column with a central core just below it; R is a cross-hatched layer sitting directly on the base charge.\n\n**Firing sequence of an electric delay detonator**\n1. **Fuse head (P):** current heats the bridge wire, which ignites the match-head composition around it. It must sit at the ends of the lead wires.\n2. **Delay element (Q):** a slow-burning composition in a metal tube. Its length sets the delay time, so it lies between the fuse head and the explosive charges.\n3. **Priming charge (R):** a small charge of primary explosive (e.g. lead azide) that turns burning into detonation. It must sit directly on the base charge.\n4. **Base charge:** a secondary high explosive (e.g. PETN) that gives the output.\n\nSo P, Q and R are the fuse head, the delay element and the priming charge.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: fuse head at the wire ends, delay element next, priming charge on the base charge.",
+    "B": "Puts the priming charge above the delay element; the primer would then be separated from the base charge it must initiate.",
+    "C": "Puts the priming charge at the wire ends and the fuse head beside the base charge; the bridge wire and fuse head must be at the lead-wire end.",
+    "D": "Puts the delay element at the wire ends; the fuse head must be there, with the bridge wire, ahead of the delay."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Electric delay detonator",
+    "Fuse head",
+    "Delay element",
+    "Priming and base charge"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q3",
+   "year": 2020,
+   "paperQno": 3,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Shaft hoists use a detaching hook against overwind at the headframe, converging (narrowing) guides to arrest an overrunning cage at the shaft bottom, and keps to rest cages at landings.",
+   "steps": "**Detaching hook (P).** It is fitted between the rope capel and the cage. If the cage overwinds, the hook is drawn through a detaching (catch) plate in the headframe. The plate forces the hook open: the rope is released, and the hook catches on the plate so the cage hangs safely. This is **overwinding safety on the surface (1)**.\n\n**Narrowing rigid guides (Q).** Beyond the extreme landing, the rigid guides converge (taper). A cage that runs past the landing is gripped by friction and brought to rest. In a two-cage winder, when one cage overwinds at the top, the other overruns into the sump, so converging guides at the shaft bottom give **overwinding safety underground (3)**.\n\n**Keps (R).** Keps are retractable supports at a landing on which the cage rests during loading and unloading. They take the load off the rope and keep the cage level with the landing: **resting cages (2)**.\n\nMatching: P-1, Q-3, R-2.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Swaps Q and R: keps rest the cage at landings and do not arrest an overwind; narrowing guides arrest an overrunning cage rather than rest it.",
+    "B": "The detaching hook works with its catch plate in the headframe, so it guards against overwind at the surface, not underground.",
+    "C": "The detaching hook is an overwind device, not a cage rest, and keps do not prevent overwinding.",
+    "D": "Correct: detaching hook → surface overwind, narrowing guides → overwind at the shaft bottom, keps → resting cages."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Shaft hoisting safety devices",
+    "Detaching hook",
+    "Keps",
+    "Cage arresting guides"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q4",
+   "year": 2020,
+   "paperQno": 4,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "On a line free of local attraction, the fore and back bearings differ by exactly 180°, so both end stations of that line are free.",
+   "steps": "**Difference between fore and back bearings of each line**\n\n| Line | FB | BB | Difference | Error |\n|---|---|---|---|---|\n| PQ | 132°30′ | 313°30′ | 181°00′ | +1°00′ |\n| QR | 123°30′ | 303°30′ | 180°00′ | 0 |\n| RS | 182°30′ | 2°15′ | 180°15′ | +0°15′ |\n| ST | 288°45′ | 108°00′ | 180°45′ | +0°45′ |\n\nOnly QR differs by exactly 180°. Its fore bearing is observed at Q and its back bearing at R, so both stations are unaffected: **Q and R are free from local attraction.**\n\nThe other stations (P, S, T) are affected, and the corrections are carried from QR. For example, the back bearing of PQ, taken at Q, is correct (313°30′), so the fore bearing of PQ at P should be 133°30′; P reads 1° low.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "PQ differs by 181°, so P and Q cannot both be free; P is affected.",
+    "B": "Correct: QR is the only line whose bearings differ by exactly 180°, so Q and R are free.",
+    "C": "RS differs by 180°15′, so S is affected.",
+    "D": "ST differs by 180°45′, and RS shows S is affected, so S and T are not free."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Compass traversing",
+    "Local attraction",
+    "Fore and back bearings"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q4_MN_local_attraction.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q5",
+   "year": 2020,
+   "paperQno": 5,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Plane stress means the stress components on planes normal to z vanish: σzz = τyz = τzx = 0.",
+   "steps": "**Definition.** In plane stress, all the stresses act in one plane (x–y). The out-of-plane stress components are zero:\n$$\\sigma_{zz}=\\tau_{yz}=\\tau_{zx}=0$$\nThis suits a thin plate loaded in its own plane, whose faces normal to z are free of traction.\n\n**Contrast with plane strain.** In plane strain the out-of-plane *strains* are zero:\n$$\\varepsilon_{zz}=\\gamma_{yz}=\\gamma_{zx}=0$$\nThis suits long openings such as tunnels and roadways.\n- In plane stress, $\\varepsilon_{zz}=-\\frac{\\nu}{E}(\\sigma_{xx}+\\sigma_{yy})$ is generally not zero.\n- In plane strain, $\\sigma_{zz}=\\nu(\\sigma_{xx}+\\sigma_{yy})$ is generally not zero.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "This is the plane strain condition, not plane stress.",
+    "B": "Correct: the out-of-plane normal and shear stresses are all zero.",
+    "C": "Non-zero out-of-plane stresses describe a general three-dimensional state of stress.",
+    "D": "Non-zero out-of-plane strains describe a general three-dimensional state; in plane stress the shear strains γyz and γzx are in fact zero."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Plane stress",
+    "Plane strain"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q6",
+   "year": 2020,
+   "paperQno": 6,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mining Geology"
+   },
+   "concept": "Each metal comes from a characteristic ore mineral: chalcopyrite (Cu), wolframite (W), galena (Pb) and sphalerite (Zn).",
+   "steps": "**Principal ore minerals**\n- **Copper:** chalcopyrite, $\\mathrm{CuFeS_2}$ → 3.\n- **Tungsten:** wolframite, $\\mathrm{(Fe,Mn)WO_4}$ → 4.\n- **Lead:** galena, $\\mathrm{PbS}$ → 1.\n- **Zinc:** sphalerite, $\\mathrm{ZnS}$ → 2.\n\nMatching: P-3, Q-4, R-1, S-2.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Pairs copper with wolframite (a tungsten ore), tungsten with sphalerite and zinc with chalcopyrite (a copper ore); only lead–galena is right.",
+    "B": "Pairs copper with wolframite, tungsten with galena and lead with chalcopyrite; only zinc–sphalerite is right.",
+    "C": "Correct: Cu–chalcopyrite, W–wolframite, Pb–galena, Zn–sphalerite.",
+    "D": "Every pair is wrong, e.g. copper with sphalerite (a zinc ore) and zinc with galena (a lead ore)."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Ore minerals",
+    "Sulphide and tungstate ores"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q7",
+   "year": 2020,
+   "paperQno": 7,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Locked-coil ropes are solid constructions with shaped outer wires (all interlocking in full-locked, alternating with round wires in half-locked); stranded ropes have round or triangular-cored (flattened) strands.",
+   "steps": "**Reading the diagrams**\n- **1:** one solid construction whose outer layers are Z-shaped wires that interlock all round. This is a **full locked coil** rope.\n- **2:** one solid construction whose outer layer alternates large round wires with shaped (half-lock) wires. This is a **half-locked coil** rope.\n- **3:** six separate strands, each a round bundle of round wires. This is a **round strand** rope.\n- **4:** six strands, each laid round a triangular centre, so each strand is roughly triangular in section. This is a **flattened (triangular) strand** rope.\n\nMatching: P-3, Q-2, R-4, S-1.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: round strand–3, half-locked coil–2, flattened strand–4, full locked coil–1.",
+    "B": "Calls the Z-wire construction (1) half-locked and the half-locked section (2) flattened strand; diagram 2 has no strands.",
+    "C": "Calls the Z-wire construction (1) a round strand rope; diagram 1 has no separate strands.",
+    "D": "Calls the triangular-cored strands (4) round strand and the round strands (3) flattened strand."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Wire rope construction",
+    "Locked coil ropes",
+    "Flattened strand ropes"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q8",
+   "year": 2020,
+   "paperQno": 8,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "In a jackhammer the rifle bar carries a ratchet whose pawls let it turn one way only, so the piston is forced to rotate on its return stroke and indexes the drill steel.",
+   "steps": "**Rotation mechanism of a jackhammer**\n- The **rifle bar** has helical splines that engage a **rifle nut** in the piston head. Its head carries a **ratchet** ring held by spring-loaded **pawls**.\n- **Blow stroke:** the piston moves forward. The pawls let the rifle bar turn freely, so the piston travels straight and strikes the shank.\n- **Return stroke:** the pawls engage the ratchet teeth and stop the rifle bar from turning back. The helical splines then force the piston to rotate. The piston's straight splines turn the chuck, which indexes the drill steel by a few degrees.\n\nThe ratchet and pawl itself only locks the rifle bar against rotation in one direction. The twisting of the steel comes from the whole rifle bar–piston–chuck train.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Compressed air, admitted by the valve, drives the piston; the ratchet and pawl do not push it.",
+    "B": "The twist on the drill steel comes from the rifle bar, piston and chuck together; the ratchet and pawl only hold the rifle bar so that this can happen.",
+    "C": "The rifle bar and rifle nut are permanently engaged through their helical splines; the ratchet does not engage them.",
+    "D": "Correct: the pawls lock the rifle bar's ratchet against reverse rotation, so the piston must turn on its return stroke."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Jackhammer rotation mechanism",
+    "Rifle bar and ratchet"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q9",
+   "year": 2020,
+   "paperQno": 9,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Post-pillar stoping is cut-and-fill mining in which pillars (posts) are left in a regular pattern and carried up through successive filled slices.",
+   "steps": "**Post-pillar method**\n- The orebody is mined in horizontal slices from the bottom upwards, as in **cut and fill stoping**.\n- In each slice, square pillars (posts) are left in a regular grid, as in room and pillar mining. The posts continue from slice to slice.\n- After each slice is blasted and mucked, the stope is filled, usually with hydraulic or paste fill. The fill forms the working floor for the next slice and confines the posts.\n- It suits wide, flat to moderately dipping orebodies where open rooms would be unstable.\n\nBecause it works by slicing upwards and filling, it is a variant of cut and fill stoping.\n\n**Answer: (A)**",
+   "optionAnalysis": {
+    "A": "Correct: post-pillar stoping is cut and fill with posts left in each slice.",
+    "B": "Sublevel stoping drills long holes from sublevels into an open stope, with no fill during extraction and no posts carried up through slices.",
+    "C": "VCR is an open stoping method that uses spherical charges in large-diameter holes; it does not use fill-confined posts.",
+    "D": "Sublevel caving lets the hanging wall cave behind the extraction; it uses neither posts nor fill."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Post-pillar cut and fill",
+    "Supported stoping methods"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q10",
+   "year": 2020,
+   "paperQno": 10,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Cross-measure boreholes are drilled from mine roadways through the surrounding strata into de-stressed gas-bearing seams to capture methane before it reaches the workings.",
+   "steps": "**Cross-measure borehole method**\n- Boreholes are drilled from a roadway, usually a longwall gate road, at an angle *across the measures*: through the roof or floor strata into the neighbouring seams.\n- As the longwall face passes, these strata relax and fracture, and they release their methane.\n- The holes are connected to a pipe range under suction, so the gas is drawn off before it enters the ventilating air.\n\nIt is a **methane drainage** technique for gassy longwall mines.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "Rock slopes are monitored with prisms, radar, extensometers and inclinometers, not with cross-measure boreholes.",
+    "B": "Correct: cross-measure holes drain methane from the de-stressed strata around the workings.",
+    "C": "The term refers to gas drainage holes, not to holes for connecting drifts.",
+    "D": "Subsidence is monitored at the surface by levelling, GPS or InSAR, not by drainage holes."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Methane drainage",
+    "Cross-measure boreholes"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q11",
+   "year": 2020,
+   "paperQno": 11,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "When the wet-bulb temperature stays constant while the dry-bulb falls, the air is being cooled by evaporating water into it at nearly constant enthalpy (adiabatic saturation).",
+   "steps": "**What changes**\n- Dry-bulb: $30\\to26\\ ^\\circ$C, a fall of 4 °C.\n- Wet-bulb: $25\\to25\\ ^\\circ$C, unchanged.\n\n**Interpretation.** Lines of constant wet-bulb temperature are, very nearly, lines of constant enthalpy on the psychrometric chart. Moving along one towards a lower dry-bulb means sensible heat leaves the air and returns as latent heat in evaporated water. The moisture content therefore rises.\n\n**Check** with the psychrometric equation at 101.325 kPa:\n\n| State | DBT (°C) | WBT (°C) | Moisture (g/kg) | Enthalpy (kJ/kg) | RH |\n|---|---|---|---|---|---|\n| Inlet | 30 | 25 | 17.95 | 76.1 | 67 % |\n| Outlet | 26 | 25 | 19.65 | 76.2 | 92 % |\n\nThe moisture content rises by about 1.7 g/kg while the enthalpy stays essentially the same. This is **evaporative cooling** (adiabatic saturation), as in a spray chamber or a wet airway.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "Latent cooling removes moisture; here the moisture content increases.",
+    "B": "Sensible cooling keeps the moisture content constant, so the wet-bulb would also fall; here it stays at 25 °C.",
+    "C": "Condensation removes water vapour and lowers the moisture content; here the moisture content rises.",
+    "D": "Correct: constant wet-bulb, falling dry-bulb and rising moisture content define evaporative cooling."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Psychrometric processes",
+    "Evaporative cooling",
+    "Wet-bulb temperature"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q11_MN_psychrometric.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q12",
+   "year": 2020,
+   "paperQno": 12,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Le Chatelier's mixing rule combines the explosibility limits of individual flammable gases into the limits of their mixture.",
+   "steps": "**Le Chatelier's relation**\n$$L_{mix}=\\frac{100}{\\dfrac{p_1}{L_1}+\\dfrac{p_2}{L_2}+\\dots+\\dfrac{p_n}{L_n}}$$\n- $p_i$ is the percentage of gas $i$ in the combustible part of the mixture ($\\sum p_i=100$).\n- $L_i$ is the lower (or upper) explosibility limit of gas $i$, in % by volume in air.\n\nUsing the lower limits gives the lower limit of the mixture; using the upper limits gives the upper limit. In mines it is used, for example, to judge the explosibility of a methane–hydrogen–carbon monoxide mixture behind a fire seal.\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "Dalton's law gives the total pressure of a gas mixture as the sum of the partial pressures; it says nothing about flammability limits.",
+    "B": "Graham's law relates the rate of diffusion of a gas to the inverse square root of its density.",
+    "C": "Correct: Le Chatelier's mixing rule gives the lower and upper limits of a flammable gas mixture.",
+    "D": "Boyle's law relates the pressure and volume of a gas at constant temperature."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Explosibility limits",
+    "Le Chatelier's mixing rule",
+    "Mine gases"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q13",
+   "year": 2020,
+   "paperQno": 13,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "UNFC codes are written in the order Economic–Feasibility–Geological; the lowest category is the reconnaissance mineral resource, 334.",
+   "steps": "**UNFC code.** Each category is a three-digit code read in the order Economic–Feasibility–Geological. A lower digit means greater confidence:\n- **E (economic viability):** 1 economic, 2 potentially economic, 3 intrinsically economic.\n- **F (feasibility assessment):** 1 feasibility study, 2 pre-feasibility study, 3 geological study.\n- **G (geological assessment):** 1 detailed exploration, 2 general exploration, 3 prospecting, 4 reconnaissance.\n\n**Range of categories**\n- Highest: **111**, proved mineral reserve.\n- Lowest: **334**, reconnaissance mineral resource (E3, F3, G4).\n\n**Answer: (C)**",
+   "optionAnalysis": {
+    "A": "444 does not exist: the economic axis has only three classes (E1–E3), and in the scheme used in India the feasibility axis also stops at F3.",
+    "B": "123 (E1, F2, G3) is not one of the defined categories, and it would not be the lowest.",
+    "C": "Correct: 334 is the reconnaissance mineral resource, the lowest category.",
+    "D": "111 is the highest category, the proved mineral reserve."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "UNFC classification",
+    "Mineral resource categories"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q14",
+   "year": 2020,
+   "paperQno": 14,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Sampling layouts: regular (equal grid spacing), stratified random (one random point in each cell), random (points anywhere) and biased (points clustered in part of the area).",
+   "steps": "**Reading the four 3×3 grids**\n- **P:** one point at the centre of every cell, at equal spacing. This is **regular** sampling → 1.\n- **Q:** exactly one point in each of the nine cells, but at a random spot within the cell. Random within each stratum is **stratified random** sampling → 3.\n- **R:** points scattered over the whole area with no regard to the cells. Some cells hold two or none, and some points sit on cell boundaries. This is **random** sampling → 4.\n- **S:** points crowded into the right-hand column and the bottom row, while the upper-left and centre cells are empty. Coverage is uneven, so this is **biased** sampling → 2.\n\nMatching: P-1, Q-3, R-4, S-2.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "Calls R biased and S random; S is the clustered layout and R the evenly scattered random one.",
+    "B": "Correct: P regular, Q stratified random, R random, S biased.",
+    "C": "Calls Q biased and R stratified random; Q, with exactly one point per cell, is the stratified pattern.",
+    "D": "Calls the even grid P random and R regular; P is the regular grid."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Sampling patterns",
+    "Stratified random sampling",
+    "Sampling bias"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q15",
+   "year": 2020,
+   "paperQno": 15,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "With a flame safety lamp, the test for an accumulation of firedamp is made first; the percentage test follows only if no accumulation is found.",
+   "steps": "**The two tests with a flame safety lamp**\n- **Accumulation test (first).** With the flame at normal height, the lamp is raised slowly towards the roof and into places where firedamp can collect. A sudden lengthening of the flame shows a layer or pocket of gas. If gas is found, the lamp is lowered and withdrawn at once and the place is reported; no further test is made there.\n- **Percentage test (second).** It is made only if the accumulation test is negative. The flame is lowered until its yellow tip just disappears, and the height of the pale blue gas cap is read to estimate the percentage of methane in the general body of air.\n\nThe percentage test is meant for the small percentages found in the general body of air. It has no meaning, and is not safe, in an accumulation, which must be ruled out first.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "If the accumulation test is positive the lamp is withdrawn at once and no percentage test is made, so not every accumulation test is followed by one.",
+    "B": "The order is reversed: the accumulation test is made first.",
+    "C": "The order is fixed: the accumulation test first, then the percentage test.",
+    "D": "Correct: the percentage test is made only after the accumulation test shows no accumulation."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Flame safety lamp",
+    "Gas testing",
+    "Firedamp detection"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": false,
+    "script": null,
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q16",
+   "year": 2020,
+   "paperQno": 16,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "The absolute maximum of a continuous function on a closed interval is the largest of its values at the stationary points and at the end points.",
+   "steps": "**Stationary points**\n$$f'(x)=3x^2-12x+9=3(x-1)(x-3)=0\\;\\Rightarrow\\;x=1,\\ 3$$\nBoth lie in $[-3,3]$. With $f''(x)=6x-12$: $f''(1)=-6<0$ (local maximum) and $f''(3)=6>0$ (local minimum).\n\n**Values to compare**\n- $f(-3)=-27-54-27+15=-93$\n- $f(1)=1-6+9+15=19$\n- $f(3)=27-54+27+15=15$\n\nThe largest is $f(1)=19$. A fine grid search over $[-3,3]$ gives the same maximum.\n\n**Answer: 19.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 19.0,
+    "display": "19.0"
+   },
+   "commonMistakes": [
+    "Checking only the end points gives $f(3)=15.0$.",
+    "Taking the stationary point $x=3$ (a local minimum) as the maximum also gives 15.0."
+   ],
+   "concepts": [
+    "Absolute maximum on a closed interval",
+    "Stationary points",
+    "Second-derivative test"
+   ],
+   "officialKey": "18.0 to 20.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q16_MN_cubic_max.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q17",
+   "year": 2020,
+   "paperQno": 17,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Thermal diffusivity is α = k/(ρc), so the thermal conductivity is k = αρc.",
+   "steps": "**Relation**\n$$\\alpha=\\frac{k}{\\rho c}\\quad\\Rightarrow\\quad k=\\alpha\\,\\rho\\,c$$\n**Working**\n$$k=1.282\\times10^{-6}\\times2600\\times900=2.99988\\ \\text{W m}^{-1}\\,^\\circ\\text{C}^{-1}$$\n\n**Answer: 3.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2.99988,
+    "display": "3.0"
+   },
+   "commonMistakes": [
+    "Dividing instead of multiplying, $k=\\alpha/(\\rho c)$, gives $5.48\\times10^{-13}$.",
+    "Writing $k=\\alpha c/\\rho$ gives $4.44\\times10^{-7}$."
+   ],
+   "concepts": [
+    "Thermal diffusivity",
+    "Thermal conductivity of rock",
+    "Strata heat"
+   ],
+   "officialKey": "2.9 to 3.1",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q17_MN_thermal_conductivity.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q18",
+   "year": 2020,
+   "paperQno": 18,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "The expected value of a discrete random variable is E[X] = Σ x f(x).",
+   "steps": "**Check the pmf:** $\\tfrac12+\\tfrac14+\\tfrac18+\\tfrac18=1$ ✓\n\n**Expected value**\n$$E[X]=3\\cdot\\tfrac12+6\\cdot\\tfrac14+8\\cdot\\tfrac18+12\\cdot\\tfrac18=1.5+1.5+1+1.5=5.5$$\n\n**Answer: 5.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 5.5,
+    "display": "5.5"
+   },
+   "commonMistakes": [
+    "Taking the plain average of the four values, $(3+6+8+12)/4$, gives 7.25 (7.3)."
+   ],
+   "concepts": [
+    "Expected value",
+    "Probability mass function"
+   ],
+   "officialKey": "5.4 to 5.6",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q18_MN_expected_value.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q19",
+   "year": 2020,
+   "paperQno": 19,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "1",
+    "area": "Probability and Statistics"
+   },
+   "concept": "Coefficient of variation = standard deviation ÷ mean; for a sample the standard deviation uses the divisor n − 1.",
+   "steps": "**Mean**\n$$\\bar x=\\frac{11+14+15+13+12}{5}=\\frac{65}{5}=13$$\n**Deviations** from 13: $-2, 1, 2, 0, -1$; their squares $4, 1, 4, 0, 1$ sum to 10.\n\n**Sample standard deviation** (divisor $n-1=4$, because the data are a sample):\n$$s=\\sqrt{\\frac{10}{4}}=\\sqrt{2.5}=1.58114$$\n**Coefficient of variation**\n$$CV=\\frac{s}{\\bar x}=\\frac{1.58114}{13}=0.12163$$\n\nIf the population formula (divisor $n=5$) is used instead, $\\sigma=\\sqrt2=1.41421$ and $CV=0.10879\\approx0.109$.\n\n**Answer: 0.122**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.121626,
+    "display": "0.122"
+   },
+   "commonMistakes": [
+    "Using the population standard deviation (divisor $n=5$) gives 0.109.",
+    "Dividing the variance, not the standard deviation, by the mean gives $2.5/13=0.192$.",
+    "Reporting a percentage gives 12.163 instead of the ratio 0.122."
+   ],
+   "concepts": [
+    "Coefficient of variation",
+    "Sample standard deviation"
+   ],
+   "officialKey": "0.120 to 0.125",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q19_MN_coeff_variation.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q20",
+   "year": 2020,
+   "paperQno": 20,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "In laterally confined elastic ground, σh = [ν/(1 − ν)]σv, with σv = γz.",
+   "steps": "**Vertical stress**\n$$\\sigma_v=\\gamma z=25\\ \\text{kN/m}^3\\times200\\ \\text{m}=5000\\ \\text{kPa}=5.0\\ \\text{MPa}$$\n**Horizontal stress.** With no lateral strain (the ground is confined sideways), Hooke's law gives\n$$\\varepsilon_h=\\frac{1}{E}\\left[\\sigma_h-\\nu(\\sigma_h+\\sigma_v)\\right]=0\\;\\Rightarrow\\;\\sigma_h=\\frac{\\nu}{1-\\nu}\\,\\sigma_v$$\n$$\\frac{\\nu}{1-\\nu}=\\frac{1/3}{2/3}=0.5,\\qquad \\sigma_h=0.5\\times5.0=2.5\\ \\text{MPa}$$\n\n**Answer: 2.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2.5,
+    "display": "2.5"
+   },
+   "commonMistakes": [
+    "Using $\\sigma_h=\\nu\\sigma_v$ gives 1.7 MPa.",
+    "Inverting the ratio, $\\sigma_h=\\frac{1-\\nu}{\\nu}\\sigma_v$, gives 10.0 MPa.",
+    "Taking the horizontal stress equal to the vertical stress (hydrostatic) gives 5.0 MPa."
+   ],
+   "concepts": [
+    "In-situ stress",
+    "Lateral stress coefficient",
+    "Poisson effect"
+   ],
+   "officialKey": "2.4 to 2.6",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q20_MN_horizontal_stress.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q21",
+   "year": 2020,
+   "paperQno": 21,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Methods"
+   },
+   "concept": "Loose volume moved = bucket capacity × fill factor × passes; dividing by the swell factor converts it to in-situ (bank) volume.",
+   "steps": "**Loose volume per day**\n$$V_{loose}=4.2\\times0.8\\times900=3024\\ \\text{m}^3$$\n**In-situ volume per day.** Swell factor $=V_{loose}/V_{in\\text{-}situ}=1.4$, so\n$$V_{in\\text{-}situ}=\\frac{3024}{1.4}=2160\\ \\text{m}^3$$\n**Per month of 24 working days**\n$$2160\\times24=51\\,840.0\\ \\text{m}^3$$\n\n**Answer: 51840.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 51840.0,
+    "display": "51840.0"
+   },
+   "commonMistakes": [
+    "Multiplying by the swell factor instead of dividing gives 101606.4 m³.",
+    "Reporting the loose volume (not dividing by 1.4) gives 72576.0 m³.",
+    "Ignoring the fill factor gives 64800.0 m³."
+   ],
+   "concepts": [
+    "Shovel output",
+    "Bucket fill factor",
+    "Swell factor",
+    "In-situ and loose volume"
+   ],
+   "officialKey": "51830.0 to 51850.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q21_MN_shovel_insitu.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q22",
+   "year": 2020,
+   "paperQno": 22,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Void ratio e = Vv/Vs, where the solid volume is Vs = dry mass/(Gs ρw).",
+   "steps": "**Total volume**\n$$V=\\frac{\\pi}{4}d^2L=\\frac{\\pi}{4}\\times5^2\\times10=196.350\\ \\text{cm}^3$$\n**Volume of solids** (dry sample, $\\rho_w=1$ g/cm³)\n$$V_s=\\frac{M}{G_s\\rho_w}=\\frac{350}{2.8}=125.000\\ \\text{cm}^3$$\n**Volume of voids**\n$$V_v=V-V_s=196.350-125.000=71.350\\ \\text{cm}^3$$\n**Void ratio**\n$$e=\\frac{V_v}{V_s}=\\frac{71.350}{125.000}=0.5708$$\n**Check:** dry density $\\rho_d=350/196.350=1.7825$ g/cm³, and $e=G_s\\rho_w/\\rho_d-1=2.8/1.7825-1=0.5708$ ✓\n\n**Answer: 0.571**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.570796,
+    "display": "0.571"
+   },
+   "commonMistakes": [
+    "Computing the porosity $V_v/V$ instead of the void ratio gives 0.363.",
+    "Inverting the ratio, $V_s/V_v$, gives 1.752.",
+    "Taking 5 cm as the radius gives $V=785.40$ cm³ and $e=5.283$."
+   ],
+   "concepts": [
+    "Void ratio",
+    "Specific gravity of solids",
+    "Phase relationships"
+   ],
+   "officialKey": "0.560 to 0.580",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q22_MN_void_ratio.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q23",
+   "year": 2020,
+   "paperQno": 23,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "On continuously sloping ground the staff readings from one set-up change steadily in one direction; a sudden reversal shows that the level was shifted, so the reading before it is a fore sight on a change point.",
+   "steps": "**Principle.** From one set-up, readings taken at equal intervals down a uniform slope keep increasing. When the staff gets too low to read, the level is moved forward. The last reading before the move is a fore sight (FS) on a change point, and the first reading after it is a back sight (BS) on the same point. So each sudden fall in an otherwise rising series marks one change point.\n\n**Successive differences** (m): $+0.630,\\ +0.619,\\ -1.414,\\ +0.375,\\ +0.510,\\ -0.325,\\ +0.325$\n\nThe readings rise, so the ground falls away from the instrument. There are two falls:\n- $1.654 \\to 0.240$: 1.654 is the FS and 0.240 the BS on change point 1.\n- $1.125 \\to 0.800$: 1.125 is the FS and 0.800 the BS on change point 2.\n\nThe first reading (0.405) is the opening BS and the last (1.125) is the closing FS. Neither is a change point.\n\n| Reading | Booked as |\n|---|---|\n| 0.405 | BS |\n| 1.035 | IS |\n| 1.654 / 0.240 | FS / BS (CP 1) |\n| 0.615 | IS |\n| 1.125 / 0.800 | FS / BS (CP 2) |\n| 1.125 | FS |\n\n**Answer: 2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2,
+    "display": "2"
+   },
+   "commonMistakes": [
+    "Counting the closing fore sight (the last 1.125) as a change point gives 3.",
+    "Taking the small fall 1.125 → 0.800 as a dip in the ground gives 1; the ground slopes continuously, so any fall means a new set-up."
+   ],
+   "concepts": [
+    "Levelling",
+    "Change point",
+    "Back sight and fore sight",
+    "Booking of staff readings"
+   ],
+   "officialKey": "2 to 2",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q23_MN_change_points.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q24",
+   "year": 2020,
+   "paperQno": 24,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "Straight-line depreciation writes off (first cost − salvage value) in equal annual amounts over the useful life.",
+   "steps": "**Straight-line method.** First cost $P$ = Rs 50,000, salvage value $S$ = Rs 8,000, life $n$ = 7 years.\n$$D = \\frac{P-S}{n} = \\frac{50\\,000-8\\,000}{7} = \\frac{42\\,000}{7} = 6000.0\\ \\text{Rs per year}$$\n\n**Answer: 6000.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 6000.0,
+    "display": "6000.0"
+   },
+   "commonMistakes": [
+    "Ignoring the salvage value: 50,000/7 = 7142.9.",
+    "Adding the salvage value instead of subtracting it: 58,000/7 = 8285.7."
+   ],
+   "concepts": [
+    "Depreciation",
+    "Straight-line method",
+    "Salvage value"
+   ],
+   "officialKey": "5990.0 to 6010.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q24_MN_straight_line_dep.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q25",
+   "year": 2020,
+   "paperQno": 25,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 1,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "For a single-server M/M/1 queue the probability that the server is idle is $P_0 = 1-\\rho$, where $\\rho = \\lambda/\\mu$.",
+   "steps": "**Model.** Poisson arrivals, exponential loading times and one shovel make this an M/M/1 queue.\n- Arrival rate: $\\lambda = 8$ dumpers/h.\n- Service rate: a mean loading time of 5 min gives $\\mu = 60/5 = 12$ dumpers/h.\n\n**Utilisation.**\n$$\\rho = \\frac{\\lambda}{\\mu} = \\frac{8}{12} = 0.6667$$\n$\\rho<1$, so a steady state exists.\n\n**Idle probability** (no dumper in the system):\n$$P_0 = 1-\\rho = 1-0.6667 = 0.3333$$\n\n**Answer: 0.33**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.3333,
+    "display": "0.33"
+   },
+   "commonMistakes": [
+    "Reporting the utilisation $\\rho = 0.67$, which is the probability that the shovel is busy.",
+    "Taking the 5 min mean loading time as $\\mu = 5$ per hour gives $\\rho = 1.6 > 1$, with no steady state."
+   ],
+   "concepts": [
+    "Queuing theory",
+    "M/M/1 model",
+    "Traffic intensity",
+    "Idle probability"
+   ],
+   "officialKey": "0.32 to 0.34",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q25_MN_shovel_idle.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q26",
+   "year": 2020,
+   "paperQno": 26,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Calculus"
+   },
+   "concept": "Quotient rule: $\\dfrac{d}{dt}\\dfrac{u}{v} = \\dfrac{u'v-uv'}{v^2}$.",
+   "steps": "**Quotient rule.** Take $u = e^t - t$ and $v = e^t + t$, so $u' = e^t - 1$ and $v' = e^t + 1$.\n$$\\frac{dw}{dt} = \\frac{(e^t-1)(e^t+t)-(e^t-t)(e^t+1)}{(e^t+t)^2}$$\n\n**Numerator**\n- $(e^t-1)(e^t+t) = e^{2t} + te^t - e^t - t$\n- $(e^t-t)(e^t+1) = e^{2t} + e^t - te^t - t$\n- Difference: $2te^t - 2e^t = 2e^t(t-1)$\n\n$$\\frac{dw}{dt} = \\frac{2e^t(t-1)}{(e^t+t)^2}$$\n\n**Check:** at $t = 0.3$, a central-difference derivative of $w$ is $-0.69426$; option (B) gives $-0.69426$ ✓. Options (A), (C) and (D) give 1.854, −1.185 and 3.184.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "Both the numerator bracket $(t^2+1)$ and the denominator $(e^t-t^2)^2$ are wrong; at $t = 0.3$ it gives 1.854, not −0.694.",
+    "B": "Correct: $2e^t(t-1)/(e^t+t)^2$.",
+    "C": "Uses $t^2$ in place of $t$; at $t = 0.3$ it gives −1.185, not −0.694.",
+    "D": "Wrong bracket sign and the wrong denominator $(e^t-t)^2$; it is positive at $t = 0.3$, where $w$ is actually decreasing."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Differentiation",
+    "Quotient rule",
+    "Exponential function"
+   ],
+   "officialKey": "B",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q26_MN_quotient_derivative.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q27",
+   "year": 2020,
+   "paperQno": 27,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Differential Equations"
+   },
+   "concept": "A first-order ODE with separable variables: divide out the mixed factors and integrate each side.",
+   "steps": "**Separate the variables.** Divide $y\\sqrt{1-x^2}\\,dy + x\\sqrt{1-y^2}\\,dx = 0$ by $\\sqrt{1-x^2}\\,\\sqrt{1-y^2}$:\n$$\\frac{y\\,dy}{\\sqrt{1-y^2}} + \\frac{x\\,dx}{\\sqrt{1-x^2}} = 0$$\n\n**Integrate.** $\\displaystyle\\int\\frac{x\\,dx}{\\sqrt{1-x^2}} = -\\sqrt{1-x^2}$, and the same for $y$. So\n$$-\\sqrt{1-y^2}-\\sqrt{1-x^2} = -C \\quad\\Rightarrow\\quad \\sqrt{1-x^2}+\\sqrt{1-y^2} = C$$\n\n**Check:** a numerical (RK4) solution from $(0.1,\\ 0.8)$ to $x = 0.5$ keeps $\\sqrt{1-x^2}+\\sqrt{1-y^2}$ fixed at 1.594987. The expressions in (A), (B) and (C) change by about 0.1 along the same curve.\n\n**Answer: (D)**",
+   "optionAnalysis": {
+    "A": "The differential of $1/\\sqrt{1-x^2}$ is $x\\,dx/(1-x^2)^{3/2}$, not the separated term; the expression is not constant along a solution.",
+    "B": "This just puts the coefficients together; its total differential is not the given equation.",
+    "C": "The squares are dropped: $d\\sqrt{1-x} = -dx/(2\\sqrt{1-x})$, which does not match $x\\,dx/\\sqrt{1-x^2}$.",
+    "D": "Correct: $\\sqrt{1-x^2}+\\sqrt{1-y^2} = C$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Variable separable ODE",
+    "First order ODE",
+    "Integration by substitution"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q27_MN_separable_ode.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q28",
+   "year": 2020,
+   "paperQno": 28,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "A belt transmits maximum power when the centrifugal tension $T_c = mv^2$ is one third of the maximum allowable tension.",
+   "steps": "**Condition for maximum power.** With maximum tension $T$ and centrifugal tension $T_c = mv^2$,\n$$P = (T - mv^2)\\left(1-e^{-\\mu\\theta}\\right)v$$\n$dP/dv = 0$ gives $T - 3mv^2 = 0$, so $T_c = T/3$. The question states this condition directly.\n\n**Speed**\n- $T_c = 2250/3 = 750$ N.\n- $mv^2 = 750$, so $v = \\sqrt{750/1.2} = \\sqrt{625} = 25.00$ m/s.\n\n**Check on the other options** ($mv^2$ with $m$ = 1.2 kg/m): 46.48 → 2592 N; 38.73 → 1800 N; 35.36 → 1500 N. Only 25.00 m/s gives 750 N.\n\n**Answer: (C) 25.00**",
+   "optionAnalysis": {
+    "A": "Gives $mv^2 = 2592$ N, more than the maximum allowable tension itself.",
+    "B": "Gives $mv^2 = 1800$ N $= 0.8T$; it is $\\sqrt{1500}$, i.e. $2T/3$ taken without dividing by the belt mass.",
+    "C": "Correct: $v = \\sqrt{(T/3)/m} = \\sqrt{750/1.2} = 25.00$ m/s.",
+    "D": "Gives $mv^2 = 1500$ N $= 2T/3$; this takes the tension left for power transmission, not the centrifugal tension, as $mv^2$."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Belt drive",
+    "Centrifugal tension",
+    "Maximum power transmission"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q28_MN_belt_max_power.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q29",
+   "year": 2020,
+   "paperQno": 29,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "At constant temperature $pV$ is proportional to the mass of air, so the free air delivered equals the receiver volume times the pressure drop divided by the ambient pressure.",
+   "steps": "**Isothermal mass balance.** At constant temperature the amount of air is proportional to $pV$. Expressed as free air at ambient pressure $p_a$:\n- Start: $V p_1/p_a = 0.5\\times900/100 = 4.5$ m³.\n- End: $V p_2/p_a = 0.5\\times700/100 = 3.5$ m³.\n\n**Air supplied**\n$$V_{free} = \\frac{V(p_1-p_2)}{p_a} = \\frac{0.5\\times(900-700)}{100} = 1.00\\ \\text{m}^3$$\n\n**Answer: (A) 1.00**",
+   "optionAnalysis": {
+    "A": "Correct: $0.5\\times200/100 = 1.00$ m³ of free air.",
+    "B": "$0.5\\times700/900 = 0.39$ is a Boyle ratio with no physical meaning here.",
+    "C": "$0.5\\times900/700 = 0.64$ m³ is the volume the receiver's air would fill at 700 kPa, not the free air delivered.",
+    "D": "About 4.5 m³ is the free-air content of the full receiver at 900 kPa, not the amount withdrawn."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "A"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Compressed air",
+    "Air receiver",
+    "Boyle's law",
+    "Free air delivery"
+   ],
+   "officialKey": "A",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q29_MN_receiver_free_air.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q30",
+   "year": 2020,
+   "paperQno": 30,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "4",
+    "area": "Mining Machinery"
+   },
+   "concept": "Power gives the effective tension $T_1-T_2 = P/v$; Euler's belt-friction law $T_1/T_2 = e^{\\mu\\theta}$ then splits it into tight-side and slack-side tensions.",
+   "steps": "**Effective tension**\n$$T_e = T_1 - T_2 = \\frac{P}{v} = \\frac{60\\ \\text{kW}}{3.0\\ \\text{m/s}} = 20\\ \\text{kN}$$\n\n**Tension ratio** (lap $\\theta = 180^\\circ = \\pi$ rad, $\\mu = 0.2$):\n$$\\frac{T_1}{T_2} = e^{\\mu\\theta} = e^{0.2\\pi} = 1.8745$$\n\n**Maximum (tight-side) tension**\n$$T_1 = T_e\\,\\frac{e^{\\mu\\theta}}{e^{\\mu\\theta}-1} = 20\\times\\frac{1.8745}{0.8745} = 42.87\\ \\text{kN}$$\nThe slack side carries $T_2 = 22.87$ kN.\n\n**Answer: (D) 42.9**",
+   "optionAnalysis": {
+    "A": "21.7 kN would need $T_1/T_2 \\approx 12.8$, far above $e^{0.2\\pi} = 1.87$.",
+    "B": "61.7 kN would need $T_1/T_2 \\approx 1.48$, a smaller lap or friction than given.",
+    "C": "82.9 kN would need $T_1/T_2 \\approx 1.32$, a smaller lap or friction than given.",
+    "D": "Correct: $T_1 = 20\\times1.8745/0.8745 = 42.87$ kN."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Belt conveyor",
+    "Effective tension",
+    "Euler's belt friction equation",
+    "Angle of lap"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q30_MN_conveyor_tension.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q31",
+   "year": 2020,
+   "paperQno": 31,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "A bounded, feasible LP has its optimum at a corner point; the optimum is unique unless the objective is parallel to a binding constraint edge.",
+   "steps": "**Corner points** of $2x_1+x_2\\le8$, $6x_1+8x_2\\le30$, $x_1,x_2\\ge0$:\n- Intersection of the two constraints: $x_2 = 8-2x_1$, so $6x_1+8(8-2x_1) = 30$, which gives $x_1 = 3.4$, $x_2 = 1.2$.\n\n| Corner | $Z = 3x_1+5x_2$ |\n|---|---|\n| (0, 0) | 0 |\n| (4, 0) | 12 |\n| (3.4, 1.2) | 16.2 |\n| (0, 3.75) | **18.75** |\n\n**Uniqueness.** The objective has slope $-3/5$. The constraint lines have slopes $-2$ and $-3/4$. None is parallel to the objective, so the maximum occurs at a single corner, $(0,\\ 3.75)$.\n\n**Answer: (C) unique solution**",
+   "optionAnalysis": {
+    "A": "Infinitely many optima need the objective to be parallel to a binding edge; $3/5$ differs from both $2$ and $6/8$.",
+    "B": "The region is bounded by $6x_1+8x_2\\le30$ with $x_1,x_2\\ge0$, so $Z$ cannot grow without limit.",
+    "C": "Correct: the unique optimum is $x_1 = 0$, $x_2 = 3.75$, $Z = 18.75$.",
+    "D": "The origin satisfies every constraint, so the problem is feasible."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "C"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Linear programming",
+    "Graphical method",
+    "Corner-point theorem",
+    "Alternative optima"
+   ],
+   "officialKey": "C",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q31_MN_lp_vertices.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q32",
+   "year": 2020,
+   "paperQno": 32,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Oxygen balance compares the oxygen an explosive mixture contains with the oxygen needed to burn all its carbon to CO₂ and hydrogen to H₂O.",
+   "steps": "**Ammonium nitrate** ($M = 80$ g/mol, so 80 g = 1 mol):\n$$\\text{NH}_4\\text{NO}_3 \\rightarrow \\text{N}_2 + 2\\text{H}_2\\text{O} + \\tfrac12\\text{O}_2$$\nEach mole has one spare O atom, so 80 g of AN carries a surplus of **+16 g** of oxygen.\n\n**Fuel oil** ($M = 140$ g/mol, so 14 g = 0.1 mol):\n$$\\text{C}_{10}\\text{H}_{20} + 15\\,\\text{O}_2 \\rightarrow 10\\,\\text{CO}_2 + 10\\,\\text{H}_2\\text{O}$$\nOne mole needs 30 O atoms = 480 g, so 0.1 mol needs **48 g** of oxygen.\n\n**Net balance**\n$$16 - 48 = -32\\ \\text{g}$$\nThe mixture is short of oxygen by 32 g (about −34 % of the 94 g mixture). It is far more fuel-rich than the ideal 94.5/5.5 ANFO.\n\n**Answer: (D) deficient by 32 g**",
+   "optionAnalysis": {
+    "A": "Right size but wrong sign: the fuel needs more oxygen (48 g) than the AN can spare (16 g).",
+    "B": "24 g does not follow from the stoichiometry: 16 g available against 48 g needed.",
+    "C": "+16 g is the surplus of the ammonium nitrate alone; it ignores the fuel's oxygen demand.",
+    "D": "Correct: 16 − 48 = −32 g."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "D"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Oxygen balance",
+    "ANFO",
+    "Explosive stoichiometry"
+   ],
+   "officialKey": "D",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q32_MN_oxygen_balance.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q33",
+   "year": 2020,
+   "paperQno": 33,
+   "section": "MN",
+   "type": "MCQ",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Elastic strain energy is the area under the load–extension line: $U = \\tfrac12P\\delta = P^2L/2AE$ for a gradually applied axial load.",
+   "steps": "**Extension.** Within the elastic limit, $\\delta = \\dfrac{PL}{AE}$.\n\n**Strain energy stored.** The load–extension graph is a straight line from 0 to $(\\delta,\\ P)$, so the energy stored is the triangle under it:\n$$U = \\tfrac12 P\\delta = \\frac{P^2L}{2AE}$$\n\n**Check by energy density.** $\\sigma = P/A$, and the energy per unit volume is $\\sigma^2/2E$:\n$$U = \\frac{(P/A)^2}{2E}\\times AL = \\frac{P^2L}{2AE}$$\n\n**How the load is applied matters**\n- **Gradually applied (static):** $U = P^2L/2AE$, option (B). This is the standard result for the strain energy stored.\n- **Suddenly applied:** the peak stress is $2P/A$, so the peak energy is $2P^2L/AE$, option (A).\n- **Option (D):** $P^2L/AE = P\\delta$ is the work done by a constant force through the static extension. Only half of it is stored as strain energy.\n\n**Answer: (B)**",
+   "optionAnalysis": {
+    "A": "$2P^2L/AE$ is the peak strain energy under a suddenly applied load (peak stress $2P/A$), not the energy stored under a static load.",
+    "B": "Correct: $U = \\tfrac12P\\delta = P^2L/2AE$.",
+    "C": "Dimensionally wrong: $PL/A^2E$ has units of 1/length, not energy.",
+    "D": "$P^2L/AE = P\\delta$ is the work of a constant force over the static extension, twice the energy actually stored."
+   },
+   "answer": {
+    "kind": "option",
+    "value": "B"
+   },
+   "commonMistakes": [],
+   "concepts": [
+    "Strain energy",
+    "Axial loading",
+    "Gradually and suddenly applied loads",
+    "Hooke's law"
+   ],
+   "officialKey": "D",
+   "keyCheck": "disagrees",
+   "keyNote": "Option (D), $P^2L/AE$, equals $P\\delta$: the work done by a constant force $P$ moving through the static extension $\\delta = PL/AE$. The strain energy stored in a linearly elastic bar is the area under its load–extension line, $\\tfrac12P\\delta = P^2L/2AE$, option (B). This holds at equilibrium however the load was applied: if $P$ acts at full value from the start, the other half of $P\\delta$ goes into vibration and is later dissipated, and the momentary peak is $2P^2L/AE$, option (A). The key most likely takes the full work of the constant load as the energy stored.",
+   "verification": {
+    "numericScript": true,
+    "script": "q33_MN_strain_energy.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q34",
+   "year": 2020,
+   "paperQno": 34,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Series blocks multiply reliabilities; a parallel (redundant) group works unless all of its members fail, so $R_{par} = 1-\\prod(1-R_i)$.",
+   "steps": "**Read the diagram.** Drilling machine (0.9) → shovel (0.8) → three dumpers in parallel (0.6 each) → conveyor belt (0.8), all in series.\n\n**Parallel dumpers**\n$$R_{dumpers} = 1-(1-0.6)^3 = 1-0.064 = 0.936$$\n\n**Whole system**\n$$R = 0.9\\times0.8\\times0.936\\times0.8 = 0.539136$$\n\n**Answer: 0.539**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.539136,
+    "display": "0.539"
+   },
+   "commonMistakes": [
+    "Putting the three dumpers in series: $0.9\\times0.8\\times0.6^3\\times0.8 = 0.124$.",
+    "Counting only one dumper: $0.9\\times0.8\\times0.6\\times0.8 = 0.346$."
+   ],
+   "concepts": [
+    "System reliability",
+    "Series system",
+    "Parallel redundancy"
+   ],
+   "officialKey": "0.530 to 0.550",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q34_MN_system_reliability.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q35",
+   "year": 2020,
+   "paperQno": 35,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mineral Economics"
+   },
+   "concept": "Break-even output is where total revenue equals total (fixed + variable) cost; with a quantity-dependent price this gives a non-linear equation.",
+   "steps": "**Revenue and cost for $n$ bolts**\n- Revenue: $n\\,S = n\\left(200-10n^{-0.5}\\right) = 200n-10\\sqrt n$ (Rs).\n- Cost: $15\\,000+100n$ (Rs).\n\n**Break-even condition**\n$$200n-10\\sqrt n = 15\\,000+100n \\quad\\Rightarrow\\quad 100n-10\\sqrt n-15\\,000 = 0$$\n\n**Solve.** Put $u = \\sqrt n$: $100u^2-10u-15\\,000 = 0$.\n$$u = \\frac{10+\\sqrt{10^2+4\\times100\\times15\\,000}}{2\\times100} = \\frac{10+2449.510}{200} = 12.29755$$\nThe other root is negative, so there is only one break-even point.\n$$n = u^2 = 151.23$$\n\n**Check:** revenue = cost = Rs 30,122.98 at $n = 151.23$.\n\n**Answer: 151.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 151.2298,
+    "display": "151.2"
+   },
+   "commonMistakes": [
+    "Ignoring the $-10n^{-0.5}$ term (price fixed at Rs 200), or forgetting to multiply it by $n$, gives 150.0.",
+    "Rounding up to whole bolts (152) when the question asks for one decimal place."
+   ],
+   "concepts": [
+    "Break-even analysis",
+    "Fixed and variable cost",
+    "Non-linear revenue"
+   ],
+   "officialKey": "148.0 to 154.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q35_MN_break_even.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q36",
+   "year": 2020,
+   "paperQno": 36,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "A barrier in front of a blind heading fails by punching shear: water pressure on the heading's cross-section pushes out a plug of coal, resisted by shear along the plug's perimeter over the barrier thickness.",
+   "steps": "**Failure model.** Water at head $H$ acts on the barrier over the heading's cross-section. The plug of coal in front of the heading must shear along its perimeter through the full barrier thickness.\n\n**Driving force**\n$$F_w = \\gamma_w H\\,A = 9.81H\\times(4.0\\times2.5) = 98.1H\\ \\text{kN}$$\n\n**Shear resistance**\n- Perimeter: $2(4.0+2.5) = 13.0$ m.\n- Shear area: $13.0\\times60 = 780$ m².\n- Resistance: $500\\ \\text{kPa}\\times780 = 390\\,000$ kN.\n- Allowable at FS = 10: $39\\,000$ kN.\n\n**Maximum head**\n$$H = \\frac{39\\,000}{98.1} = 397.55\\ \\text{m}$$\n(With $\\gamma_w$ taken as 10 kN/m³ instead of 9.81, $H = 390.0$ m.)\n\n**Answer: 397.6**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 397.5535,
+    "display": "397.6"
+   },
+   "commonMistakes": [
+    "Leaving out the factor of safety gives 3975.5 m.",
+    "Taking shear only over the heading's face area (4 × 2.5 m) instead of perimeter × thickness gives 5.1 m.",
+    "Using $\\gamma_w$ = 10 kN/m³ gives 390.0 m."
+   ],
+   "concepts": [
+    "Barrier pillar design",
+    "Inundation",
+    "Punching shear",
+    "Hydrostatic pressure"
+   ],
+   "officialKey": "385.0 to 410.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q36_MN_barrier_water_head.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q37",
+   "year": 2020,
+   "paperQno": 37,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Air drawn in from still atmosphere starts at zero gauge total pressure; the total pressure falls by the entry shock loss and the friction loss, and the static pressure lies a further velocity pressure below the total pressure.",
+   "steps": "**Velocity and velocity pressure**\n$$v = \\frac{Q}{A} = \\frac{2.0}{0.2} = 10\\ \\text{m/s},\\qquad p_v = \\tfrac12\\rho v^2 = \\tfrac12\\times1.2\\times10^2 = 60\\ \\text{Pa}$$\n\n**Losses up to 20 m**\n- Entry shock loss: $X\\,p_v = 1.0\\times60 = 60$ Pa.\n- Friction (resistance per metre $\\times$ length): $p_f = R\\,L\\,Q^2 = 1.0\\times20\\times2.0^2 = 80$ Pa.\n\n**Pressures as gauge values**, relative to the still atmosphere outside, where the static and total pressures are both 0:\n- Total pressure at 20 m: $p_t = 0-60-80 = -140$ Pa.\n- Static pressure at 20 m: $p_s = p_t - p_v = -140-60 = -200$ Pa.\n\nIn one line:\n$$p_s = -\\left[(1+X)\\,p_v + R\\,L\\,Q^2\\right] = -(120+80) = -200\\ \\text{Pa}$$\n\n**Why the answer is negative.** The air starts from rest at atmospheric pressure, so the pressure inside the duct must be below atmospheric to draw it in. Part of that pressure difference accelerates the air to 10 m/s (the velocity pressure, 60 Pa); the rest is spent on the entry shock (60 Pa) and on friction (80 Pa). Just inside the entry a gauge would read $-120$ Pa; at 20 m it reads $-200$ Pa, a suction of 200 Pa. The static pressure asked for is this gauge value, so the minus sign is part of the answer.\n\n**Answer: −200.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": -200.0,
+    "display": "-200.0"
+   },
+   "commonMistakes": [
+    "Entering the magnitude 200.0 without the sign: the static pressure is below atmospheric, so its gauge value is negative.",
+    "Reporting the total pressure (leaving out the velocity pressure) gives −140.0 Pa; leaving out the entry shock loss also gives −140.0 Pa.",
+    "Counting friction only gives −80.0 Pa."
+   ],
+   "concepts": [
+    "Static, velocity and total pressure",
+    "Gauge pressure and suction",
+    "Shock loss",
+    "Atkinson's square law",
+    "Duct flow"
+   ],
+   "officialKey": "-205.0 to -195.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q37_MN_duct_static_pressure_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q38",
+   "year": 2020,
+   "paperQno": 38,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Underground Hazards"
+   },
+   "concept": "Blackdamp is the oxygen-deficient residue (CO₂ plus surplus N₂). The oxygen present, with its normal share of nitrogen, is ordinary air; the rest of the sample is blackdamp.",
+   "steps": "**Sample:** O₂ 16.0 %, CO₂ 3.0 %, N₂ = 100 − 16 − 3 = 81.0 %.\n\n**Nitrogen that belongs with the oxygen** (normal air has N₂/O₂ = 79/21):\n$$16.0\\times\\frac{79}{21} = 60.19\\ \\%$$\n\n**Normal air in the sample**\n$$16.0+60.19 = 76.19\\ \\%$$\n\n**Blackdamp**\n$$100-76.19 = 23.81\\ \\%$$\nIt is made up of CO₂ 3.00 % plus surplus N₂ $81.0-60.19 = 20.81$ %.\n\n**Answer: 23.81**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 23.8095,
+    "display": "23.81"
+   },
+   "commonMistakes": [
+    "Reporting only the surplus nitrogen and forgetting the CO₂ gives 20.81 %.",
+    "Taking the oxygen deficit (21 − 16) gives 5.00 %.",
+    "Counting only the CO₂ gives 3.00 %."
+   ],
+   "concepts": [
+    "Blackdamp",
+    "Mine gases",
+    "Sealed-off fire area",
+    "Air analysis"
+   ],
+   "officialKey": "22.00 to 25.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q38_MN_blackdamp.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q39",
+   "year": 2020,
+   "paperQno": 39,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "5",
+    "area": "Mine Ventilation"
+   },
+   "concept": "Dilution mass balance: the CO in the exhaust plus the CO in the intake air must equal the permissible concentration times the combined flow.",
+   "steps": "**Data.** Exhaust $q = 60$ L/s $= 0.060$ m³/s at $C_g = 5000$ ppm. Intake air has $C_a = 10$ ppm. Limit $C_p = 50$ ppm.\n\n**CO balance** for a fresh-air flow $Q$:\n$$q\\,C_g + Q\\,C_a = (q+Q)\\,C_p$$\n$$Q = q\\,\\frac{C_g-C_p}{C_p-C_a} = 0.060\\times\\frac{5000-50}{50-10} = 0.060\\times123.75 = 7.425\\ \\text{m}^3/\\text{s}$$\n\n**Check:** $(0.06\\times5000+7.425\\times10)/7.485 = 50.0$ ppm ✓\n\nThe total flow passing the loader, fresh air plus exhaust, is $7.425+0.060 = 7.485$ m³/s. The common shortcut $q\\,C_g/(C_p-C_a) = 7.5$ m³/s gives about the same.\n\n**Answer: 7.4** (7.5 if the exhaust is counted in the flow, or with the shortcut formula)",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "alternatives",
+    "items": [
+     {
+      "kind": "number",
+      "value": 7.425,
+      "display": "7.4",
+      "reading": "Fresh air quantity to be supplied (exact mass balance)"
+     },
+     {
+      "kind": "number",
+      "value": 7.485,
+      "display": "7.5",
+      "reading": "Total flow at the loader (fresh air + exhaust), or the shortcut q·Cg/(Cp − Ca) = 7.5"
+     }
+    ]
+   },
+   "commonMistakes": [
+    "Ignoring the 10 ppm of CO already in the intake air: $0.06\\times4950/50 = 5.9$ m³/s.",
+    "Using 60 L/s as 60 m³/s gives 7425 m³/s."
+   ],
+   "concepts": [
+    "Diesel exhaust dilution",
+    "Carbon monoxide",
+    "Air quantity requirement",
+    "Mass balance"
+   ],
+   "officialKey": "7.2 to 7.7",
+   "keyCheck": "ambiguous-key-accepts-both",
+   "keyNote": "The question can be read as asking for the fresh air to be supplied or for the total flow at the loader once the exhaust has mixed in. The CO balance $qC_g + QC_a = (q+Q)C_p$ gives fresh air $Q = 7.425$ m³/s (7.4); adding the 0.06 m³/s of exhaust gives a total of 7.485 m³/s (7.5), and the common simplified form $qC_g/(C_p-C_a)$ also gives 7.5. The key range covers both values, so either entry scores.",
+   "verification": {
+    "numericScript": true,
+    "script": "q39_MN_co_dilution.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q40",
+   "year": 2020,
+   "paperQno": 40,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Two PPV readings at known scaled distances fix the site exponent: $B = \\ln(v_2/v_1)/\\ln(SD_2/SD_1)$.",
+   "steps": "**Scaled distances** (both blasts use $Q = 100$ kg per delay, so $\\sqrt Q = 10$):\n- Sensor 1: $SD_1 = 200/10 = 20$.\n- Sensor 2: $SD_2 = 300/10 = 30$.\n\n**Ratio of the two readings**\n$$\\frac{3.4}{5.5} = \\left(\\frac{30}{20}\\right)^B$$\n$$B = \\frac{\\ln(3.4/5.5)}{\\ln 1.5} = \\frac{-0.48097}{0.405465} = -1.18622$$\n\nThe sign is negative because PPV falls with distance and the formula is written as $k(D/\\sqrt Q)^{B}$. The site constant is then $k = 5.5\\times20^{1.18622} = 192.2$.\n\n**Check:** $192.17\\times30^{-1.18622} = 3.40$ mm/s ✓\n\n**Answer: −1.186**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": -1.186225,
+    "display": "-1.186"
+   },
+   "commonMistakes": [
+    "Dropping the sign gives 1.186; with the formula as written, $B$ must be negative.",
+    "Using the distance ratio upside down, $\\ln(3.4/5.5)/\\ln(20/30)$, also gives +1.186."
+   ],
+   "concepts": [
+    "Ground vibration",
+    "Peak particle velocity",
+    "Scaled distance",
+    "Site constants"
+   ],
+   "officialKey": "-1.255 to -1.165",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q40_MN_ppv_exponent.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q41",
+   "year": 2020,
+   "paperQno": 41,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Metal balance across a concentrator: copper recovered = recovery × copper in feed; concentrate mass = recovered copper ÷ concentrate grade; tailings = feed − concentrate.",
+   "steps": "**Copper in the feed**\n$$2500\\times0.012 = 30.0\\ \\text{t Cu}$$\n\n**Copper in the concentrate**\n$$0.93\\times30.0 = 27.9\\ \\text{t}$$\n\n**Concentrate mass**\n$$\\frac{27.9}{0.25} = 111.6\\ \\text{t}$$\n\n**Tailings (solids)**\n$$2500-111.6 = 2388.4\\ \\text{t/day}$$\n\n**Check:** the tailings carry $30.0-27.9 = 2.1$ t Cu, a grade of 0.088 % Cu.\n\n**Answer: 2388.4**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2388.4,
+    "display": "2388.4"
+   },
+   "commonMistakes": [
+    "Ignoring the recovery (all 30 t Cu to concentrate, 120 t) gives 2380.0 t.",
+    "Taking tailings as (1 − recovery) × feed gives 175.0 t."
+   ],
+   "concepts": [
+    "Metallurgical recovery",
+    "Concentrate grade",
+    "Mass balance",
+    "Tailings"
+   ],
+   "officialKey": "2380.0 to 2396.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q41_MN_tailings_mass.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q42",
+   "year": 2020,
+   "paperQno": 42,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Ground Control"
+   },
+   "concept": "Suspension (dead-weight) bolting: each bolt must carry the weight of the immediate-roof block over its tributary area; FS = bolt capacity ÷ that weight.",
+   "steps": "**Read the figure.** The gallery span is 3 m. Three bolts across it are at 1 m centres (0.5 m from each rib), and the rows are 1 m apart along the gallery. The immediate roof is 1.75 m thick, with unit weight 25 kN/m³. Bolt capacity is 100 kN.\n\n**Load per bolt** (tributary area 1 m × 1 m):\n$$W = 1.0\\times1.0\\times1.75\\times25 = 43.75\\ \\text{kN}$$\n\n**Factor of safety**\n$$FS = \\frac{100}{43.75} = 2.2857$$\n\n**Check per metre of gallery:** the roof weight is $3\\times1\\times1.75\\times25 = 131.25$ kN, carried by 3 bolts of 300 kN in total, so $FS = 300/131.25 = 2.2857$ ✓\n\n**Answer: 2.29**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 2.285714,
+    "display": "2.29"
+   },
+   "commonMistakes": [
+    "Loading one bolt with the whole 3 m span per metre of gallery gives $100/131.25 = 0.76$."
+   ],
+   "concepts": [
+    "Roof bolting",
+    "Suspension mechanism",
+    "Dead-weight method",
+    "Factor of safety"
+   ],
+   "officialKey": "2.10 to 2.45",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q42_MN_roof_bolt_fos.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q43",
+   "year": 2020,
+   "paperQno": 43,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Geomechanics"
+   },
+   "concept": "Water in a tension crack pushes horizontally with $V = \\tfrac12\\gamma_w z^2$ acting at $z/3$ above the crack bottom; its moment about the slip-circle centre is V times the vertical distance from O to that line of action.",
+   "steps": "**Read the figure.** The vertical tension crack is $z = 6$ m deep and full of water. The slip circle (radius $R = 30$ m) passes through the bottom of the crack. The radius from the crack bottom to O makes 45° with the crack, i.e. with the vertical.\n\n**Water force** (per metre width):\n$$V = \\tfrac12\\gamma_w z^2 = \\tfrac12\\times9.81\\times6^2 = 176.58\\ \\text{kN/m}$$\nIt acts horizontally at $z/3 = 2$ m above the crack bottom.\n\n**Height of O above the crack bottom**\n$$R\\cos45^\\circ = 30\\times0.70711 = 21.213\\ \\text{m}$$\n\n**Lever arm**\n$$21.213-2.0 = 19.213\\ \\text{m}$$\n\n**Moment about O**\n$$M = 176.58\\times19.213 = 3392.7\\ \\text{kN·m per m}$$\n\n**Answer: 3392.7**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 3392.6675,
+    "display": "3392.7"
+   },
+   "commonMistakes": [
+    "Measuring the lever arm to the crack bottom instead of the resultant's level: $176.58\\times21.213 = 3745.8$.",
+    "Putting the resultant at mid-depth ($z/2$) gives 3216.1.",
+    "Using $\\gamma_w$ = 10 kN/m³ gives 3458.4."
+   ],
+   "concepts": [
+    "Slope stability",
+    "Tension crack",
+    "Water pressure",
+    "Circular failure",
+    "Moment about slip-circle centre"
+   ],
+   "officialKey": "3360.0 to 3480.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q43_MN_crack_water_moment.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q44",
+   "year": 2020,
+   "paperQno": 44,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Numerical Methods"
+   },
+   "concept": "With unequal spacing the trapezoidal rule is applied strip by strip: $\\sum (x_{i+1}-x_i)(f_i+f_{i+1})/2$.",
+   "steps": "**Data:** $x$ = 2, 4, 8, 9 and $f(x)$ = 8, 12, 9, 10. The intervals are unequal (2, 4, 1), so each strip is a separate trapezium.\n\n| Strip | Width | Mean height | Area |\n|---|---|---|---|\n| 2–4 | 2 | (8+12)/2 = 10 | 20.0 |\n| 4–8 | 4 | (12+9)/2 = 10.5 | 42.0 |\n| 8–9 | 1 | (9+10)/2 = 9.5 | 9.5 |\n\n$$\\text{Area} = 20.0+42.0+9.5 = 71.5$$\n\n**Answer: 71.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 71.5,
+    "display": "71.5"
+   },
+   "commonMistakes": [
+    "Using the composite formula with an equal step $h = 7/3$ gives 70.0.",
+    "Using $h = 1$ with the composite formula gives 30.0."
+   ],
+   "concepts": [
+    "Trapezoidal rule",
+    "Numerical integration",
+    "Unequal intervals"
+   ],
+   "officialKey": "71.0 to 72.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q44_MN_trapezoidal_unequal.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q45",
+   "year": 2020,
+   "paperQno": 45,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Velocity is the time integral of acceleration; find the time when the acceleration is zero and integrate up to it.",
+   "steps": "**Time when the acceleration is zero**\n$$6-\\frac t4 = 0 \\quad\\Rightarrow\\quad t = 24\\ \\text{s}$$\n\n**Velocity** (starting from rest, $v(0) = 0$):\n$$v = \\int_0^{t}\\left(6-\\frac t4\\right)dt = 6t-\\frac{t^2}{8}$$\n$$v(24) = 6\\times24-\\frac{24^2}{8} = 144-72 = 72.0\\ \\text{cm/s}$$\nThis is the maximum velocity, since the acceleration changes sign at $t$ = 24 s.\n\n**Answer: 72.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 72.0,
+    "display": "72.0"
+   },
+   "commonMistakes": [
+    "Using the initial acceleration for the whole 24 s: $6\\times24 = 144$ cm/s.",
+    "Integrating $t/4$ as $t^2/4$ gives 0 cm/s."
+   ],
+   "concepts": [
+    "Particle kinematics",
+    "Variable acceleration",
+    "Integration"
+   ],
+   "officialKey": "71.0 to 73.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q45_MN_velocity_from_accel.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q46",
+   "year": 2020,
+   "paperQno": 46,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "1",
+    "area": "Vector Calculus"
+   },
+   "concept": "The volume of a parallelepiped is the absolute value of the scalar triple product of its edge vectors, $|\\vec A\\cdot(\\vec B\\times\\vec C)|$.",
+   "steps": "**Cross product**\n$$\\vec B\\times\\vec C = \\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\7&9&-2\\\\3&9&4\\end{vmatrix} = (36+18)\\,\\hat i-(28+6)\\,\\hat j+(63-27)\\,\\hat k = 54\\hat i-34\\hat j+36\\hat k$$\n\n**Dot product with $\\vec A$**\n$$\\vec A\\cdot(\\vec B\\times\\vec C) = (-4)(54)+(-10)(-34)+(-1)(36) = -216+340-36 = 88$$\n\n**Volume**\n$$V = |88| = 88.0$$\n\n**Answer: 88.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 88.0,
+    "display": "88.0"
+   },
+   "commonMistakes": [
+    "A sign slip in the $\\hat j$ term (+34 instead of −34) gives $|-216-340-36| = 592$.",
+    "Reporting a negative volume when the vectors are taken in a different order; volume is the absolute value."
+   ],
+   "concepts": [
+    "Scalar triple product",
+    "Determinant",
+    "Volume of parallelepiped"
+   ],
+   "officialKey": "87.0 to 89.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q46_MN_triple_product.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q47",
+   "year": 2020,
+   "paperQno": 47,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Development"
+   },
+   "concept": "Powder factor (m³/kg) = solid volume actually broken in the round ÷ total explosive charged.",
+   "steps": "**Volume broken.** The pull is 90 % of the 3.5 m hole depth, i.e. 3.15 m.\n$$V = 6.0\\times5.0\\times(0.9\\times3.5) = 94.5\\ \\text{m}^3$$\n\n**Explosive charged**\n- Trimmers: $30\\times1.8 = 54$ kg.\n- Other holes: $(72-30)\\times3.5 = 42\\times3.5 = 147$ kg.\n- Total: $201$ kg.\n\n**Powder factor**\n$$PF = \\frac{94.5}{201} = 0.4701\\ \\text{m}^3/\\text{kg}$$\n\n**Answer: 0.47**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.470149,
+    "display": "0.47"
+   },
+   "commonMistakes": [
+    "Using the full hole depth instead of the 90 % pull gives 0.52 m³/kg.",
+    "Charging all 72 holes at 3.5 kg gives 0.38 m³/kg.",
+    "Giving the specific charge (kg/m³) instead: 2.13."
+   ],
+   "concepts": [
+    "Powder factor",
+    "Development blasting",
+    "Pull per round",
+    "Trimmer holes"
+   ],
+   "officialKey": "0.44 to 0.50",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q47_MN_powder_factor.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q48",
+   "year": 2020,
+   "paperQno": 48,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "In underground levelling, readings on roof stations are taken with an inverted staff: they are added to the height of instrument to get the roof RL, with the opposite sign to floor readings.",
+   "steps": "**Read the figure.**\n- Set-up $I_1$: floor staff at A reads 2.0 m (BS). Inverted staff at roof station B reads 1.1 m (IS). Inverted staff at roof station C reads 1.2 m (FS, change point).\n- Set-up $I_2$: inverted staff at C reads 1.4 m (BS). Floor staff at D reads 1.3 m (FS).\n\n**First set-up**\n$$HI_1 = RL_A + 2.0 = 102.0\\ \\text{m}$$\n$$RL_B = 102.0+1.1 = 103.1\\ \\text{m (roof)},\\qquad RL_C = 102.0+1.2 = 103.2\\ \\text{m (roof)}$$\n\n**Second set-up.** The line of sight is 1.4 m below the roof at C:\n$$HI_2 = 103.2-1.4 = 101.8\\ \\text{m}$$\n$$RL_D = 101.8-1.3 = 100.5\\ \\text{m}$$\n\n**Check:** $100.0+2.0+1.2-1.4-1.3 = 100.5$ ✓\n\n**Answer: 100.5**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 100.5,
+    "display": "100.5"
+   },
+   "commonMistakes": [
+    "Treating the inverted roof readings at C as ordinary staff readings: $100+2.0-1.2+1.4-1.3 = 100.9$.",
+    "Including the intermediate roof reading at B in the chain to D."
+   ],
+   "concepts": [
+    "Underground levelling",
+    "Inverted staff readings",
+    "Height of instrument method",
+    "Reduced level"
+   ],
+   "officialKey": "100.4 to 100.6",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q48_MN_underground_levelling.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q49",
+   "year": 2020,
+   "paperQno": 49,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "Stadia tacheometry with a horizontal sight gives $D = Ks + C$; the angle between the two bearings and the cosine rule then give the distance between the two staff stations.",
+   "steps": "**Horizontal distances** ($K = 100$, $C = 0$):\n- $PA = 100\\times1.2 = 120$ m.\n- $PB = 100\\times1.4 = 140$ m.\n\n**Angle APB.** It is the difference of the bearings: $210^\\circ-135^\\circ = 75^\\circ$.\n\n**Cosine rule**\n$$AB^2 = 120^2+140^2-2\\times120\\times140\\cos75^\\circ = 34\\,000-8696.3 = 25\\,303.7$$\n$$AB = 159.07\\ \\text{m}$$\n\n**Check by coordinates** (E, N from P): A = (−60.00, −103.92) and B = (98.99, −98.99). The distance between them is 159.07 m ✓\n\n**Answer: 159.1**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 159.0713,
+    "display": "159.1"
+   },
+   "commonMistakes": [
+    "Using the supplement (105°) as the included angle gives 206.6 m.",
+    "Simply subtracting the distances (140 − 120 = 20 m) ignores the angle between the lines."
+   ],
+   "concepts": [
+    "Tacheometry",
+    "Stadia method",
+    "Bearings",
+    "Cosine rule"
+   ],
+   "officialKey": "157.0 to 161.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q49_MN_tacheometry_ab.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q50",
+   "year": 2020,
+   "paperQno": 50,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "2",
+    "area": "Mine Surveying"
+   },
+   "concept": "The mid-ordinate (versine) of a simple circular curve is $M = R\\,[1-\\cos(\\Delta/2)]$, where $\\Delta$ is the deflection angle between the back tangent produced and the forward tangent.",
+   "steps": "**Read the figure.**\n- A and B are the tangent points, P is the intersection of the two tangents, O is the centre, and $R = 500$ m.\n- The 120° arc at P is drawn between the back tangent AP produced beyond P and the forward tangent PB. That angle is the deflection angle: $\\Delta = 120^\\circ$.\n- C is the mid-point of the long chord AB and D the mid-point of the curve, so CD is the mid-ordinate.\n- The sketch is not to scale (the tangents look nearly perpendicular), so the marked angle, not the drawing, fixes $\\Delta$.\n\n**Geometry.** The central angle AOB equals the deflection angle, 120°, so OA and OB each make $\\Delta/2 = 60^\\circ$ with OD. The angle between the tangents, APB, is $180^\\circ-120^\\circ = 60^\\circ$.\n$$OC = R\\cos\\frac{\\Delta}{2} = 500\\cos60^\\circ = 250\\ \\text{m}$$\n\n**Mid-ordinate**\n$$M = CD = OD-OC = R\\left(1-\\cos\\frac{\\Delta}{2}\\right) = 500-250 = 250.0\\ \\text{m}$$\n\n**Answer: 250.0**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 250.0,
+    "display": "250.0"
+   },
+   "commonMistakes": [
+    "Taking 120° as the angle between the tangents (the intersection angle APB), so that $\\Delta = 60^\\circ$: $500(1-\\cos30^\\circ) = 67.0$ m.",
+    "Computing the apex (external) distance $R[\\sec(\\Delta/2)-1]$ instead: 500.0 m.",
+    "Using $\\cos\\Delta$ instead of $\\cos(\\Delta/2)$: $500(1-\\cos120^\\circ) = 750.0$ m."
+   ],
+   "concepts": [
+    "Simple circular curve",
+    "Deflection angle",
+    "Mid-ordinate (versine)",
+    "Long chord"
+   ],
+   "officialKey": "248.0 to 252.0",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q50_MN_curve_mid_ordinate_review.py",
+    "secondPass": "differs",
+    "keySeenBeforeSolving": true
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q51",
+   "year": 2020,
+   "paperQno": 51,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Under equal all-round pressure each linear strain is $\\varepsilon = p(1-2\\nu)/E$ (generalised Hooke's law with $\\sigma_1 = \\sigma_2 = \\sigma_3 = -p$).",
+   "steps": "**Generalised Hooke's law.** With $\\sigma_x = \\sigma_y = \\sigma_z = -p$:\n$$\\varepsilon = \\frac{1}{E}\\left[\\sigma_x-\\nu(\\sigma_y+\\sigma_z)\\right] = -\\frac{p(1-2\\nu)}{E}$$\n\n**Numbers:** $p = 200$ MPa, $E = 200$ GPa $= 200\\,000$ MPa, $\\nu = 0.25$.\n$$|\\varepsilon| = \\frac{200\\times(1-0.5)}{200\\,000} = 5.0\\times10^{-4}$$\n\n**Decrease in side**\n$$\\Delta a = 5.0\\times10^{-4}\\times50 = 0.025\\ \\text{mm}$$\n\n**Check with the bulk modulus:** $K = E/[3(1-2\\nu)] = 133\\,333$ MPa. Then $\\varepsilon_v = p/K = 1.5\\times10^{-3} = 3\\varepsilon$ ✓\n\n**Answer: 0.025**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 0.025,
+    "display": "0.025"
+   },
+   "commonMistakes": [
+    "Ignoring Poisson's effect ($p/E$ only) gives 0.050 mm.",
+    "Multiplying the volumetric strain by the side gives 0.075 mm."
+   ],
+   "concepts": [
+    "Generalised Hooke's law",
+    "Hydrostatic stress",
+    "Bulk modulus",
+    "Poisson's ratio"
+   ],
+   "officialKey": "0.020 to 0.030",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q51_MN_cube_hydrostatic.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q52",
+   "year": 2020,
+   "paperQno": 52,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "3",
+    "area": "Engineering Mechanics"
+   },
+   "concept": "Friction on an incline sets the rope tension needed to move the block, and equilibrium of each massless pulley gives the force ratio of the pulley train.",
+   "steps": "**Read the figure.**\n- The rope from the block runs parallel to the 45° plane, over a pulley fixed at the top of the incline, and down to the second pulley.\n- Each of the three lower pulleys hangs in a loop of rope. One strand of each loop is tied to the incline frame; the other strand comes from the axle of the pulley above (or, for the top loop, from the fixed pulley).\n- P hangs from the axle of the lowest pulley.\n\n**Rope tension to start the block up the plane** ($W = 10$ N, $\\mu = 0.2$):\n$$T = W(\\sin45^\\circ+\\mu\\cos45^\\circ) = 10\\times0.70711\\times1.2 = 8.4853\\ \\text{N}$$\n\n**Pulley equilibrium** (massless pulleys; two strands of tension $t$ pull up, the axle load $2t$ pulls down):\n- Pulley 2: two strands at $T$, so its axle carries $2T$.\n- Pulley 3: two strands at $2T$, so its axle carries $4T$.\n- Pulley 4: two strands at $4T$, so its axle carries $8T = P$.\n\n$$P = 8T = 8\\times8.4853 = 67.88\\ \\text{N}$$\n\n**Check by virtual work:** if P moves down by $x$, the block moves $8x$ up the plane, so $P\\,x = T(8x)$ ✓. This arrangement trades force for movement: it multiplies distance, not force.\n\n**Answer: 67.88**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 67.882251,
+    "display": "67.88"
+   },
+   "commonMistakes": [
+    "Treating the pulleys as a force multiplier ($P = T/8$) gives 1.06 N. That would need P applied at the free rope end, not at the lowest pulley.",
+    "Leaving out friction gives $8\\times10\\sin45^\\circ = 56.57$ N.",
+    "Taking friction as acting up the plane gives 45.25 N, which is the force for lowering the block."
+   ],
+   "concepts": [
+    "Friction on inclined plane",
+    "Pulley systems",
+    "Equilibrium of pulleys",
+    "Virtual work"
+   ],
+   "officialKey": "67.00 to 69.00",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q52_MN_pulley_incline.py",
+    "secondPass": "agrees",
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q53",
+   "year": 2020,
+   "paperQno": 53,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Systems Engineering"
+   },
+   "concept": "Hungarian method: subtract row and column minima, then make a full assignment on zero cells; the total of the reductions is then the minimum cost.",
+   "steps": "**Cost matrix** (rows G1–G4, columns T1–T4):\nG1: 6, 10, 5, 4; G2: 4, 100, 6, 4; G3: 6, 9, 6, 2; G4: 3, 7, 6, 4.\n\n**Row reduction** (subtract 4, 4, 2, 3):\nG1: 2, 6, 1, 0; G2: 0, 96, 2, 0; G3: 4, 7, 4, 0; G4: 0, 4, 3, 1.\n\n**Column reduction** (subtract 0, 4, 1, 0):\n\n| | T1 | T2 | T3 | T4 |\n|---|---|---|---|---|\n| G1 | 2 | 2 | **0** | 0 |\n| G2 | **0** | 92 | 1 | 0 |\n| G3 | 4 | 3 | 3 | **0** |\n| G4 | 0 | **0** | 2 | 1 |\n\n**Assignment on zeros**\n- G3 has a single zero, so G3 → T4.\n- That leaves G1 → T3, G4 → T2 and G2 → T1, all on zeros.\n\n**Minimum cost**\n$$5+4+2+7 = 18$$\nThis equals the sum of the reductions, $(4+4+2+3)+(0+4+1+0) = 18$. A check of all 24 assignments confirms 18 as the unique minimum; the next best is 21.\n\n**Answer: 18**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 18,
+    "display": "18"
+   },
+   "commonMistakes": [
+    "Greedy choice of the cheapest free cell (G3–T4 = 2, G4–T1 = 3, G1–T3 = 5) leaves G2 on T2 at 100, total 110.",
+    "Reporting the row-reduction total (13) as the cost, without the column step and assignment."
+   ],
+   "concepts": [
+    "Assignment problem",
+    "Hungarian method",
+    "Optimisation"
+   ],
+   "officialKey": "18 to 18",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q53_MN_assignment.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q54",
+   "year": 2020,
+   "paperQno": 54,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Dilution adds barren wall rock to the ore mined: the diluted grade is the metal in the ore divided by the total tonnage of ore plus waste.",
+   "steps": "**Ore tonnage** (true width 1.5 m):\n$$60\\times40\\times1.5\\times3.0 = 10\\,800\\ \\text{t}$$\n\n**Wall-rock dilution** (extra width $2.0-1.5 = 0.5$ m):\n$$60\\times40\\times0.5\\times2.5 = 3000\\ \\text{t}$$\n\n**Metal content**\n$$10\\,800\\times0.10 = 1080\\ \\text{t}$$\n\n**Diluted grade**\n$$\\frac{1080}{10\\,800+3000} = \\frac{1080}{13\\,800} = 0.078261 = 7.83\\ \\%$$\nThe dilution is $3000/10\\,800 = 27.8$ % by weight.\n\n**Answer: 7.83**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 7.826087,
+    "display": "7.83"
+   },
+   "commonMistakes": [
+    "Scaling by width alone (10 × 1.5/2.0), ignoring the lower density of the wall rock, gives 7.50 %.",
+    "Using the ore tonnage factor for the wall rock gives the same 7.50 %."
+   ],
+   "concepts": [
+    "Ore dilution",
+    "Mining width",
+    "Tonnage factor",
+    "Diluted grade"
+   ],
+   "officialKey": "7.70 to 7.95",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q54_MN_dilution_grade.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  },
+  {
+   "questionId": "MN2020-MN-Q55",
+   "year": 2020,
+   "paperQno": 55,
+   "section": "MN",
+   "type": "NAT",
+   "marks": 2,
+   "syllabus": {
+    "section": "6",
+    "area": "Mine Planning"
+   },
+   "concept": "Average grade by the included-area (polygon/triangle) method: weight each borehole's grade by the ore volume of its area of influence (area × thickness).",
+   "steps": "**Read the figure.** ABCD is a 200 m × 200 m square. Diagonal DB runs through the centre (100, 100). From the centre, one line drops to the mid-point of DC and another runs to C. This gives four areas of influence:\n\n| Block | Area (m²) | Thickness (m) | Volume (m³) | Grade (%) | Grade × volume |\n|---|---|---|---|---|---|\n| Triangle ABD | 20,000 | 10 | 200,000 | 30 | 6,000,000 |\n| Triangle centre–B–C | 10,000 | 12 | 120,000 | 35 | 4,200,000 |\n| Triangle D–centre–mid DC | 5,000 | 8 | 40,000 | 25 | 1,000,000 |\n| Triangle mid DC–centre–C | 5,000 | 8 | 40,000 | 32 | 1,280,000 |\n| **Total** | 40,000 | | 400,000 | | 12,480,000 |\n\nThe areas add up to the full square (40,000 m²) ✓\n\n**Volume-weighted grade** (uniform density):\n$$\\bar g = \\frac{12\\,480\\,000}{400\\,000} = 31.2\\ \\%$$\n\n**Answer: 31.2**",
+   "optionAnalysis": null,
+   "answer": {
+    "kind": "number",
+    "value": 31.2,
+    "display": "31.2"
+   },
+   "commonMistakes": [
+    "Weighting by area only gives 30.9 %.",
+    "Weighting by thickness only also gives 30.9 %.",
+    "Taking the plain mean of the four grades gives 30.5 %."
+   ],
+   "concepts": [
+    "Reserve estimation",
+    "Triangular method",
+    "Area of influence",
+    "Weighted average grade"
+   ],
+   "officialKey": "30.8 to 31.6",
+   "keyCheck": "agrees",
+   "keyNote": null,
+   "verification": {
+    "numericScript": true,
+    "script": "q55_MN_weighted_grade.py",
+    "secondPass": null,
+    "keySeenBeforeSolving": false
+   },
+   "author": "AI-prepared",
+   "status": "draft"
+  }
+ ]
+}

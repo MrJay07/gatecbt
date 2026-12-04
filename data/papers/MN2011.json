@@ -1,0 +1,4489 @@
+{
+ "year": 2011,
+ "code": "MN",
+ "ruleSetId": "MN2011",
+ "questions": [
+  {
+   "id": "MN2011-MN-Q1",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      76.14,
+      541.0,
+      296.07
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 612,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        81.3,
+        75.57,
+        93.45
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A scatter plot prepared using a set of values of lead and zinc from a lead-zinc deposit is shown in\nfigure below. The value of correlation coefficient is\n8 8\n1 1\n1 1 1 1 8 8\nzinc (%) zinc (%)\n(Not to scale) (Not to scale) (Not to scale) (Not to scale)\n(A) 1.0 (B) 0.7 (C) 0.5 (D) 0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A scatter plot prepared using a set of values"
+  },
+  {
+   "id": "MN2011-MN-Q2",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      301.08,
+      541.0,
+      379.17
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        306.23,
+        75.56,
+        318.39
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The two vectors are orthonormal, if\n(A) vector product is zero and norm of each vector is also zero\n(B) vector product is one and norm of each vector is also one\n(C) cross product is zero and norm of each vector is one\n(D) cross product is one and norm of each vector is zero",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "mta",
+    "raw": "MarkstoAll"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "official-key-mta"
+   ],
+   "stemStart": "The two vectors are orthonormal, if"
+  },
+  {
+   "id": "MN2011-MN-Q3",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      383.62,
+      541.0,
+      442.65
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 165,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        389.34,
+        75.58,
+        401.49
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "  1\n   lim 1 x 1 x The value of is\nx  x 0\n(A) 0 (B) 1 (C) 2 (D) 3",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of lim_{x→0} (1/x){√(1+x) − √(1−x)} is"
+  },
+  {
+   "id": "MN2011-MN-Q4",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      447.66,
+      541.0,
+      506.19
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 164,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        452.81,
+        75.57,
+        464.97
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "1 1 1\n   , is 1 The infinite series\n2 4 8\n(A) convergent (B) divergent (C) oscillatory (D) semi-convergent",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The infinite series 1 + 1/2 + 1/4 + 1/8 + ⋯, is"
+  },
+  {
+   "id": "MN2011-MN-Q5",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      511.14,
+      541.0,
+      565.34
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 152,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        516.29,
+        75.57,
+        528.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The largest area of a rectangular shaft for a given constant perimeter is obtained when length is\n(A) 2.5 times of breadth (B) 1.5 times of breadth\n(C) 2 times of breadth (D) equal to breadth",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The largest area of a rectangular shaft for a"
+  },
+  {
+   "id": "MN2011-MN-Q6",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 2,
+     "bbox": [
+      50.0,
+      571.67,
+      541.0,
+      624.43
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        576.82,
+        75.56,
+        588.98
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A drive shaft of an engine develops torque of 500 N-m. It rotates at a constant speed of 50 rpm. The\npower transmitted by the shaft in kW is\n(A) 1.46 (B) 2.05 (C) 2.62 (D) 4.32",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A drive shaft of an engine develops torque of"
+  },
+  {
+   "id": "MN2011-MN-Q7",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      264.75
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 598,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.36,
+        75.57,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A mine winder cage traveling 450 m from pit bottom to pit top is following a three period duty\ncycle as shown in the figure below. The maximum velocity attained by the cage in m/s is\n40 s 40 s 40 s 40 s 10 s 10 s 10 s 10 s 10 s 10 s 10 s 10 s\nTime Time Time Time\n(A) 7.5 (B) 9.0 (C) 11.0 (D) 12.0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A mine winder cage traveling 450 m from pit"
+  },
+  {
+   "id": "MN2011-MN-Q8",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      269.76,
+      541.0,
+      335.25
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        274.91,
+        75.56,
+        287.07
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Stress concentration at a point on the wall of a vertical shaft results in a compressive stress of\n59.66 MPa. The wall rock mass has an unconfined compressive strength of 89.49 MPa. The safety\nfactor of the shaft wall at the point is\n(A) 0.67 (B) 0.86 (C) 1.23 (D) 1.50",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Stress concentration at a point on the wall"
+  },
+  {
+   "id": "MN2011-MN-Q9",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      340.2,
+      541.0,
+      393.03
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.38,
+        345.35,
+        75.55,
+        357.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A core sample of 54 mm diameter having Young’s modulus of 68.97 GPa fails in uniaxial\ncompression at 0.1% axial strain. The axial load at failure in kN is\n(A) 158.00 (B) 68.97 (C) 58.00 (D) 15.80",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A core sample of 54 mm diameter having Young's"
+  },
+  {
+   "id": "MN2011-MN-Q10",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      397.97,
+      541.0,
+      450.8
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.37,
+        403.13,
+        81.07,
+        415.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The maximum number of coal faces in an underground bord and pillar development district is 13.\nThe number of headings in the district is\n(A) 3 (B) 5 (C) 6 (D) 7",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The maximum number of coal faces in an underground"
+  },
+  {
+   "id": "MN2011-MN-Q11",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      455.82,
+      541.0,
+      512.86
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 159,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        460.96,
+        81.12,
+        473.14
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": " . If there exists an east declination of 0 0 The whole circle bearing of the line AB is 116 20 20 20 , the\ntrue quadrantal bearing of line AB is\n        0 0 0 0 (A) S41 59 40 E (B) S43 39 40 E (C) S45 59 40 W (D) S47 59 40 W",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "mta",
+    "raw": "MarkstoAll"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "official-key-mta"
+   ],
+   "stemStart": "The whole circle bearing of the line AB is 116°20′20″."
+  },
+  {
+   "id": "MN2011-MN-Q12",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      518.28,
+      541.0,
+      583.78
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.42,
+        523.42,
+        81.13,
+        535.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "It is proposed to connect two straights of a road by a simple circular curve. If the maximum speed\nof the vehicle is 60 km/h and the centrifugal ratio for the road is 1/4, the minimum radius of the\ncurve in m is\n(A) 113.26 (B) 98.18 (C) 25.46 (D) 15.50",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "It is proposed to connect two straights of a"
+  },
+  {
+   "id": "MN2011-MN-Q13",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      588.72,
+      541.0,
+      641.56
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        593.86,
+        81.11,
+        606.03
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A centrifugal fan rotating at 500 rpm delivers 70 m3/s of air. If the speed is reduced to 200 rpm, the\nquantity of air delivered in m3/s will be\n(A) 175 (B) 55 (C) 28 (D) 11",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A centrifugal fan rotating at 500 rpm delivers 70"
+  },
+  {
+   "id": "MN2011-MN-Q14",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      646.56,
+      541.0,
+      699.34
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 147,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        651.7,
+        81.11,
+        663.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "According to mine regulations, the value of the fleet angle α, in degree of a drum winder\ninstallation lies in the range of\n(A) 1.5<α≤2.0 (B) 0<α ≤1.5 (C) 2.0< α ≤2.5 (D) 2.5<α ≤3.0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "According to mine regulations, the value of the fleet"
+  },
+  {
+   "id": "MN2011-MN-Q15",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 3,
+     "bbox": [
+      50.0,
+      704.34,
+      541.0,
+      758.5
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 151,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.37,
+        709.48,
+        81.08,
+        721.66
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Water will not be delivered by a centrifugal pump due to\n(A) lack of priming (B) too low discharge head\n(C) wrong direction of rotation (D) partial obstruction at discharge outlet",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Water will not be delivered by a centrifugal pump"
+  },
+  {
+   "id": "MN2011-MN-Q16",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      191.92
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 396,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.34,
+        81.11,
+        66.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following\nMine car type Mode of unloading\nP. Granby 1. Bottom opening\nQ. Gable bottom 2. Both side tilting\nR. Drop bottom 3. Single side opening\nS. Rocker dump 4. Both side opening\n(A) P-2, Q-4, R-3, S-1 (B) P-4, Q-1, R-3, S-2\n(C) P-3, Q-1, R-4, S-2 (D) P-3, Q-4, R-1, S-2",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following"
+  },
+  {
+   "id": "MN2011-MN-Q17",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      198.24,
+      541.0,
+      251.08
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        203.38,
+        81.11,
+        215.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Mean air temperature of a 450 m deep downcast shaft is 29 0C and that of the upcast shaft is 37 0C.\nThe height of the motive column in m is\n(A) 8.2 (B) 9.5 (C) 11.6 (D) 12.8",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Mean air temperature of a 450 m deep downcast"
+  },
+  {
+   "id": "MN2011-MN-Q18",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      256.02,
+      541.0,
+      308.86
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 147,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        261.16,
+        81.11,
+        273.33
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The total pressure and the static pressure measured at a point in a ventilation duct are 20 mm and\n10 mm of water gauge respectively. If density of air is 1.2 kg/m3, the velocity of the air in m/s is\n(A) 14.08 (B) 12.78 (C) 8.53 (D) 6.24",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The total pressure and the static pressure measured at"
+  },
+  {
+   "id": "MN2011-MN-Q19",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      313.86,
+      541.0,
+      380.62
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 187,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        319.0,
+        81.11,
+        331.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The type of fire extinguisher that must NOT be used in case of fire in an electric substation located\nin an underground metal mine is\n(A) multi-purpose dry chemical extinguisher (B) CO2 snow extinguisher\n(C) dry chemical powder extinguisher (D) foam extinguisher",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The type of fire extinguisher that must NOT be"
+  },
+  {
+   "id": "MN2011-MN-Q20",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      387.0,
+      541.0,
+      427.12
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 112,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        392.14,
+        81.12,
+        404.32
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "ISO 9000 Quality Systems DO NOT contain\n(A) legal provisions (B) measurement (C) document control (D) standardization",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "ISO 9000 Quality Systems DO NOT contain"
+  },
+  {
+   "id": "MN2011-MN-Q21",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      432.12,
+      541.0,
+      510.22
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        437.26,
+        81.11,
+        449.43
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Air samples collected from the intake and the return gates of a retreating longwall face show\nmethane concentration values of 0.1 % and 0.8 % respectively. The production from the longwall\nface is 2000 tonne/day and the air quantity circulating the face is 15 m3/s. The rate of methane\nemission in m3 per tonne of coal produced is\n(A) 11.0 (B) 9.5 (C) 5.5 (D) 4.5",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Air samples collected from the intake and the return"
+  },
+  {
+   "id": "MN2011-MN-Q22",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      515.22,
+      541.0,
+      631.3
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 323,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        520.36,
+        81.11,
+        532.54
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The time study data of an equipment deployed in a mine during a calendar month is given below.\nTotal working hours = 400\nTotal maintenance hours = 100\nTotal hours of actual work = 240\nThe percentage of utilization of the equipment is\n(A) 85 (B) 80 (C) 65 (D) 60",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The time study data of an equipment deployed in"
+  },
+  {
+   "id": "MN2011-MN-Q23",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      636.24,
+      541.0,
+      689.08
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        641.37,
+        81.1,
+        653.55
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "100 ml of waste water is allowed to evaporate in a dish weighing 48.6232 g. The weight of the dish\nwith dry solids is 48.6432 g. The concentration of dry solids in waste water in mg/l is\n(A) 200 (B) 220 (C) 260 (D) 320",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "100 ml of waste water is allowed to evaporate"
+  },
+  {
+   "id": "MN2011-MN-Q24",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 4,
+     "bbox": [
+      50.0,
+      694.08,
+      541.0,
+      748.24
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 151,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        699.22,
+        81.1,
+        711.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A longwall face cut by double back shuffle method can be only worked with\n(A) fixed drum shearer (B) single ended ranging drum shearer\n(C) double ended ranging drum shearer (D) plough",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A longwall face cut by double back shuffle method"
+  },
+  {
+   "id": "MN2011-MN-Q25",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      165.28
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 322,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.34,
+        81.11,
+        66.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Proximate analysis of 50 g of a coal sample shows the following:\nMoisture = 0.80 g\nAsh = 7.85 g\nVolatile matter = 15.90 g\nThe fixed carbon in percentage on a dry, ash free basis is\n(A) 83 (B) 66 (C) 55 (D) 45",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "mta",
+    "raw": "MarkstoAll"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mining Geology",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "official-key-mta"
+   ],
+   "stemStart": "Proximate analysis of 50 g of a coal sample"
+  },
+  {
+   "id": "MN2011-MN-Q26",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      215.82,
+      541.0,
+      268.66
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        220.96,
+        81.11,
+        233.14
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "For an oil exploration drilling, chance of striking an oil reservoir is 1 out of 15. If an oil exploration\ncompany decides to explore 5 sites, the probability of striking at least one successful oil reservoir is\n(A) 0.292 (B) 0.250 (C) 0.034 (D) 0.0024",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "For an oil exploration drilling, chance of striking an"
+  },
+  {
+   "id": "MN2011-MN-Q27",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      273.66,
+      541.0,
+      369.82
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 268,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        278.8,
+        81.11,
+        290.98
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Product of the eigen values of the matrix A is\n  3 2 5\n \n2 2 1 A =\n \n \n1 5 4  \n(A) 6 (B) 8 (C) 10 (D) 35",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Product of the eigen values of the matrix A"
+  },
+  {
+   "id": "MN2011-MN-Q28",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      374.76,
+      541.0,
+      449.32
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 208,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        379.9,
+        81.11,
+        392.07
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "dy\ndx   2 x 3 y For the equation , the value of y at x = 0.1 in one step using Runge-Kutta fourth\ny  when x  1 0 order method for the condition , is\n(A) 0.3608 (B) 1.2508 (C) 1.3608 (D) 1.4625",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Numerical Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "For the equation dy/dx = 2x + 3y, the value"
+  },
+  {
+   "id": "MN2011-MN-Q29",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      454.26,
+      541.0,
+      538.21
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 235,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        459.39,
+        81.11,
+        471.57
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "1  1 xdx\n\nValue of the integral is\n 1 x\n0\n \n    1 1 1 1 (A) (B) (C) (D)\n2 2",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Value of the integral ∫₀¹ √((1+x)/(1−x)) dx is"
+  },
+  {
+   "id": "MN2011-MN-Q30",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 5,
+     "bbox": [
+      50.0,
+      543.12,
+      541.0,
+      608.62
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        548.26,
+        81.11,
+        560.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A 1 tonne mine car traveling at a constant speed of 10 km/h collides with a stationary buffer and\ncomes to rest. If the buffer spring stiffness is 200 kN/m, the maximum compression in the spring in\nmm is\n(A) 49 (B) 98 (C) 196 (D) 247",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 1 tonne mine car traveling at a constant"
+  },
+  {
+   "id": "MN2011-MN-Q31",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      271.42
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 616,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.33,
+        81.12,
+        66.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In an iron ore handling port, a barge is pulled by ropes using two tugboats as shown in the figure. In\nequilibrium, the resultant of the forces 1T and T along the axis of the barge in the direction of its\n2\n1T T travel is 5000 N. The tensions and in N respectively are\n2\nTugboat 1 Tugboat 1\nT1 T1 T1 T1\n0 0 0 0 0 0 30 30 30 30 30 30\nBarge Barge Barge Barge\nDirection of travel Direction of travel\n450 450 0 0 0 0 45 45 45 45\nT2 T2 T2 T2\nTugboat 2 Tugboat 2\n(A) 9700 and 6831 (B) 6831 and 9700\n(C) 3660 and 2588 (D) 2588 and 3660",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an iron ore handling port, a barge is"
+  },
+  {
+   "id": "MN2011-MN-Q32",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      277.8,
+      541.0,
+      343.24
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        282.93,
+        81.12,
+        295.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A flat belt conveyor is carrying coal of bulk density 1 tonne/m3 at a rate of 400 tonne/h. The belt\nspeed is 3 m/s. Coal is spread over the belt covering 80% of the belt width in a shape of a triangle.\nIf the pile height is 1/4 of the belt width, the width of the belt in mm is\n(A) 1109 (B) 909 (C) 709 (D) 609",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A flat belt conveyor is carrying coal of bulk"
+  },
+  {
+   "id": "MN2011-MN-Q33",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      348.24,
+      541.0,
+      582.04
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 650,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.42,
+        353.32,
+        81.13,
+        365.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following.\nHydraulic system components Symbols\nP Fixed displacement unidirectional flow pump 1\nQ Fixed displacement unidirectional flow motor 2\nR Accumulator 3\nS Filter 4\n(A) P-4, Q-2, R-3, S-1 (B) P-2, Q-4, R-3, S-1\n(C) P-3, Q-2, R-1, S-4 (D) P-2, Q-3, R-1, S-4",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the following."
+  },
+  {
+   "id": "MN2011-MN-Q34",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 6,
+     "bbox": [
+      50.0,
+      588.36,
+      541.0,
+      718.42
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 362,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        593.46,
+        81.12,
+        605.66
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Match the following\nMethod of mining Stope support Ore loading\nP. Shrinkage stoping 1. Insitu pillar a. Overhead mucker\nQ. Blasthole stoping 2. Broken ore b. Pneumatic autoloader\nR. Top slicing 3. Timber mat c. Load haul dumper\n(A)P-2-a, Q-1-c, R-3-b (B) P-2-a, Q-3-c, R-1-b\n(C) P-2-b, Q-3-c, R-1-a (D) P-3-c, Q-2-a, R-1-b",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following"
+  },
+  {
+   "id": "MN2011-MN-Q35",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      357.52
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 856,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.32,
+        81.12,
+        66.51
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A typical case of gravity loading under complete lateral restraint in flat strata is shown in the figure\nbelow. The physico-mechanical parameters of the strata are given in the table. The in situ stresses\n \n( , ) on the top of the coal seam in MPa are\nZ H\nSurface Surface\n10 MPa 10 MPa\nSand stone Sand stone Sandstone Sandstone\nShale Shale Shale Shale\nCoal Coal\nCross-section of the strata\nStrata Thickness Specific Young’s Shear\n(m) Gravity Modulus (GPa) Modulus (GPa)\nSandstone 50 2.35 26.40 12.5\nShale 25 2.15 20.50 8.25\nCoal 20 1.52 2.41 0.95\n(A) (10.17, 2.54) (B) (10.17, 3.69) (C) (11.68, 3.69) (D) (11.68, 2.54)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A typical case of gravity loading under complete lateral"
+  },
+  {
+   "id": "MN2011-MN-Q36",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      362.46,
+      541.0,
+      427.96
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        367.59,
+        81.12,
+        379.78
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The sale value of chromite ore from an open pit mine is Rs. 6500 per tonne. Cost of mining,\nexcluding stripping cost, is Rs. 2450 per tonne. If the cost of stripping is Rs. 1150 per m3, the\nbreakeven stripping ratio in m3/tonne is\n(A) 2.18 (B) 3.52 (C) 3.65 (D) 4.25",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The sale value of chromite ore from an open"
+  },
+  {
+   "id": "MN2011-MN-Q37",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      432.9,
+      541.0,
+      485.74
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.39,
+        438.02,
+        81.11,
+        450.21
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An investment at 10% yearly interest rate, compounded quarterly, accumulates to a sum of\nRs. 120,000 in 5 years. The present value of the sum in rupees is\n(A) 72,233 (B) 74,511 (C) 88,232 (D) 106,063",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An investment at 10% yearly interest rate, compounded quarterly,"
+  },
+  {
+   "id": "MN2011-MN-Q38",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      490.74,
+      541.0,
+      556.18
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 182,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        495.87,
+        81.12,
+        508.06
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A toxic gas flows into a mine working place at the rate of 2.52 m3/min. The concentration of the\ngas in the intake air is 0.25%. The minimum quantity of intake air in m3/min required to dilute the\ngas to its threshold limit value of 1.0 % is\n(A) 123 (B) 252 (C) 295 (D) 333",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A toxic gas flows into a mine working place"
+  },
+  {
+   "id": "MN2011-MN-Q39",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      561.18,
+      541.0,
+      639.28
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        566.31,
+        81.12,
+        578.5
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An exhaust fan attached to an evasee of 18 m2 cross-sectional area at the outlet circulates 150 m3/s\nof air at the pressure of 1000 Pa in a mine ventilation system. The ratio of the inlet to outlet area of\nthe evasee is 1:4 and the density of air is 1.2 kg/m3. The quantity of air circulated in the mine in\nabsence of evasee is 120 m3/s. The evasee efficiency in % is\n(A) 57.6 (B) 43.2 (C) 39.06 (D) 37.7",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An exhaust fan attached to an evasee of 18"
+  },
+  {
+   "id": "MN2011-MN-Q40",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 7,
+     "bbox": [
+      50.0,
+      644.28,
+      541.0,
+      709.72
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        649.41,
+        81.12,
+        661.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A fan circulates 24 m3/s of air at a pressure of 1200 Pa in a ventilation district. It is intended to\nreduce the air quantity to 16 m3/s by placing a regulator. Assuming the pressure remains\nunchanged, the size of the regulator in m2 is\n(A) 1.48 (B) 0.74 (C) 0.37 (D) 0.18",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A fan circulates 24 m3/s of air at a"
+  },
+  {
+   "id": "MN2011-MN-Q41",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      50.0,
+      541.0,
+      194.08
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 402,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        54.33,
+        81.12,
+        66.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An air sample taken from the return airway of a district contains the following gases. The Graham’s\nratio for the district is\nGas Concentration (%)\nCO2 0.40\nH4 1.17\nO2 19.92\nN2 78.49\nCO 0.02\n(A) 5.6 (B) 4.8 (C) 3.0 (D) 2.3",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "An air sample taken from the return airway of"
+  },
+  {
+   "id": "MN2011-MN-Q42",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      199.02,
+      541.0,
+      251.86
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        204.15,
+        81.12,
+        216.34
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "An incandescent headlight of a mining vehicle is of spot beam type with a beam angle of 300. The\nspherical surface in m2 subtended by the lighted beam at a distance of 5 m from the headlight is\n(A) 7.5 (B) 15 (C) 21 (D) 25",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An incandescent headlight of a mining vehicle is of"
+  },
+  {
+   "id": "MN2011-MN-Q43",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      256.86,
+      541.0,
+      322.3
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        261.99,
+        81.12,
+        274.18
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The thickness of a coal deposit is represented by a spherical semi-variogram model with sill of\n5 m2. If the semi-variogram value at lag distance h is 3 m2, the correlogram value at the same lag\ndistance is\n(A) 0.4 (B) 2.0 (C) 2.5 (D) 5.0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The thickness of a coal deposit is represented by"
+  },
+  {
+   "id": "MN2011-MN-Q44",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      327.3,
+      541.0,
+      398.44
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 198,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        332.43,
+        81.12,
+        344.62
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "The total cost C (lakh rupees) of a longwall face of length L in m is given by the equation\n1562.5\n   C 0.1 L 300 . Length of the face in m for the minimum total cost is\nL\n(A) 40 (B) 125 (C) 156 (D) 300",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The total cost C (lakh rupees) of a longwall"
+  },
+  {
+   "id": "MN2011-MN-Q45",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      403.44,
+      541.0,
+      469.6
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 185,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        408.56,
+        81.12,
+        420.75
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "20 plain detonators in series, each of 2 resistance, are fired by a DC exploder supplying a current\nof 1.25 A. If 250 mJ energy is spent to fire the detonators, the time required in millisecond after\ndetonator initiation is\n(A) 4 (B) 8 (C) 12 (D) 16",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "20 plain detonators in series, each of 2Ω resistance,"
+  },
+  {
+   "id": "MN2011-MN-Q46",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 8,
+     "bbox": [
+      50.0,
+      474.6,
+      541.0,
+      785.5
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 864,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        479.73,
+        81.12,
+        491.92
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A sudden increase of CO incidence has occurred in an underground mine section. A man at point A\nstarts to run out to the main intake of the mine where he will be safe. Refer figure below for the\nmine section and the logic diagram. The probabilities that he will successfully cross the gallery\nsections A, B, C, D, E, and F are 0.9, 0.8, 0.7, 0.8, 0.7 and 0.9 respectively. The probability that he\nwill successfully reach the main intake is\nIntake Intake\nF F\nD D\nE E\nB B\nC C\nA A B B D D\nF F A A\nE E C C\nSection of the mine Series-parallel logic diagram\n(A) 0.40 (B) 0.51 (C) 0.66 (D) 0.77",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A sudden increase of CO incidence has occurred in"
+  },
+  {
+   "id": "MN2011-MN-Q47",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      249.76
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 523,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.18
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In an underground correlation survey by the Weisbach triangle (figure below) the following data\nare obtained.\nˆ ˆ      ACD 179 14 33 BCD 179 10 17  AB = 3.50 m, BC = 2.75 m, CA = 6.20 m, , and bearing of\n   AB =115 23 49 . The bearing of traverse CD is\nD\nNorth North\nB B\nA A C C\n      (A) 102 27 16 (B) 114 41 49\n      (C) 115 27 16 (D) 179 14 16",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an underground correlation survey by the Weisbach triangle"
+  },
+  {
+   "id": "MN2011-MN-Q48",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q48-49",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      288.73,
+      541.0,
+      346.25
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 160,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q48-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      358.44,
+      541.0,
+      404.01
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 128,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.03,
+        363.61,
+        80.74,
+        375.77
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Common Data for Questions 48 and 49:\nA concentrator pilot plant is fed with 1 tonne of copper ore at ROM grade of 1.5 % Cu. Metal recovery in\nthe concentrator pilot plant is 90% and the grade of copper in concentrate is 20%.\n\nThe amount of copper in concentrate in kg is\n(A) 13.5 (B) 14.0 (C) 14.5 (D) 15.0",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The amount of copper in concentrate in kg is"
+  },
+  {
+   "id": "MN2011-MN-Q49",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q48-49",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      288.73,
+      541.0,
+      346.25
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 160,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q49-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      409.02,
+      541.0,
+      449.19
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 112,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        414.18,
+        81.11,
+        426.34
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Common Data for Questions 48 and 49:\nA concentrator pilot plant is fed with 1 tonne of copper ore at ROM grade of 1.5 % Cu. Metal recovery in\nthe concentrator pilot plant is 90% and the grade of copper in concentrate is 20%.\n\nAmount of concentrate produced from 1 tonne of ore in kg is\n(A) 75.0 (B) 72.0 (C) 70.0 (D) 67.5",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Amount of concentrate produced from 1 tonne of ore"
+  },
+  {
+   "id": "MN2011-MN-Q50",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q50-51",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      454.87,
+      541.0,
+      601.57
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 409,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q50-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      604.02,
+      541.0,
+      649.65
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 128,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        609.17,
+        80.74,
+        621.33
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Common Data for Questions 50 and 51:\nA mine ventilation system consists of two splits A and B with resistances of 0.8 Ns2m-8 and 3.2 Ns2m-8,\nrespectively as shown in figure. Trunk airways have resistance of 0.2 Ns2m-8. The main mine fan is\ngenerating pressure of 500 Pa.\nSplit A Split A\nTrunk airway Trunk airway Trunk airway Trunk airway\nSplit B Split B\n\nThe air quantities in m3/s circulated in the splits A and B respectively are\n(A) 20 and 30 (B) 30 and 20 (C) 20 and 10 (D) 40 and 10",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The air quantities in m3/s circulated in the splits"
+  },
+  {
+   "id": "MN2011-MN-Q51",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q50-51",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      454.87,
+      541.0,
+      601.57
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 409,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q51-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 9,
+     "bbox": [
+      50.0,
+      654.6,
+      541.0,
+      707.43
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        659.76,
+        81.1,
+        671.92
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Common Data for Questions 50 and 51:\nA mine ventilation system consists of two splits A and B with resistances of 0.8 Ns2m-8 and 3.2 Ns2m-8,\nrespectively as shown in figure. Trunk airways have resistance of 0.2 Ns2m-8. The main mine fan is\ngenerating pressure of 500 Pa.\nSplit A Split A\nTrunk airway Trunk airway Trunk airway Trunk airway\nSplit B Split B\n\nThe flows in the two splits are equalized by placing a booster fan in split B. Assume that the fan\npressure does not change after installation of the booster fan. The size of the booster fan in Pa is\n(A) 749.05 (B) 850.08 (C) 950.02 (D) 1000.50",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The flows in the two splits are equalized by"
+  },
+  {
+   "id": "MN2011-MN-Q52",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q52-53",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      76.87,
+      541.0,
+      147.04
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 196,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q52-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      146.58,
+      541.0,
+      192.21
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 127,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        151.74,
+        80.74,
+        163.9
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Statement for Linked Answer Questions 52 and 53:\nA 400 V, 3 phase, star connected induction motor takes a line current of 10 A with 0.86 p.f. lagging. Total\nstator losses are 5 % of the input. Rotor copper losses are 4 % of the input to the rotor, and mechanical\nlosses are 3 % of the input to the rotor.\n\nThe input power to the rotor in Watts is\n(A) 5958 (B) 5788 (C) 5660 (D) 5532",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The input power to the rotor in Watts is"
+  },
+  {
+   "id": "MN2011-MN-Q53",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q52-53",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      76.87,
+      541.0,
+      147.04
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 196,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q53-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      197.16,
+      541.0,
+      237.33
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 113,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        202.32,
+        81.11,
+        214.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Statement for Linked Answer Questions 52 and 53:\nA 400 V, 3 phase, star connected induction motor takes a line current of 10 A with 0.86 p.f. lagging. Total\nstator losses are 5 % of the input. Rotor copper losses are 4 % of the input to the rotor, and mechanical\nlosses are 3 % of the input to the rotor.\n\nThe shaft output power in Watts is\n(A) 5562 (B) 5490 (C) 5434 (D) 5264",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The shaft output power in Watts is"
+  },
+  {
+   "id": "MN2011-MN-Q54",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q54-55",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      243.07,
+      541.0,
+      457.0
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 595,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q54-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      456.48,
+      541.0,
+      502.11
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 127,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.04,
+        461.64,
+        80.74,
+        473.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Statement for Linked Answer Questions 54 and 55:\nThe bolts are spaced at 1.5 m centre-to-centre in a square pattern as shown in the figure below. The tensile\nstress in 22 mm diameter bolt rod is 193.35 MPa. The unit weight of the roof layer is 25 kN/m3.\n1.5m 1.5m\nPlan view of rock bolting pattern\n\nThe axial load in the bolt rod in kN is\n(A) 294.0 (B)173.5 (C) 147.0 (D) 73.5",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The axial load in the bolt rod in kN"
+  },
+  {
+   "id": "MN2011-MN-Q55",
+   "year": 2011,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q54-55",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      243.07,
+      541.0,
+      457.0
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 595,
+     "encoding": "webp-lossless"
+    },
+    {
+     "src": "/bank/MN2011/MN2011-MN-Q55-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 10,
+     "bbox": [
+      50.0,
+      507.12,
+      541.0,
+      547.29
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 113,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        512.28,
+        81.1,
+        524.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Statement for Linked Answer Questions 54 and 55:\nThe bolts are spaced at 1.5 m centre-to-centre in a square pattern as shown in the figure below. The tensile\nstress in 22 mm diameter bolt rod is 193.35 MPa. The unit weight of the roof layer is 25 kN/m3.\n1.5m 1.5m\nPlan view of rock bolting pattern\n\nAt equilibrium, the thickness of the roof layer supported by the bolt in m is\n(A) 1.31 (B) 2.4 (C) 2.62 (D) 3.08",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "At equilibrium, the thickness of the roof layer supported"
+  },
+  {
+   "id": "MN2011-GA-Q56",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 56,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      130.02,
+      541.0,
+      233.43
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 288,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        135.18,
+        81.1,
+        147.33
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Choose the word from the options given below that is most nearly opposite in meaning to the given\nword:\nDeference\n(A) aversion\n(B) resignation\n(C) suspicion\n(D) contempt",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the word from the options given below that"
+  },
+  {
+   "id": "MN2011-GA-Q57",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 57,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      238.44,
+      541.0,
+      341.86
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 288,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        243.59,
+        81.11,
+        255.75
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Choose the most appropriate word(s) from the options given below to complete the following\nsentence.\nWe lost confidence in him because he never __________ the grandiose promises he had made.\n(A) delivered\n(B) delivered on\n(C) forgot\n(D) reneged on",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the most appropriate word(s) from the options given"
+  },
+  {
+   "id": "MN2011-GA-Q58",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 58,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      346.8,
+      541.0,
+      437.61
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 253,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        351.95,
+        81.11,
+        364.11
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Choose the word or phrase that best completes the sentence below.\n______________ in the frozen wastes of Arctic takes special equipment.\n(A) To survive\n(B) Surviving\n(C) Survival\n(D) That survival",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the word or phrase that best completes the"
+  },
+  {
+   "id": "MN2011-GA-Q59",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 59,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      442.56,
+      541.0,
+      495.39
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 148,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        447.71,
+        81.11,
+        459.87
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "In how many ways 3 scholarships can be awarded to 4 applicants, when each applicant can receive\nany number of scholarships?\n(A) 4 (B) 12 (C) 64 (D) 81",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In how many ways 3 scholarships can be awarded"
+  },
+  {
+   "id": "MN2011-GA-Q60",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 60,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      500.33,
+      541.0,
+      616.4
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 324,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        505.49,
+        81.11,
+        517.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Choose the most appropriate word from the options given below to complete the following\nsentence.\nThe _________ of eviden ce was on the side of the plaintiff since all but one witness testified\nthat his story was correct.\n(A) paucity\n(B) propensity\n(C) preponderance\n(D) accuracy",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Choose the most appropriate word from the options given"
+  },
+  {
+   "id": "MN2011-GA-Q61",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 61,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      654.36,
+      541.0,
+      698.95
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 125,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        659.51,
+        81.11,
+        671.67
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "If (2y+1)/(y+2) < 1, then which of the following alternatives gives the CORRECT range of y?\n(A) - 2 < y < 2 (B) - 2 < y < 1 (C) - 3 < y < 1 (D) - 4 < y < 1",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If (2y+1)/(y+2) < 1, then which of the following"
+  },
+  {
+   "id": "MN2011-GA-Q62",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 62,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 11,
+     "bbox": [
+      50.0,
+      702.95,
+      541.0,
+      781.03
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 218,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        708.1,
+        81.11,
+        720.26
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "A student attempted to solve a quadratic equation in x twice. However, in the first attempt, he\nincorrectly wrote the constant term and ended up with the roots as (4, 3). In the second attempt, he\nincorrectly wrote down the coefficient of x and got the roots as (3, 2). Based on the above\ninformation, the roots of the correct quadratic equation are\n(A) (-3, 4) (B) (3, -4) (C) (6, 1) (D) (4, 2)",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A student attempted to solve a quadratic equation in"
+  },
+  {
+   "id": "MN2011-GA-Q63",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 63,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      61.86,
+      541.0,
+      127.29
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 183,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        67.02,
+        81.1,
+        79.17
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "L, M and N are waiting in a queue meant for children to enter the zoo. There are 5 children between\nL and M, and 8 children between M and N. If there are 3 children ahead of N and 21 children\nbehind L, then what is the minimum number of children in the queue?\n(A) 28 (B) 27 (C) 41 (D) 40",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "L, M and N are waiting in a queue"
+  },
+  {
+   "id": "MN2011-GA-Q64",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 64,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      132.3,
+      541.0,
+      595.17
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 1287,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.4,
+        137.45,
+        81.1,
+        149.61
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Four archers P, Q, R and S try to hit a bull’s eye during a tournament consisting of seven rounds.\nAs illustrated in the figure below, a player receives 10 points for hitting the bulls’ eye, 5 points for\nhitting within the inner circle and 1 point for hitting within the outer circle.\nOuter circle\n1 point\nInner circle\n5 points\nBull’s eye\n10 points\nThe final scores received by the players during the tournament are listed in the table below.\nRound P Q R S\n1 5 1 10 1\n2 5 10 10 1\n1 1 1 5 3\n10 10 1 1 4\n5 1 5 5 10\n6 10 5 1 1\n5 10 1 1 7\nThe most accurate and the most consistent players during the tournament are respectively\n(A) P and S (B) Q and R (C) Q and Q (D) R and Q",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Four archers P, Q, R and S try to hit"
+  },
+  {
+   "id": "MN2011-GA-Q65",
+   "year": 2011,
+   "section": "GA",
+   "paperQno": 65,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2011/MN2011-GA-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2011.pdf",
+     "page": 12,
+     "bbox": [
+      50.0,
+      600.19,
+      541.0,
+      716.18
+     ],
+     "dpi": 200,
+     "sha256": "d2a113a86ef0ce6e1a88de28652d857b4ed34fbe6bd2ab9a000d8a399163f8b9",
+     "width": 1365,
+     "height": 323,
+     "encoding": "webp-lossless",
+     "masked": [
+      {
+       "bbox": [
+        59.41,
+        605.34,
+        81.11,
+        617.49
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": {
+    "stem": "Nimbus clouds are dark and ragged, stratus clouds appear dull in colour and cover the entire\nsky. Cirrus clouds are thin and delicate, whereas cumulus clouds look like cotton balls.\nIt can be inferred from the passage that\n(A) A cumulus cloud on the ground is called fog\n(B) It is easy to predict the weather by studying clouds\n(C) Clouds are generally of very different shapes, sizes and mass\n(D) There are four basic cloud types: stratus, nimbus, cumulus and cirrus",
+    "options": null,
+    "status": "unverified",
+    "method": "text-layer"
+   },
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2011ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Nimbus clouds are dark and ragged, stratus clouds appear"
+  }
+ ]
+}

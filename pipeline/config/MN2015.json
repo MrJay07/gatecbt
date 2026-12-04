@@ -1,0 +1,32 @@
+{
+  "layout": "text",
+  "dpi": 200,
+  "pad": 3,
+  "year": 2015,
+  "paperPdf": "sources/pdf/papers/MN2015.pdf",
+  "keyInPaper": true,
+  "pages": [
+    1,
+    21
+  ],
+  "label": {
+    "pattern": "Question Number : n",
+    "x": [
+      8,
+      20
+    ],
+    "excludeLine": true
+  },
+  "cropX": [
+    8,
+    587
+  ],
+  "stopPatterns": [
+    "^\\s*Options\\s*:",
+    "^\\s*Correct\\s+Answer"
+  ],
+  "skipStemCheck": true,
+  "note": "Question bodies are images in this PDF, so there is no text to compare with the survey stem; label order and a visual review are the checks.",
+  "webpQuality": 92,
+  "figureVerticals": true
+}

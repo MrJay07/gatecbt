@@ -1,0 +1,47 @@
+{
+  "year": 2019,
+  "layout": "image",
+  "paperPdf": "sources/pdf/papers/MN2019.pdf",
+  "keyPdf": "sources/pdf/keys/MN2019ANSKEY.pdf",
+  "dpi": 200,
+  "webpQuality": 92,
+  "pages": [
+    1,
+    15
+  ],
+  "image": {
+    "dpi": 100,
+    "threshold": 200,
+    "top": 0.06,
+    "bottom": 0.94,
+    "left": 0.03,
+    "right": 0.97,
+    "marginX": 0.13,
+    "marginTol": 0.02,
+    "minGap": 0.014,
+    "maxLabelW": 0.06,
+    "minScore": 5,
+    "headingMinW": 0.2
+  },
+  "cropX": [
+    40,
+    585
+  ],
+  "pad": 5,
+  "areaAliases": {
+    "Algebra (not explicitly in MN syllabus)": "OUT"
+  },
+  "adjust": {
+    "GA-10": {
+      "1": {
+        "bottom": 630.0
+      }
+    },
+    "MN-55": {
+      "1": {
+        "bottom": 614.0
+      }
+    }
+  },
+  "adjustNote": "Manual edge corrections from the second visual review (trailing END OF PAPER line, section heading, footer); each was checked against the source page."
+}

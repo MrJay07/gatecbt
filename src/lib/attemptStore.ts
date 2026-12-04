@@ -2,7 +2,8 @@
  * Attempts live in this browser only (no login, nothing leaves the device).
  * Every change is written straight away, so a refresh or a closed tab resumes where it stopped.
  */
-import type { AttemptState } from "@/domain/attempt";
+import { type AttemptState, createAttempt } from "@/domain/attempt";
+import type { QuestionType } from "@/domain/schema";
 import type { TestDefinition } from "@/domain/testBuilder";
 
 export type UiPhase = "login" | "instructions-1" | "instructions-2" | "exam" | "summary" | "confirm" | "completed";
@@ -105,4 +106,28 @@ export function setCandidateName(name: string): void {
 
 export function newAttemptId(): string {
   return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+}
+
+/** Store a fresh attempt for a built test and return its id. */
+export function storeNewAttempt(test: TestDefinition, types: Record<string, QuestionType>): string {
+  const id = newAttemptId();
+  const ids = test.sections.flatMap((s) => s.questionIds);
+  const years = [...new Set(ids.map((q) => Number(q.slice(2, 6))))].sort((a, b) => a - b);
+  const state = createAttempt({
+    id,
+    testId: test.id,
+    sections: test.sections,
+    types: Object.fromEntries(ids.map((q) => [q, types[q]])),
+    durationMinutes: test.durationMinutes,
+    submitLocked: test.submitLocked,
+  });
+  saveAttempt({ version: 1, id, createdAt: Date.now(), candidateName: getCandidateName(), years, test, uiPhase: "login", state });
+  return id;
+}
+
+/** Every stored attempt that can still be read, newest first. */
+export function loadAllAttempts(): AttemptRecord[] {
+  return listAttempts()
+    .map((a) => loadAttempt(a.id))
+    .filter((r): r is AttemptRecord => r !== null);
 }

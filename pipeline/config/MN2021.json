@@ -1,0 +1,35 @@
+{
+  "year": 2021,
+  "layout": "image-table",
+  "paperPdf": "sources/pdf/papers/MN2021.pdf",
+  "keyPdf": "sources/pdf/keys/MN2021ANSKEY.pdf",
+  "dpi": 200,
+  "webpQuality": 92,
+  "pages": [
+    1,
+    28
+  ],
+  "image": {
+    "dpi": 100,
+    "threshold": 160,
+    "top": 0.105,
+    "bottom": 0.93,
+    "left": 0.03,
+    "right": 0.97,
+    "borderSearch": [
+      0.08,
+      0.3
+    ],
+    "labelColMax": 0.14,
+    "minTable": 0.025,
+    "borderBreak": 3
+  },
+  "cropX": [
+    70,
+    560
+  ],
+  "pad": 4,
+  "areaAliases": {
+    "Vector algebra (cross product)": "Vector Calculus"
+  }
+}

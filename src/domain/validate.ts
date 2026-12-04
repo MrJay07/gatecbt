@@ -107,8 +107,10 @@ export function validateAll(d: DataSet): ValidationReport {
           if (sol.keyCheck !== "agrees" && !sol.keyNote) err(sol.questionId, `keyCheck "${sol.keyCheck}" needs a keyNote`);
           if (sol.keyCheck === "disagrees") inc(sol.questionId, "worked solution disagrees with the official key — needs expert review");
           if (sol.type === "NAT" && !["number", "alternatives"].includes(sol.answer.kind)) err(sol.questionId, "NAT solution needs a numeric answer");
-          if (sol.section !== "GA" && !areaNames.has(sol.syllabus.area)) err(sol.questionId, `syllabus area "${sol.syllabus.area}" is not in the syllabus`);
-          if ((sol.steps.match(/\$/g) ?? []).length % 2 !== 0) err(sol.questionId, "unbalanced $ in steps (LaTeX)");
+          if (sol.section !== "GA" && !areaNames.has(sol.syllabus.area) && !bucketIds.has(sol.syllabus.section))
+            err(sol.questionId, `syllabus area "${sol.syllabus.area}" is not in the syllabus`);
+          // an escaped \$ is a literal dollar sign, not maths
+          if ((sol.steps.replace(/\\\$/g, "").match(/\$/g) ?? []).length % 2 !== 0) err(sol.questionId, "unbalanced $ in steps (LaTeX)");
         }
         if (solCount !== rs.totals.questions) inc(`solutions/MN${y}`, `${solCount} of ${rs.totals.questions} solutions written`);
       }

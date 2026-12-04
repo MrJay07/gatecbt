@@ -1,0 +1,9 @@
+# GATE 2008 MN Q9: ore drawn during shrinkage stoping = swell only
+k = 1.4                      # swell factor: broken volume / in-situ volume
+V_insitu = 1.0
+V_broken = k * V_insitu
+V_swell = V_broken - V_insitu
+print(f"broken volume per unit in-situ volume = {V_broken:.2f}")
+print(f"swell to be drawn = {V_swell:.2f}")
+print(f"draw as % of broken ore  = {100*V_swell/V_broken:.2f} %")
+print(f"draw as % of in-situ ore = {100*V_swell/V_insitu:.2f} %")

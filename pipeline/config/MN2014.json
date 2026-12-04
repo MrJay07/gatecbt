@@ -1,0 +1,26 @@
+{
+  "year": 2014,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2014.pdf",
+  "keyPdf": "sources/pdf/keys/MN2014ANSKEY.pdf",
+  "dpi": 200,
+  "pages": [
+    5,
+    14
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      56,
+      63
+    ]
+  },
+  "cropX": [
+    49,
+    550
+  ],
+  "pad": 3,
+  "contentTop": 52,
+  "contentBottom": 790,
+  "figureVerticals": true
+}

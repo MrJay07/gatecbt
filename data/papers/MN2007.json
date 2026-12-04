@@ -1,0 +1,5531 @@
+{
+ "year": 2007,
+ "code": "MN",
+ "ruleSetId": "MN2007",
+ "questions": [
+  {
+   "id": "MN2007-MN-Q1",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      48.44,
+      560.0,
+      122.36
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 206,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        77.04,
+        54.0,
+        94.32,
+        75.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "OUT",
+     "area": "Not in 2027 syllabus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "If the slope of a diagonal of a rectangle is m"
+  },
+  {
+   "id": "MN2007-MN-Q2",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      119.72,
+      560.0,
+      192.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 204,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        75.6,
+        125.28,
+        95.04,
+        143.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "If the rank of a matrix A is r, the rank"
+  },
+  {
+   "id": "MN2007-MN-Q3",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      194.6,
+      560.0,
+      297.32
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 286,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        74.16,
+        200.16,
+        92.88,
+        215.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Bulk modulus of rock is defined as"
+  },
+  {
+   "id": "MN2007-MN-Q4",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      295.4,
+      560.0,
+      463.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 468,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        72.72,
+        300.96,
+        91.44,
+        329.76
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The magnitude of the resultant moment about point O"
+  },
+  {
+   "id": "MN2007-MN-Q5",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      459.56,
+      560.0,
+      560.12
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 280,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        69.12,
+        465.12,
+        87.84,
+        485.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Radial stress on the excavation boundary of a circular"
+  },
+  {
+   "id": "MN2007-MN-Q6",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      558.2,
+      560.0,
+      651.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 260,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        67.68,
+        563.76,
+        86.4,
+        586.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The critical diameter of an explosive is defined as"
+  },
+  {
+   "id": "MN2007-MN-Q7",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 2,
+     "bbox": [
+      40.0,
+      653.24,
+      560.0,
+      725.0
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 200,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        658.8,
+        84.24,
+        683.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which one of the following supports does NOT require"
+  },
+  {
+   "id": "MN2007-MN-Q8",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 8,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      37.64,
+      560.0,
+      109.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 200,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        43.2,
+        73.44,
+        73.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a centrifugal flow fan the conversion of velocity"
+  },
+  {
+   "id": "MN2007-MN-Q9",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      106.04,
+      560.0,
+      175.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 194,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        52.56,
+        111.6,
+        71.28,
+        138.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "OUT",
+     "area": "Not in 2027 syllabus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 3.3 kV, 3-phase AC motor having a PF"
+  },
+  {
+   "id": "MN2007-MN-Q10",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      173.72,
+      560.0,
+      243.32
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 194,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        50.4,
+        179.28,
+        75.6,
+        208.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The amount of total stone dust required in kg"
+  },
+  {
+   "id": "MN2007-MN-Q11",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      242.84,
+      560.0,
+      336.2
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 260,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        49.68,
+        248.4,
+        72.72,
+        265.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In the Gaussian plume model, the dispersion coefficients are"
+  },
+  {
+   "id": "MN2007-MN-Q12",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      337.88,
+      560.0,
+      431.96
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 262,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        48.24,
+        343.44,
+        72.72,
+        361.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The rachet-and-pawl arrangement in percussive drill machine helps"
+  },
+  {
+   "id": "MN2007-MN-Q13",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      433.64,
+      560.0,
+      516.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 232,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        47.52,
+        439.2,
+        72.0,
+        464.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The measurement of distances from a position on the"
+  },
+  {
+   "id": "MN2007-MN-Q14",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      515.72,
+      560.0,
+      570.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 154,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        45.36,
+        521.28,
+        69.84,
+        540.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In opencast mining, the width which is extracted from"
+  },
+  {
+   "id": "MN2007-MN-Q15",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      569.72,
+      560.0,
+      663.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 260,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        44.64,
+        575.28,
+        69.12,
+        589.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Zener barriers are associated with"
+  },
+  {
+   "id": "MN2007-MN-Q16",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 3,
+     "bbox": [
+      40.0,
+      664.76,
+      560.0,
+      719.96
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 154,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        43.2,
+        670.32,
+        68.4,
+        690.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The most recent model of self-contained compressed-oxygen breathing"
+  },
+  {
+   "id": "MN2007-MN-Q17",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      29.72,
+      560.0,
+      120.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 254,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        88.56,
+        35.28,
+        113.76,
+        48.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The measures of dispersion are"
+  },
+  {
+   "id": "MN2007-MN-Q18",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      125.48,
+      560.0,
+      201.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 212,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        90.0,
+        131.04,
+        114.48,
+        144.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "key-needs-review"
+   ],
+   "stemStart": "In a single server queueing model with constant arrival"
+  },
+  {
+   "id": "MN2007-MN-Q19",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      207.56,
+      560.0,
+      283.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 212,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        90.0,
+        213.12,
+        115.2,
+        226.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A company invested Rs. 4 lakh in a machine"
+  },
+  {
+   "id": "MN2007-MN-Q20",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      288.92,
+      560.0,
+      365.72
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 214,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        90.72,
+        294.48,
+        115.92,
+        307.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The angular (horizontal/vertical) observation made by a transit"
+  },
+  {
+   "id": "MN2007-MN-Q21",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      425.0,
+      560.0,
+      496.76
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 200,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        92.16,
+        430.56,
+        115.2,
+        447.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Vector Calculus",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Two sides of a triangle are represented by vectors"
+  },
+  {
+   "id": "MN2007-MN-Q22",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      501.32,
+      560.0,
+      598.28
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 270,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        92.16,
+        506.88,
+        117.36,
+        537.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The cost of diesel is Rs. (25 + x/90) per"
+  },
+  {
+   "id": "MN2007-MN-Q23",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 4,
+     "bbox": [
+      40.0,
+      602.84,
+      560.0,
+      692.6
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 250,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        92.88,
+        608.4,
+        118.08,
+        623.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The functions f(x) and g(x) satisfy f(x=0) = 3,"
+  },
+  {
+   "id": "MN2007-MN-Q24",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 5,
+     "bbox": [
+      40.0,
+      36.92,
+      560.0,
+      249.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 592,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        48.24,
+        42.48,
+        72.0,
+        83.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A wooden block of 50 kg rests on the floor"
+  },
+  {
+   "id": "MN2007-MN-Q25",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 5,
+     "bbox": [
+      40.0,
+      252.2,
+      560.0,
+      333.32
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 226,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        44.64,
+        257.76,
+        69.12,
+        275.76
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Differential Equations",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The solution of ye^x dx + (4y + e^x)dy = 0"
+  },
+  {
+   "id": "MN2007-MN-Q26",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 5,
+     "bbox": [
+      40.0,
+      337.88,
+      560.0,
+      417.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 222,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        44.64,
+        343.44,
+        69.12,
+        358.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A point P (10, 3) MPa on the Mohr's circle"
+  },
+  {
+   "id": "MN2007-MN-Q27",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 5,
+     "bbox": [
+      40.0,
+      420.68,
+      560.0,
+      658.04
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 660,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        44.64,
+        426.24,
+        69.12,
+        455.04
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A rock sample with a horizontal joint is subjected to"
+  },
+  {
+   "id": "MN2007-MN-Q28",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 5,
+     "bbox": [
+      40.0,
+      659.72,
+      560.0,
+      745.16
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 238,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        42.48,
+        665.28,
+        66.96,
+        682.56
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The state of stress (σxx, σyy, τxy) at a point"
+  },
+  {
+   "id": "MN2007-MN-Q29",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 6,
+     "bbox": [
+      40.0,
+      36.92,
+      560.0,
+      120.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 234,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        77.04,
+        42.48,
+        101.52,
+        91.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The unconfined compressive strength of a cylindrical rock sample"
+  },
+  {
+   "id": "MN2007-MN-Q30",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 6,
+     "bbox": [
+      40.0,
+      118.28,
+      560.0,
+      204.44
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 240,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        79.2,
+        123.84,
+        104.4,
+        157.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A circular opening of radius a is made underground"
+  },
+  {
+   "id": "MN2007-MN-Q31",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 6,
+     "bbox": [
+      40.0,
+      208.28,
+      560.0,
+      348.44
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 390,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        81.36,
+        213.84,
+        104.4,
+        294.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Coal pillar strength is represented by S = S1 h^α w^β,"
+  },
+  {
+   "id": "MN2007-MN-Q32",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 6,
+     "bbox": [
+      40.0,
+      355.16,
+      560.0,
+      527.72
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 480,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        85.68,
+        360.72,
+        110.16,
+        375.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Belt conveyor component / Function"
+  },
+  {
+   "id": "MN2007-MN-Q33",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 6,
+     "bbox": [
+      40.0,
+      533.0,
+      560.0,
+      690.44
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 438,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        90.72,
+        538.56,
+        115.2,
+        552.24
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Equipment / Action / Process"
+  },
+  {
+   "id": "MN2007-MN-Q34",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 7,
+     "bbox": [
+      40.0,
+      39.08,
+      560.0,
+      199.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 446,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.88,
+        44.64,
+        79.92,
+        56.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Mining method / Face supporting system"
+  },
+  {
+   "id": "MN2007-MN-Q35",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 7,
+     "bbox": [
+      40.0,
+      203.96,
+      560.0,
+      307.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 288,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        209.52,
+        79.2,
+        222.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 15 yd3 dragline is deployed in an overburden"
+  },
+  {
+   "id": "MN2007-MN-Q36",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 7,
+     "bbox": [
+      40.0,
+      312.68,
+      560.0,
+      418.28
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 294,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.5,
+        316.5,
+        81.5,
+        333.5
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The phenomenon of fretting (necking) of pillars in room-and-pillar"
+  },
+  {
+   "id": "MN2007-MN-Q37",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 7,
+     "bbox": [
+      40.0,
+      422.12,
+      560.0,
+      591.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 472,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.88,
+        427.68,
+        80.64,
+        441.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an underground opening, the immediate roof strata consists"
+  },
+  {
+   "id": "MN2007-MN-Q38",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 7,
+     "bbox": [
+      40.0,
+      596.36,
+      560.0,
+      686.84
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 252,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.16,
+        601.92,
+        79.92,
+        616.32
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an opencast mine, a centrifugal pump is required"
+  },
+  {
+   "id": "MN2007-MN-Q39",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 8,
+     "bbox": [
+      40.0,
+      48.44,
+      560.0,
+      303.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 708,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        67.68,
+        54.0,
+        92.88,
+        68.4
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Support system / Support principle"
+  },
+  {
+   "id": "MN2007-MN-Q40",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 8,
+     "bbox": [
+      40.0,
+      308.36,
+      560.0,
+      539.96
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 644,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        73.44,
+        313.92,
+        97.92,
+        327.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Stope / Drill machine / Method"
+  },
+  {
+   "id": "MN2007-MN-Q41",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 8,
+     "bbox": [
+      40.0,
+      541.64,
+      560.0,
+      648.68
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 298,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        78.48,
+        547.2,
+        101.52,
+        604.8
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A coal seam of 12 m thickness is worked"
+  },
+  {
+   "id": "MN2007-MN-Q42",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 8,
+     "bbox": [
+      40.0,
+      648.92,
+      560.0,
+      729.32
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 224,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        80.64,
+        654.48,
+        105.12,
+        699.84
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Two reservoirs are connected by two equal length parallel"
+  },
+  {
+   "id": "MN2007-MN-Q43",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 9,
+     "bbox": [
+      40.0,
+      40.52,
+      560.0,
+      462.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 1174,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        62.64,
+        46.08,
+        86.4,
+        61.2
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The shear force diagram for the shaft shown below"
+  },
+  {
+   "id": "MN2007-MN-Q44",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 9,
+     "bbox": [
+      40.0,
+      466.04,
+      560.0,
+      544.28
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 218,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        67.68,
+        471.6,
+        92.16,
+        486.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 12 tonne diesel locomotive of 60 kW is"
+  },
+  {
+   "id": "MN2007-MN-Q45",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 9,
+     "bbox": [
+      40.0,
+      547.4,
+      560.0,
+      639.32
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 256,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        68.4,
+        552.96,
+        92.88,
+        567.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An air receiver of volume 0.2 m3 has an"
+  },
+  {
+   "id": "MN2007-MN-Q46",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 9,
+     "bbox": [
+      40.0,
+      642.44,
+      560.0,
+      719.96
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 216,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        69.84,
+        648.0,
+        95.04,
+        663.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Four benches are being worked by the opencast mining"
+  },
+  {
+   "id": "MN2007-MN-Q47",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 10,
+     "bbox": [
+      40.0,
+      43.4,
+      560.0,
+      364.28
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 892,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        66.24,
+        48.96,
+        90.72,
+        62.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Rock mass condition / Shaft sinking"
+  },
+  {
+   "id": "MN2007-MN-Q48",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 10,
+     "bbox": [
+      40.0,
+      368.84,
+      560.0,
+      527.72
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 442,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        72.0,
+        374.4,
+        97.2,
+        388.08
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / System / Device/ Safety device"
+  },
+  {
+   "id": "MN2007-MN-Q49",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 10,
+     "bbox": [
+      40.0,
+      528.68,
+      560.0,
+      609.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 224,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        74.88,
+        534.24,
+        100.08,
+        577.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A closed container with 10 kg of air at"
+  },
+  {
+   "id": "MN2007-MN-Q50",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 10,
+     "bbox": [
+      40.0,
+      612.92,
+      560.0,
+      703.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 252,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        76.32,
+        618.48,
+        101.52,
+        633.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Identify the INCORRECT statement"
+  },
+  {
+   "id": "MN2007-MN-Q51",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      28.89,
+      560.0,
+      123.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 264,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        32.4,
+        78.48,
+        95.76
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A single lamp placed centrally at the roof provides"
+  },
+  {
+   "id": "MN2007-MN-Q52",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      122.6,
+      560.0,
+      219.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 270,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        51.84,
+        128.16,
+        76.32,
+        183.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An effluent sample is diluted with fresh water to"
+  },
+  {
+   "id": "MN2007-MN-Q53",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      217.64,
+      560.0,
+      316.04
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 274,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        49.68,
+        223.2,
+        74.16,
+        242.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "With respect to stack emission the phenomenon of fumigation"
+  },
+  {
+   "id": "MN2007-MN-Q54",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      313.4,
+      560.0,
+      395.96
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 230,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        47.52,
+        318.96,
+        72.0,
+        359.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A jackhammer operates at a corner of a square"
+  },
+  {
+   "id": "MN2007-MN-Q55",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      394.76,
+      560.0,
+      464.36
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 194,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        46.08,
+        400.32,
+        70.56,
+        433.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key (no answer and no reason given)"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "At a fan drift pressure of 450 Pa, 50"
+  },
+  {
+   "id": "MN2007-MN-Q56",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 56,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 11,
+     "bbox": [
+      40.0,
+      462.44,
+      560.0,
+      707.72
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 682,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        44.64,
+        468.0,
+        69.84,
+        553.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "missing",
+    "note": "blank in key (no answer and no reason given)"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In an experiment to determine rock thermal conductivity a"
+  },
+  {
+   "id": "MN2007-MN-Q57",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 57,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 12,
+     "bbox": [
+      40.0,
+      26.8,
+      560.0,
+      173.48
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 408,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        81.36,
+        27.36,
+        106.56,
+        63.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Consider the following data for the grade of iron"
+  },
+  {
+   "id": "MN2007-MN-Q58",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 58,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 12,
+     "bbox": [
+      40.0,
+      176.6,
+      560.0,
+      272.84
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 268,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        83.52,
+        182.16,
+        108.72,
+        224.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The random variable X has the following probability mass"
+  },
+  {
+   "id": "MN2007-MN-Q59",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 59,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 12,
+     "bbox": [
+      40.0,
+      273.8,
+      560.0,
+      408.2
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 374,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        84.96,
+        279.36,
+        110.16,
+        309.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The time between successive failures (in hours) of a"
+  },
+  {
+   "id": "MN2007-MN-Q60",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 60,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 12,
+     "bbox": [
+      40.0,
+      410.6,
+      560.0,
+      641.48
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 642,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        87.84,
+        416.16,
+        113.04,
+        433.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Three jobs A, B, and C are to be assigned"
+  },
+  {
+   "id": "MN2007-MN-Q61",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 61,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 12,
+     "bbox": [
+      40.0,
+      643.88,
+      560.0,
+      722.84
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 220,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        92.16,
+        649.44,
+        115.2,
+        677.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "An underground coal mine employing 1200 persons experienced 12"
+  },
+  {
+   "id": "MN2007-MN-Q62",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 62,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 13,
+     "bbox": [
+      40.0,
+      38.36,
+      560.0,
+      234.68
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 546,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        62.64,
+        43.92,
+        86.4,
+        57.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Consider the following linear programming problem:"
+  },
+  {
+   "id": "MN2007-MN-Q63",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 63,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 13,
+     "bbox": [
+      40.0,
+      239.96,
+      560.0,
+      398.84
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 442,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.2,
+        245.52,
+        85.68,
+        258.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Match the following / Problem / Technique"
+  },
+  {
+   "id": "MN2007-MN-Q64",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 64,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 13,
+     "bbox": [
+      40.0,
+      404.12,
+      560.0,
+      452.84
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 136,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.92,
+        409.68,
+        87.12,
+        422.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The net present value in Rs. of a 3"
+  },
+  {
+   "id": "MN2007-MN-Q65",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 65,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 13,
+     "bbox": [
+      40.0,
+      458.12,
+      560.0,
+      649.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 532,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.92,
+        463.68,
+        86.4,
+        477.36
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "For a track gauge of 1.05 m and a"
+  },
+  {
+   "id": "MN2007-MN-Q66",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 66,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q66-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 13,
+     "bbox": [
+      40.0,
+      655.4,
+      560.0,
+      732.2
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 214,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.92,
+        660.96,
+        87.12,
+        674.64
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In the bubble tube of a dumpy level, the"
+  },
+  {
+   "id": "MN2007-MN-Q67",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 67,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q67-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 14,
+     "bbox": [
+      40.0,
+      37.64,
+      560.0,
+      167.72
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1430,
+     "height": 362,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        43.2,
+        95.04,
+        78.48
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of A·B, if A + B ="
+  },
+  {
+   "id": "MN2007-MN-Q68",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 68,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q68-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 14,
+     "bbox": [
+      40.0,
+      172.28,
+      560.0,
+      276.44
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1430,
+     "height": 290,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        67.68,
+        177.84,
+        92.16,
+        198.72
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Numerical Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The values of f(x) at x0, x1 and x2"
+  },
+  {
+   "id": "MN2007-MN-Q69",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 69,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q69-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 14,
+     "bbox": [
+      40.0,
+      275.96,
+      560.0,
+      480.92
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1430,
+     "height": 570,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        65.52,
+        281.52,
+        90.0,
+        308.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "From the following page of a levelling field book,"
+  },
+  {
+   "id": "MN2007-MN-Q70",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 70,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q70-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 14,
+     "bbox": [
+      40.0,
+      481.16,
+      560.0,
+      577.4
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1430,
+     "height": 268,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        61.92,
+        486.72,
+        86.4,
+        533.52
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The magnetic bearing and declination of a line were"
+  },
+  {
+   "id": "MN2007-MN-Q71",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 71,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q71-73",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q71-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      61.24,
+      560.0,
+      123.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 174,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q71-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      127.64,
+      560.0,
+      175.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 134,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        77.76,
+        133.2,
+        100.8,
+        146.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The total pressure at the outlet of the duct"
+  },
+  {
+   "id": "MN2007-MN-Q72",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 72,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q71-73",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q72-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      61.24,
+      560.0,
+      123.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 174,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q72-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      181.64,
+      560.0,
+      229.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 134,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        78.48,
+        187.2,
+        102.24,
+        199.44
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The total pressure at the inlet side of the"
+  },
+  {
+   "id": "MN2007-MN-Q73",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 73,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q71-73",
+    "position": 3
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q73-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      61.24,
+      560.0,
+      123.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 174,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q73-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      236.36,
+      560.0,
+      284.36
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 134,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        78.48,
+        241.92,
+        102.96,
+        254.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The total pressure generated by the fan is"
+  },
+  {
+   "id": "MN2007-MN-Q74",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 74,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q74-75",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q74-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      292.36,
+      560.0,
+      450.68
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 440,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q74-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      467.48,
+      560.0,
+      532.04
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 180,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        79.2,
+        473.04,
+        104.4,
+        486.0
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The relationship between alumina and silica is"
+  },
+  {
+   "id": "MN2007-MN-Q75",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 75,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "common-data",
+    "id": "Q74-75",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q75-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      292.36,
+      560.0,
+      450.68
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 440,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q75-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 15,
+     "bbox": [
+      40.0,
+      536.6,
+      560.0,
+      584.6
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1445,
+     "height": 134,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        79.92,
+        542.16,
+        104.4,
+        555.12
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure",
+    "key-needs-review"
+   ],
+   "stemStart": "The unbiased estimate of variances of alumina and silica"
+  },
+  {
+   "id": "MN2007-MN-Q76",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 76,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q76-77",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q76-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      67.0,
+      560.0,
+      103.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 102,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q76-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      106.76,
+      560.0,
+      156.2
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 138,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        54.0,
+        112.32,
+        79.2,
+        125.28
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "What is the void ratio in the sandstone sample?"
+  },
+  {
+   "id": "MN2007-MN-Q77",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 77,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q76-77",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q77-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      67.0,
+      560.0,
+      103.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 102,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q77-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      160.76,
+      560.0,
+      224.6
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 178,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        54.0,
+        166.32,
+        78.48,
+        182.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If the sandstone sample is fully saturated in water,"
+  },
+  {
+   "id": "MN2007-MN-Q78",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 78,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q78-79",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q78-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      231.16,
+      560.0,
+      321.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 250,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q78-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      324.2,
+      560.0,
+      374.36
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 140,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        54.72,
+        329.76,
+        79.92,
+        344.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The power requirement of the motor of the chain"
+  },
+  {
+   "id": "MN2007-MN-Q79",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 79,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q78-79",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q79-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      231.16,
+      560.0,
+      321.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 250,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q79-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      378.92,
+      560.0,
+      442.76
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 178,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        55.44,
+        384.48,
+        79.92,
+        398.88
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The power requirement of the motor of the chain"
+  },
+  {
+   "id": "MN2007-MN-Q80",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 80,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q80-81",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q80-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      463.0,
+      560.0,
+      566.6
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 288,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q80-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      569.72,
+      560.0,
+      619.88
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 140,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.88,
+        575.28,
+        82.08,
+        588.96
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "OUT",
+     "area": "Not in 2027 syllabus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The basic time required for the drilling job by"
+  },
+  {
+   "id": "MN2007-MN-Q81",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 81,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q80-81",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q81-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      463.0,
+      560.0,
+      566.6
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 288,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q81-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 16,
+     "bbox": [
+      40.0,
+      624.44,
+      560.0,
+      673.88
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 138,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        56.16,
+        630.0,
+        79.92,
+        643.68
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "OUT",
+     "area": "Not in 2027 syllabus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The standard time required for the same drilling job"
+  },
+  {
+   "id": "MN2007-MN-Q82",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 82,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q82-83",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q82-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      33.16,
+      560.0,
+      111.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 218,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q82-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      127.64,
+      560.0,
+      177.08
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 138,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        71.28,
+        133.2,
+        95.76,
+        146.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The length of the line AB in m is"
+  },
+  {
+   "id": "MN2007-MN-Q83",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 83,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q82-83",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q83-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      33.16,
+      560.0,
+      111.56
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 218,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q83-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      181.64,
+      560.0,
+      231.8
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 140,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        187.2,
+        95.04,
+        201.6
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The bearing of the line AB in degrees is"
+  },
+  {
+   "id": "MN2007-MN-Q84",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 84,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q84-85",
+    "position": 1
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q84-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      252.04,
+      560.0,
+      370.04
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 328,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q84-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      378.2,
+      560.0,
+      427.64
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 138,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        383.76,
+        95.04,
+        398.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The grade of copper (%) at point A using"
+  },
+  {
+   "id": "MN2007-MN-Q85",
+   "year": 2007,
+   "section": "MN",
+   "paperQno": 85,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": {
+    "kind": "linked",
+    "id": "Q84-85",
+    "position": 2
+   },
+   "snapshot": [
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q85-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      252.04,
+      560.0,
+      370.04
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 328,
+     "encoding": "webp-q92"
+    },
+    {
+     "src": "/bank/MN2007/MN2007-MN-Q85-2.webp",
+     "sourcePdf": "sources/pdf/papers/MN2007.pdf",
+     "page": 17,
+     "bbox": [
+      40.0,
+      432.2,
+      560.0,
+      510.0
+     ],
+     "dpi": 200,
+     "sha256": "4a3b8c975112807fc5e500d62831e2ebea6634ad7a80d76e9440f5ad21ed563f",
+     "width": 1442,
+     "height": 217,
+     "encoding": "webp-q92",
+     "masked": [
+      {
+       "bbox": [
+        70.56,
+        437.76,
+        95.04,
+        452.16
+       ],
+       "reason": "paper question-number label"
+      }
+     ]
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2007ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Assume the grade at A to be the average"
+  }
+ ]
+}

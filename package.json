@@ -13,9 +13,12 @@
     "validate": "tsx scripts/validate.ts",
     "check": "npm run typecheck && npm run lint && npm test && npm run validate",
     "bank": "tsx scripts/build-bank.ts",
-    "predev": "npm run bank"
+    "predev": "npm run bank",
+    "review:apply": "tsx scripts/apply-review.ts",
+    "report:key-checks": "tsx scripts/report-key-checks.ts"
   },
   "dependencies": {
+    "katex": "^0.19.1",
     "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -28,9 +31,16 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "rehype-katex": "^7.0.1",
+    "rehype-stringify": "^10.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "remark-parse": "^11.0.0",
+    "remark-rehype": "^11.1.2",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
     "typescript": "^5",
+    "unified": "^11.0.5",
     "vitest": "^5.1.2"
   },
   "engines": {

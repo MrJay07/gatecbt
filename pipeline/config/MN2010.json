@@ -1,0 +1,48 @@
+{
+  "year": 2010,
+  "layout": "image",
+  "paperPdf": "sources/pdf/papers/MN2010.pdf",
+  "keyPdf": "sources/pdf/keys/MN2010ANSKEY.pdf",
+  "dpi": 200,
+  "webpQuality": 92,
+  "pages": [
+    2,
+    12
+  ],
+  "image": {
+    "dpi": 100,
+    "threshold": 160,
+    "top": 0.078,
+    "bottom": 0.872,
+    "left": 0.03,
+    "right": 0.97,
+    "marginX": 0.13,
+    "marginTol": 0.02,
+    "minGap": 0.01,
+    "maxLabelW": 0.06,
+    "minScore": 5
+  },
+  "cropX": [
+    30,
+    575
+  ],
+  "pad": 5,
+  "adjust": {
+    "MN-30": {
+      "1": {
+        "bottom": 449.0
+      }
+    },
+    "MN-31": {
+      "1": {
+        "top": 451.0
+      }
+    },
+    "GA-65": {
+      "1": {
+        "bottom": 305.0
+      }
+    }
+  },
+  "adjustNote": "Manual edge corrections from the second visual review (skewed scans, footers, END OF PAPER line); each was checked against the source page."
+}

@@ -1,0 +1,62 @@
+{
+  "year": 2008,
+  "layout": "image",
+  "paperPdf": "sources/pdf/papers/MN2008.pdf",
+  "keyPdf": "sources/pdf/keys/MN2008ANSKEY.pdf",
+  "dpi": 200,
+  "webpQuality": 92,
+  "pages": [
+    2,
+    17
+  ],
+  "image": {
+    "dpi": 100,
+    "threshold": 160,
+    "top": 0.049,
+    "bottom": 0.93,
+    "left": 0.03,
+    "right": 0.97,
+    "marginX": 0.13,
+    "marginTol": 0.02,
+    "minGap": 0.014,
+    "maxLabelW": 0.06,
+    "minScore": 5,
+    "pageBottom": {
+      "8": 0.953,
+      "14": 0.953
+    }
+  },
+  "cropX": [
+    30,
+    560
+  ],
+  "pad": 5,
+  "adjust": {
+    "MN-2": {
+      "1": {
+        "bottom": 249.5
+      }
+    },
+    "MN-74": {
+      "2": {
+        "bottom": 720.5
+      }
+    },
+    "MN-16": {
+      "1": {
+        "bottom": 240.8
+      }
+    },
+    "MN-17": {
+      "1": {
+        "top": 240.8
+      }
+    },
+    "MN-85": {
+      "2": {
+        "bottom": 618.0
+      }
+    }
+  },
+  "adjustNote": "Manual edge corrections from the second visual review (skewed scans, footers, END OF PAPER line); each was checked against the source page."
+}

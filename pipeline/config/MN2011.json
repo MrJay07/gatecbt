@@ -1,0 +1,26 @@
+{
+  "year": 2011,
+  "layout": "text",
+  "paperPdf": "sources/pdf/papers/MN2011.pdf",
+  "keyPdf": "sources/pdf/keys/MN2011ANSKEY.pdf",
+  "dpi": 200,
+  "pages": [
+    2,
+    12
+  ],
+  "label": {
+    "pattern": "Q.n",
+    "x": [
+      56,
+      64
+    ]
+  },
+  "cropX": [
+    50,
+    541
+  ],
+  "pad": 3,
+  "contentTop": 50,
+  "contentBottom": 790,
+  "figureVerticals": true
+}

@@ -1,0 +1,3446 @@
+{
+ "year": 2017,
+ "code": "MN",
+ "ruleSetId": "MN2017",
+ "questions": [
+  {
+   "id": "MN2017-MN-Q1",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 1,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q1-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      48.9,
+      590.0,
+      335.01
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 796,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Which one of the following plots represents the relationship"
+  },
+  {
+   "id": "MN2017-MN-Q2",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 2,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q2-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      405.42,
+      590.0,
+      559.74
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 429,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "F(y) and f(y) are the probability distribution function"
+  },
+  {
+   "id": "MN2017-MN-Q3",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 3,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q3-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 2,
+     "bbox": [
+      8.0,
+      634.15,
+      590.0,
+      786.01
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 423,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The position vector of a moving particle is given"
+  },
+  {
+   "id": "MN2017-MN-Q4",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 4,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q4-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      40.37,
+      590.0,
+      165.6
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 349,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The value of lim x→∞ ((x²+2x−1)/(2x²−3x−2))^((2x+1)/(2x−1))"
+  },
+  {
+   "id": "MN2017-MN-Q5",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 5,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q5-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      206.3,
+      590.0,
+      360.66
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 429,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Components of a 2-D stress tensor in Cartesian coordinate"
+  },
+  {
+   "id": "MN2017-MN-Q6",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 6,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q6-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      410.07,
+      590.0,
+      522.68
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 313,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If only two members form a truss joint and"
+  },
+  {
+   "id": "MN2017-MN-Q7",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 7,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q7-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      574.09,
+      590.0,
+      710.42
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 380,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A multi-point borehole extensometer is used to monitor"
+  },
+  {
+   "id": "MN2017-MN-Q8",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 8,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q8-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 3,
+     "bbox": [
+      8.0,
+      763.83,
+      590.0,
+      823.14
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 166,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 2.9,
+      "hi": 3.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The failure load of a point load test specimen"
+  },
+  {
+   "id": "MN2017-MN-Q9",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 9,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q9-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      59.12,
+      590.0,
+      432.07
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1037,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The beam shown in the figure is hinged at"
+  },
+  {
+   "id": "MN2017-MN-Q10",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 10,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q10-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      500.48,
+      590.0,
+      626.24
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 350,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Minerals A and B are produced from a deposit."
+  },
+  {
+   "id": "MN2017-MN-Q11",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 11,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q11-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 4,
+     "bbox": [
+      8.0,
+      686.65,
+      590.0,
+      788.38
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 283,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Semi-variogram modeling is used for reserve estimation of"
+  },
+  {
+   "id": "MN2017-MN-Q12",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 12,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q12-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      37.14,
+      590.0,
+      137.35
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 279,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mineral Economics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Which one of the following does NOT belong to"
+  },
+  {
+   "id": "MN2017-MN-Q13",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 13,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q13-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      183.41,
+      590.0,
+      322.4
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 387,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Lane’s algorithm is applied to determine"
+  },
+  {
+   "id": "MN2017-MN-Q14",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 14,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q14-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      372.81,
+      590.0,
+      508.1
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 377,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an underground coal mine a driller, wearing personal"
+  },
+  {
+   "id": "MN2017-MN-Q15",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 15,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q15-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      571.51,
+      590.0,
+      676.74
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 293,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a PERT network, the “time estimates” of an"
+  },
+  {
+   "id": "MN2017-MN-Q16",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 16,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q16-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 5,
+     "bbox": [
+      8.0,
+      740.15,
+      590.0,
+      809.39
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 194,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 60.0,
+      "hi": 62.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The magnetic bearing of a line is 65°30′."
+  },
+  {
+   "id": "MN2017-MN-Q17",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 17,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q17-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      52.9,
+      590.0,
+      166.6
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 317,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A vertical photograph of a 40 m high hill"
+  },
+  {
+   "id": "MN2017-MN-Q18",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 18,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q18-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      244.41,
+      590.0,
+      312.99
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 192,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 5.15,
+      "hi": 6.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The operating conditions of a rotary rock drill are:"
+  },
+  {
+   "id": "MN2017-MN-Q19",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 19,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q19-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      395.4,
+      590.0,
+      551.0
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 433,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 113.0,
+      "hi": 116.0
+     },
+     {
+      "lo": 1.13,
+      "hi": 1.16
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The Absolute amount of energy and density of a"
+  },
+  {
+   "id": "MN2017-MN-Q20",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 20,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q20-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 6,
+     "bbox": [
+      8.0,
+      633.41,
+      590.0,
+      745.49
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 312,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A deeply seated ore body dips at 70° having"
+  },
+  {
+   "id": "MN2017-MN-Q21",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 21,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q21-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      38.86,
+      590.0,
+      436.85
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1107,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The results of the crossing point temperature experiments for"
+  },
+  {
+   "id": "MN2017-MN-Q22",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 22,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q22-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      480.26,
+      590.0,
+      629.01
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 414,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The “yellow boy” formed due to acid mine drainage"
+  },
+  {
+   "id": "MN2017-MN-Q23",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 23,
+   "type": "NAT",
+   "marks": 1,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q23-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 7,
+     "bbox": [
+      8.0,
+      678.42,
+      590.0,
+      786.37
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 301,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 835.0,
+      "hi": 840.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A double ended ranging drum shearer is employed in"
+  },
+  {
+   "id": "MN2017-MN-Q24",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 24,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q24-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      69.26,
+      590.0,
+      217.12
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 412,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The strength of a stranded wire rope is proportional"
+  },
+  {
+   "id": "MN2017-MN-Q25",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 25,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q25-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      289.53,
+      590.0,
+      411.4
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 339,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "low",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 20 m thick and 30 m wide confined"
+  },
+  {
+   "id": "MN2017-MN-Q26",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 26,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q26-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      491.81,
+      590.0,
+      553.15
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 171,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": -2.0,
+      "hi": -2.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The y intercept of the tangent of curve y"
+  },
+  {
+   "id": "MN2017-MN-Q27",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 27,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q27-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 8,
+     "bbox": [
+      8.0,
+      620.56,
+      590.0,
+      694.82
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 208,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 32.0,
+      "hi": 32.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Calculus",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A rectangle has two of its corners on the"
+  },
+  {
+   "id": "MN2017-MN-Q28",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 28,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q28-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      53.81,
+      590.0,
+      222.31
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 469,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.96,
+      "hi": 0.98
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The area of cross-section (x) of four rock samples"
+  },
+  {
+   "id": "MN2017-MN-Q29",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 29,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q29-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      294.72,
+      590.0,
+      484.35
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 528,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 123.0,
+      "hi": 124.5
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The following readings refer to a reciprocal leveling at"
+  },
+  {
+   "id": "MN2017-MN-Q30",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 30,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q30-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 9,
+     "bbox": [
+      8.0,
+      556.76,
+      590.0,
+      800.92
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 679,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 174765.0,
+      "hi": 174765.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Surveying",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The areas within the contour lines of a proposed"
+  },
+  {
+   "id": "MN2017-MN-Q31",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 31,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q31-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      54.52,
+      590.0,
+      173.22
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 331,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 20.0,
+      "hi": 23.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Total ore mined from a sub-level open stope of"
+  },
+  {
+   "id": "MN2017-MN-Q32",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 32,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q32-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      245.63,
+      590.0,
+      569.32
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 900,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 25.0,
+      "hi": 27.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Mine Planning",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The block grade model of an ore deposit is"
+  },
+  {
+   "id": "MN2017-MN-Q33",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 33,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q33-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 10,
+     "bbox": [
+      8.0,
+      641.73,
+      590.0,
+      747.66
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 295,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 46.0,
+      "hi": 47.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A mine is being developed by bord and pillar"
+  },
+  {
+   "id": "MN2017-MN-Q34",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 34,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q34-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      54.22,
+      590.0,
+      269.79
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 600,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 71.0,
+      "hi": 73.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Consider the following linear programming problem:"
+  },
+  {
+   "id": "MN2017-MN-Q35",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 35,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q35-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 11,
+     "bbox": [
+      8.0,
+      342.2,
+      590.0,
+      617.11
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 765,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 65000.0,
+      "hi": 67000.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A mining company having three mines A, B and"
+  },
+  {
+   "id": "MN2017-MN-Q36",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 36,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q36-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      63.86,
+      590.0,
+      351.3
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 799,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.96,
+      "hi": 0.97
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "6",
+     "area": "Systems Engineering",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The series-parallel configuration of a system, consisting of 6"
+  },
+  {
+   "id": "MN2017-MN-Q37",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 37,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q37-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      412.71,
+      590.0,
+      668.2
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 711,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.6,
+      "hi": 1.7
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Underground Hazards",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "500 coal miners were randomly selected from an underground"
+  },
+  {
+   "id": "MN2017-MN-Q38",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 38,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q38-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 12,
+     "bbox": [
+      8.0,
+      724.61,
+      590.0,
+      819.88
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 266,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 5.5,
+      "hi": 6.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A bord and pillar panel is being planned at"
+  },
+  {
+   "id": "MN2017-MN-Q39",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 39,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q39-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 13,
+     "bbox": [
+      8.0,
+      52.41,
+      590.0,
+      134.42
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 229,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 19.5,
+      "hi": 20.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A sandstone sample having 15% moisture content and volume"
+  },
+  {
+   "id": "MN2017-MN-Q40",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 40,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q40-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 13,
+     "bbox": [
+      8.0,
+      218.83,
+      590.0,
+      592.7
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1040,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Geomechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Let σ1 and σ3 are major and minor principal"
+  },
+  {
+   "id": "MN2017-MN-Q41",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 41,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q41-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      46.66,
+      590.0,
+      365.88
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 888,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A blasted muck of mass m is being lifted"
+  },
+  {
+   "id": "MN2017-MN-Q42",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 42,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q42-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 14,
+     "bbox": [
+      8.0,
+      407.29,
+      590.0,
+      793.05
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1072,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Methods",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The longitudinal section of a stope is given in"
+  },
+  {
+   "id": "MN2017-MN-Q43",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 43,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q43-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      37.45,
+      590.0,
+      219.66
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 507,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1.0,
+      "hi": 3.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "To break a volume of 300000 cubic meter of"
+  },
+  {
+   "id": "MN2017-MN-Q44",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 44,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q44-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      266.07,
+      590.0,
+      679.15
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1148,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Two inclined coal seams with their accesses are shown"
+  },
+  {
+   "id": "MN2017-MN-Q45",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 45,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q45-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 15,
+     "bbox": [
+      8.0,
+      709.56,
+      590.0,
+      837.99
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 357,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 5.5,
+      "hi": 6.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Ground Control",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Ground reaction curve (GRC) of a tunnel roof under"
+  },
+  {
+   "id": "MN2017-MN-Q46",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 46,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q46-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 16,
+     "bbox": [
+      8.0,
+      85.41,
+      590.0,
+      292.96
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 577,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Linear Algebra",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If the rank of the following matrix is less"
+  },
+  {
+   "id": "MN2017-MN-Q47",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 47,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q47-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 16,
+     "bbox": [
+      8.0,
+      323.37,
+      590.0,
+      446.23
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 342,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 13.5,
+      "hi": 14.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The discharge rate of a water pump is 0.25"
+  },
+  {
+   "id": "MN2017-MN-Q48",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 48,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q48-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      74.63,
+      590.0,
+      391.45
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 881,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 1185.0,
+      "hi": 1189.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "In a mine, 200 and 250 persons are deployed"
+  },
+  {
+   "id": "MN2017-MN-Q49",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 49,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q49-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      463.86,
+      590.0,
+      627.13
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 455,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 2.5,
+      "hi": 2.8
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Mine Ventilation",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In an auxiliary ventilation system, a fan is installed"
+  },
+  {
+   "id": "MN2017-MN-Q50",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 50,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q50-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 17,
+     "bbox": [
+      8.0,
+      699.54,
+      590.0,
+      808.92
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 304,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 36.0,
+      "hi": 37.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A stream flowing at 15 m3/s has a tributary"
+  },
+  {
+   "id": "MN2017-MN-Q51",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 51,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q51-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      68.41,
+      590.0,
+      149.04
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 224,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 290.0,
+      "hi": 292.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "5",
+     "area": "Surface Environment",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A sample of mine water has 100 mg/L of"
+  },
+  {
+   "id": "MN2017-MN-Q52",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 52,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q52-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      210.45,
+      590.0,
+      285.67
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 210,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 935.0,
+      "hi": 936.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "4",
+     "area": "Mining Machinery",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "A 1.1 m wide belt conveyor carries materials of"
+  },
+  {
+   "id": "MN2017-MN-Q53",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 53,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q53-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      351.08,
+      590.0,
+      415.45
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 180,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 0.66,
+      "hi": 0.68
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "1",
+     "area": "Probability and Statistics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "In a book of 600 pages, there are 60"
+  },
+  {
+   "id": "MN2017-MN-Q54",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 54,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q54-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 18,
+     "bbox": [
+      8.0,
+      476.86,
+      590.0,
+      778.72
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 840,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "2",
+     "area": "Mine Development",
+     "confidence": "medium",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Match the special methods of shaft sinking with rock"
+  },
+  {
+   "id": "MN2017-MN-Q55",
+   "year": 2017,
+   "section": "MN",
+   "paperQno": 55,
+   "type": "NAT",
+   "marks": 2,
+   "optionsCount": 0,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-MN-Q55-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 19,
+     "bbox": [
+      8.0,
+      74.28,
+      590.0,
+      438.36
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1012,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "range",
+    "alternatives": [
+     {
+      "lo": 5975.0,
+      "hi": 5990.0
+     }
+    ]
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "3",
+     "area": "Engineering Mechanics",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "A wheel of radius 0.5 m rotates under a"
+  },
+  {
+   "id": "MN2017-GA-Q56",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 56,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q56-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 19,
+     "bbox": [
+      8.0,
+      547.91,
+      590.0,
+      640.15
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 258,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "agent-extracted"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The bacteria in milk are destroyed when it ______"
+  },
+  {
+   "id": "MN2017-GA-Q57",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 57,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q57-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      77.54,
+      590.0,
+      155.71
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 218,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "________ with someone else’s email account is now a"
+  },
+  {
+   "id": "MN2017-GA-Q58",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 58,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q58-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      211.12,
+      590.0,
+      428.03
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 603,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Consider the following sentences: All benches are beds."
+  },
+  {
+   "id": "MN2017-GA-Q59",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 59,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q59-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      469.44,
+      590.0,
+      551.44
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 228,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "If the radius of a right circular cone is"
+  },
+  {
+   "id": "MN2017-GA-Q60",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 60,
+   "type": "MCQ",
+   "marks": 1,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q60-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 20,
+     "bbox": [
+      8.0,
+      595.85,
+      590.0,
+      693.92
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 273,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "D"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The following sequence of numbers is arranged in increasing"
+  },
+  {
+   "id": "MN2017-GA-Q61",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 61,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q61-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      51.19,
+      590.0,
+      294.97
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 678,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The old concert hall was demolished because of fears"
+  },
+  {
+   "id": "MN2017-GA-Q62",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 62,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q62-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      325.38,
+      590.0,
+      605.87
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 780,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "Students applying for hostel rooms are allotted rooms in"
+  },
+  {
+   "id": "MN2017-GA-Q63",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 63,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q63-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 21,
+     "bbox": [
+      8.0,
+      636.28,
+      590.0,
+      746.85
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 308,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "B"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "The last digit of (2171)^7 + (2172)^9 +"
+  },
+  {
+   "id": "MN2017-GA-Q64",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 64,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q64-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 22,
+     "bbox": [
+      8.0,
+      58.12,
+      590.0,
+      200.42
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 396,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "A"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [],
+   "stemStart": "Two machines M1 and M2 are able to execute"
+  },
+  {
+   "id": "MN2017-GA-Q65",
+   "year": 2017,
+   "section": "GA",
+   "paperQno": 65,
+   "type": "MCQ",
+   "marks": 2,
+   "optionsCount": 4,
+   "group": null,
+   "snapshot": [
+    {
+     "src": "/bank/MN2017/MN2017-GA-Q65-1.webp",
+     "sourcePdf": "sources/pdf/papers/MN2017.pdf",
+     "page": 22,
+     "bbox": [
+      8.0,
+      248.83,
+      590.0,
+      678.13
+     ],
+     "dpi": 200,
+     "sha256": "af43829ec686dc58897d733c20e41b7812c9c3cd9c8f8cfcae6648f434cc37c0",
+     "width": 1617,
+     "height": 1193,
+     "encoding": "webp-q92"
+    }
+   ],
+   "figures": [],
+   "text": null,
+   "key": {
+    "kind": "option",
+    "value": "C"
+   },
+   "keySource": {
+    "file": "sources/pdf/keys/MN2017ANSKEY.pdf",
+    "page": null,
+    "method": "image-read",
+    "status": "machine-checked"
+   },
+   "tags": [
+    {
+     "section": "GA",
+     "area": "General Aptitude",
+     "confidence": "high",
+     "status": "auto"
+    }
+   ],
+   "flags": [
+    "has-figure"
+   ],
+   "stemStart": "The bar graph below shows the output of five"
+  }
+ ]
+}
