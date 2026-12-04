@@ -6,7 +6,17 @@ import { use, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { browser } from "react-dom";
 import type { QuestionType } from "@/domain/schema";
 import { buildYearTest, type TestDefinition } from "@/domain/testBuilder";
-import { attemptsSnapshot, deleteAttempt, getCandidateName, parseAttempts, setCandidateName, storeNewAttempt, subscribeAttempts } from "@/lib/attemptStore";
+import {
+  attemptsSnapshot,
+  deleteAttempt,
+  getCandidateName,
+  getLockSubmit,
+  parseAttempts,
+  setCandidateName,
+  setLockSubmit,
+  storeNewAttempt,
+  subscribeAttempts,
+} from "@/lib/attemptStore";
 import { type BankIndex, loadIndex, loadYear } from "@/lib/bank";
 import { PracticeSetup } from "./PracticeSetup";
 
@@ -26,7 +36,8 @@ export default function Home() {
   const [index, setIndex] = useState<BankIndex | null>(null);
   const attemptsRaw = useSyncExternalStore(subscribeAttempts, attemptsSnapshot, () => "[]");
   const attempts = useMemo(() => parseAttempts(attemptsRaw), [attemptsRaw]);
-  const [earlySubmit, setEarlySubmit] = useState(false);
+  // Submit works at any time unless the learner chooses the official CBT's lock (remembered in this browser)
+  const [lockSubmit, setLock] = useState(() => getLockSubmit());
   const [busy, setBusy] = useState<number | "practice" | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -41,7 +52,7 @@ export default function Home() {
     setError(null);
     try {
       setCandidateName(name);
-      const id = await createYearAttempt(year, earlySubmit);
+      const id = await createYearAttempt(year, !lockSubmit);
       router.push(`/exam?id=${encodeURIComponent(id)}`);
       // this page stays mounted (hidden) after navigation, so reset it for when the user comes back
       setBusy(null);
@@ -86,10 +97,21 @@ export default function Home() {
           />
         </label>
         <label className="mt-3 flex items-start gap-2 text-[13px]">
-          <input type="checkbox" className="mt-1" checked={earlySubmit} onChange={(e) => setEarlySubmit(e.target.checked)} />
+          <input
+            type="checkbox"
+            className="mt-1"
+            checked={lockSubmit}
+            onChange={(e) => {
+              setLock(e.target.checked);
+              setLockSubmit(e.target.checked);
+            }}
+          />
           <span>
-            Allow submitting full papers and full pattern tests before the time ends.{" "}
-            <span className="text-gray-500">Off by default: like the official CBT, Submit stays locked until the timer reaches zero. Topic tests can always be submitted early.</span>
+            Lock Submit until the time ends, like the real exam (full papers and full pattern tests).{" "}
+            <span className="text-gray-500">
+              Off by default: you can submit whenever you like. The official CBT keeps Submit locked for the whole test; tick this to practise under that rule. It
+              applies to tests you start after ticking it. Topic tests can always be submitted.
+            </span>
           </span>
         </label>
       </section>
@@ -177,7 +199,7 @@ export default function Home() {
       <section className="mt-8">
         <h2 className="text-lg font-bold">Practice tests (topic-wise, year + topic, full pattern)</h2>
         {index ? (
-          <PracticeSetup index={index} allowEarlySubmit={earlySubmit} busy={busy === "practice"} onStart={startPractice} />
+          <PracticeSetup index={index} allowEarlySubmit={!lockSubmit} busy={busy === "practice"} onStart={startPractice} />
         ) : (
           <p className="mt-2 text-gray-500">Loading the question bank…</p>
         )}

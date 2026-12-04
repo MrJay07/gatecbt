@@ -48,7 +48,7 @@ npm run review:apply -- review.json    # apply an expert's exported review decis
 - **Data tests:** they check every year's crops, masks and overlaps. They also confirm that every worked solution's "agrees" or "disagrees" really matches the official key, and that all solution maths typesets.
 - **`npm run test:e2e`:** Playwright tests against the production build. Before the first run, install the browser once with `npx playwright install chromium`, then run `npm run build`. The tests cover:
   - a full paper end to end (answer, reload and resume, submit, score, review with the worked solution, history);
-  - the submit lock and the calculator;
+  - Submit available by default and the optional lock, and the calculator;
   - topic and pattern tests;
   - question-bank search;
   - the review page;
@@ -106,7 +106,7 @@ A question is a single image unless it continues across a page break, or it belo
 - Common Data and Linked Answer sets always come whole. The pattern test leaves out Linked Answer pairs, because the 2027 pattern has none.
 - **Duration:** 180 min × marks ÷ 100 by default (a custom rule, since there is no official one), or a number of minutes you choose.
 - **Marking:** each question by its own year's rules, or every question by GATE 2027 rules.
-- **Submitting:** topic tests can be submitted any time. Full papers and pattern tests keep Submit locked until the time ends, unless you allow early submit.
+- **Submitting:** every test can be submitted at any time. To practise under the official CBT's rule, tick "Lock Submit until the time ends" on the home page. Submit then stays locked for full papers and pattern tests until the timer reaches zero, and the choice is remembered in the browser.
 - **Source shown:** each question shows its source paper and number above it.
 
 ## Results and history

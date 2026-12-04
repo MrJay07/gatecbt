@@ -17,10 +17,9 @@ export async function submitAndOpenResult(page: Page) {
   await expect(page).toHaveURL(/\/result\?id=/);
 }
 
-/** Start the full GATE paper of a year from the home page, with early submit allowed. */
+/** Start the full GATE paper of a year from the home page (Submit works at any time unless the lock is ticked). */
 export async function startYearPaper(page: Page, year: number) {
   await page.goto("/");
-  await page.getByText("Allow submitting full papers and full pattern tests before the time ends.").click();
   await page.getByRole("row", { name: new RegExp(`^${year}\\b`) }).getByRole("button", { name: "Start" }).click();
   await expect(page).toHaveURL(/\/exam\?id=/);
 }

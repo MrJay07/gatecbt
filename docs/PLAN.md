@@ -201,7 +201,7 @@ Every question has an **exact snapshot** cropped from its official PDF: stem, op
 - **Submit:**
   - Exam Summary table, then Yes/No, then OK/Cancel, then the completion page.
   - **"Exit Exam" opens our results page.** The reference has none; this is the one addition.
-  - Submit is locked until time ends for full papers, as in the reference. See Decision D2.
+  - Submit works at any time by default. The reference's lock, which keeps Submit disabled until time ends, is an option the learner ticks. See Decision D2.
 - **Calculator:**
   - A floating, draggable window with Help, minimise and close, and both displays.
   - The same 66-control grid with the same colours and the same evaluation behaviour, including the error and complex-number outputs and the "M" memory indicator.
@@ -358,6 +358,7 @@ P1–P4 make a working, honest app. P5 and P5b are the long tail: 1,335 question
   - (c) Apply the 2027 reference rules to those years, labelled "unverified for that year".
 - **D2. Early submit.** The reference locks Submit for the full 180 minutes. Recommended:
   - **Full year papers and pattern tests:** keep the lock, with an optional "allow early submit" switch that is off by default.
+  - **Changed 2026-12-04 at your request:** Submit now works at any time by default, and the lock is an opt-in "Lock Submit until the time ends, like the real exam" setting, remembered in the browser.
   - **Custom topic tests:** submit any time.
 - **D3. Branding.** I'll copy the layout, colours and behaviour exactly, but **not** the GATE or IIT logos, or the "Organising Institute" banner. The header will read "GATE Mining Engineering (MN) — Practice CBT (unofficial)". This keeps it from passing as an official GATE site.
 - **D4. Source PDFs.** Recommended: keep them out of git, and fetch them by Drive ID with checksums. Note that if the repository is public, the manifest exposes your Drive folder's file IDs.

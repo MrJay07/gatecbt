@@ -144,7 +144,7 @@ export function PracticeSetup({
             <p className="text-[13px] text-gray-600">
               Questions are drawn at random from all {allYears.length} papers. Left out: questions without a usable official key or marked &quot;marks to all&quot;, Linked Answer pairs (the
               2027 pattern has none), and questions outside the 2027 syllabus. Question types are those of the source questions, so the MCQ / MSQ / NAT mix differs from a real 2027
-              paper. Submit stays locked until the time ends{allowEarlySubmit ? ", unless early submit is allowed above (it is)" : " (see the early-submit setting above)"}.
+              paper. {allowEarlySubmit ? "You can submit at any time." : "Submit stays locked until the time ends, as chosen above."}
             </p>
           </div>
         ) : (

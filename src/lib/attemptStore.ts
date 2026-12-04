@@ -104,6 +104,18 @@ export function getCandidateName(): string {
   return localStorage.getItem(NAME_KEY) || "Candidate";
 }
 
+const LOCK_KEY = `${PREFIX}lockSubmit`;
+
+/** Whether new full papers and pattern tests keep Submit locked until the time ends (off unless chosen). */
+export function getLockSubmit(): boolean {
+  return localStorage.getItem(LOCK_KEY) === "1";
+}
+
+export function setLockSubmit(on: boolean): void {
+  if (on) localStorage.setItem(LOCK_KEY, "1");
+  else localStorage.removeItem(LOCK_KEY);
+}
+
 export function setCandidateName(name: string): void {
   localStorage.setItem(NAME_KEY, name.trim().slice(0, 40) || "Candidate");
 }

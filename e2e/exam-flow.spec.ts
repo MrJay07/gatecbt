@@ -39,11 +39,22 @@ test("a full paper end to end: answer, resume after reload, submit, score, revie
   await expect(page.getByRole("button", { name: "Export all results" })).toBeEnabled();
 });
 
-test("the submit lock holds for a full paper unless early submit is allowed", async ({ page }) => {
-  await page.goto("/");
-  await page.getByRole("row", { name: /^2025\b/ }).getByRole("button", { name: "Start" }).click();
+test("Submit works at any time by default; the optional lock keeps it disabled until time ends", async ({ page }) => {
+  await startYearPaper(page, 2025);
   await readInstructionsAndBegin(page);
-  await expect(page.getByRole("button", { name: "Submit", exact: true })).toBeDisabled();
+  await expect(page.getByRole("button", { name: "Submit", exact: true })).toBeEnabled();
+
+  // the learner chooses the real exam's rule: it applies to tests started afterwards, and is remembered
+  await page.goto("/");
+  const lock = page.getByRole("checkbox", { name: /Lock Submit until the time ends/ });
+  await lock.check();
+  await page.reload();
+  await expect(lock).toBeChecked();
+  await page.getByRole("row", { name: /^2024\b/ }).getByRole("button", { name: "Start" }).click();
+  await readInstructionsAndBegin(page);
+  const submit = page.getByRole("button", { name: "Submit", exact: true });
+  await expect(submit).toBeDisabled();
+  await expect(submit).toHaveAttribute("title", /enabled after/);
 });
 
 test("the calculator works on the exam screen", async ({ page }) => {
